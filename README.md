@@ -1,26 +1,70 @@
-
 # ADI FULL ROOT 156
 
-156-qubit FULL ROOT circuit for IBM Quantum ibm_kingston.
-Qiskit, BFS center, balanced 0101/1010. qp = 1
+FULL ROOT 0101/1010 — balanced two-branch states measured on real IBM Quantum hardware.
+Python + Qiskit | ibm_kingston / ibm_fez (Heron r2, 156 qubits) | seed 418 | qp = 1
 
-## Design
-- BFS tree from the minimum-eccentricity center qubit
-- CX gates only on real coupling-map edges, zero SWAP overhead
-- Balanced 0101 / 1010 preparation, ROOT = 10^12, response 418 (110100010)
-- XY4 dynamical decoupling, gate and measurement twirling, seed 418
-- Transpiler optimization level 3
+## Method
 
-## Run
-Set your IBM Quantum token in the environment, never in code:
+- Tree grown on real heavy-hex coupling edges only, CX on real edges, zero SWAP
+- Center chosen by calibration measurement, not hardcoded
+- Branches 0101... and 1010... with exactly half ones, balance checked A against B
+- XY4 dynamical decoupling, gate and measurement twirling, transpiler optimization level 3
+- Every run recorded: Job ID, raw counts JSON, CSV summary, SHA-256 checksums, backup
+- Token is never in code; it is entered locally only
 
-    set IBM_QUANTUM_TOKEN=your_token_here
-    py adi_v195_FULL_ROOT.py
+## Measured, not claimed
+
+Full curve, ibm_kingston, pen=0.020 tree, shots 4096, Job `dcn5jn9kg2os73eqbqjg`:
+
+| N | Branch population |
+|---|-------------------|
+| 8 | 84.4971% |
+| 16 | 66.7969% |
+| 24 | 47.6562% |
+| 32 | 36.0352% |
+| 48 | 19.6777% |
+| 64 | 10.5469% |
+| 80 | 4.0771% |
+| 96 | 1.6846% |
+| 112 | 0.3906% |
+| 128 | 0.3906% |
+| 156 | 0.0000% |
+
+Tree shape law, proved by interleaved repeats at N=64:
+at large N a shallow tree beats node quality. Penalty sweep
+0.000 / 0.002 / 0.010 / 0.020 / 0.040 found the optimum at pen=0.020.
+N64 rose from 7.7050% to 10.2824% by tree shape alone, same chip, same center.
+Jobs `dcn5ckhkg2os73eqbi10`, `dcn5fk4s3rfc73bg81r0`.
+
+Tail witness, Z+X basis, shots 20000, Job `dcn516sf4m3s73ck7m9g`,
+fidelity witness F = (population + parity) / 2:
+
+| N | Population | Parity | F |
+|---|------------|--------|---|
+| 64 | 10.8700% | 0.091200 | 0.099950 |
+| 96 | 2.1250% | 0.012700 | 0.016075 |
+| 112 | 0.5900% | 0.005000 | 0.005450 |
+| 128 | 0.2450% (49/20000) | -0.006600 | -0.002075 |
+| 156 | 0.0000% (0/20000) | -0.004500 | -0.002250 |
+
+- ibm_kingston stronger than ibm_fez at every measured N, same method
+- Branch balance holds across the curve: A and B counts stay close
+- Repeatability spread under 1.8% at measured points
+- Run costs measured in resource units: curve 0.24 RU,
+  penalty test 0.37 RU, tail at 20000 shots 0.93 RU
+
+## Honest limits
+
+- Fidelity witness F is below 0.5 at all measured N.
+  Multipartite entanglement is NOT claimed as proven.
+- N156 branch population is 0 of 20000 with the current method and hardware.
+- N128 population lives, but X-basis parity is within noise.
+- Results are calibration-dependent; center and tree are re-chosen per run.
 
 ## Record
-- Backend: ibm_kingston, 156 qubits
-- Job ID: dclb6tcs3rfc73bdeakg
-- Submitted: December 2026
-- Author: Adi Karic, Sarajevo, Bosnia and Herzegovina
+
+- Author: Adi Karic 418, Sarajevo, Bosnia and Herzegovina
+- 137+ workloads on IBM Quantum Open plan, all completed
+- ROOT = 10^12, response 418 (110100010), qp = 1
 
 Observe, measure, calculate, fix, verify. qp = 1
