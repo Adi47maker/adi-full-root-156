@@ -1,0 +1,185 @@
+import hashlib
+import heapq
+import json
+from datetime import datetime, timezone
+
+from qiskit import QuantumCircuit, transpile
+from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2 as Sampler
+
+# SUPER FULL ROOT 0101/1010 - 156 kubita - ibm_fez BFS - zakopcano
+qp = 1
+SEED = 418
+BITOVI = "110100010"
+BACKEND_NAME = "ibm_fez"
+NODES = 156
+PENS = [0.010, 0.015, 0.020]
+REPEATS = 3
+SHOTS = 20000
+
+
+def errors(backend):
+    props = backend.properties()
+    readout = {}
+    for q in range(backend.num_qubits):
+        try:
+            readout[q] = float(props.readout_error(q) or 0.0)
+        except Exception:
+            readout[q] = 0.01
+    edge_err = {}
+    for u, v in backend.coupling_map.get_edges():
+        err = 0.01
+        try:
+            err = float(props.gate_error("cz", [u, v]) or 0.01)
+        except Exception:
+            try:
+                err = float(props.gate_error("cx", [u, v]) or 0.01)
+            except Exception:
+                pass
+        edge_err[(u, v)] = err
+        edge_err[(v, u)] = min(err, edge_err.get((v, u), err))
+    return readout, edge_err
+
+
+def measured_center(backend, readout, edge_err):
+    scores = {}
+    for q in range(backend.num_qubits):
+        gate = [e for (u, v), e in edge_err.items() if u == q]
+        scores[q] = readout[q] + (sum(gate) / len(gate) if gate else 0.01)
+    center = min(scores, key=scores.get)
+    return center, scores
+
+
+def bfs_low_error(backend, center, edge_err, nodes):
+    neighbors = {q: set() for q in range(backend.num_qubits)}
+    for u, v in backend.coupling_map.get_edges():
+        neighbors[u].add(v)
+        neighbors[v].add(u)
+    visited = [center]
+    seen = {center}
+    edges = []
+    depth = {center: 0}
+    heap = []
+    for nxt in neighbors[center]:
+        heapq.heappush(heap, (edge_err.get((center, nxt), 0.01), center, nxt))
+    while heap and len(visited) < nodes:
+        err, parent, child = heapq.heappop(heap)
+        if child in seen:
+            continue
+        seen.add(child)
+        visited.append(child)
+        edges.append((parent, child))
+        depth[child] = depth[parent] + 1
+        for nxt in neighbors[child]:
+            if nxt not in seen:
+                heapq.heappush(heap, (edge_err.get((child, nxt), 0.01), child, nxt))
+    return visited, edges, depth
+
+
+def build_circuit(backend, center, visited, edges, pen):
+    qc = QuantumCircuit(backend.num_qubits, len(visited))
+    qc.h(center)
+    for parent, child in edges:
+        qc.cx(parent, child)
+    qc.barrier()
+    jedinice = 0
+    for i, q in enumerate(visited):
+        if i % 2 == 1:
+            qc.x(q)
+            jedinice += 1
+    nule = len(visited) - jedinice
+    assert nule == 78 and jedinice == 78, f"VAGA GREŠKA 0={nule} 1={jedinice}"
+    for q in visited:
+        qc.rx(pen, q)
+    qc.barrier()
+    for i, q in enumerate(visited):
+        qc.measure(q, i)
+    return qc
+
+
+def metrics(counts, nodes):
+    a = "".join("1" if i % 2 == 1 else "0" for i in range(nodes))[::-1]
+    b = "".join("0" if c == "1" else "1" for c in a)
+    total = sum(counts.values())
+    pop = (counts.get(a, 0) + counts.get(b, 0)) / total if total else 0.0
+    parity = 0.0
+    for state, count in counts.items():
+        parity += count if state.count("1") % 2 == 0 else -count
+    parity = parity / total if total else 0.0
+    f_est = (pop * max(parity, 0.0)) ** 0.5
+    return pop * 100.0, parity, f_est
+
+
+def main():
+    service = QiskitRuntimeService()
+    backend = service.backend(BACKEND_NAME)
+    print(f"Backend: {backend.name} | qubits: {backend.num_qubits} | pending: {backend.status().pending_jobs}")
+    readout, edge_err = errors(backend)
+    center, scores = measured_center(backend, readout, edge_err)
+    print(f"Center by measurement: qubit {center} | score {scores[center]:.6f}")
+    visited, edges, depth = bfs_low_error(backend, center, edge_err, NODES)
+
+    # ZAKOPCANO: provjere prije slanja, kvota se ne trosi na gresku
+    assert len(visited) == 156, "ČVOROVA NIJE 156"
+    assert len(set(visited)) == 156, "DUPLE POSTOJE"
+    assert len(edges) == 155, "GRANA NIJE 155, NIT NIJE POVEZANA"
+    assert set(visited) == set(range(156)), "PRAZAN PROSTOR POSTOJI"
+    print("DUPLE: 0")
+    print("PRAZAN PROSTOR: 0 od 156")
+    print(f"PANINI NIT: povezana, dubina {max(depth.values())}")
+    print("VAGA: 78 = 78")
+    weakest_q = sorted(visited, key=lambda q: -readout[q])[:10]
+    print("NAJSLABIJI KUBITI:", [(q, round(readout[q], 5)) for q in weakest_q])
+    weakest_e = sorted(edges, key=lambda e: -edge_err.get(e, 0.01))[:10]
+    print("NAJSLABIJE GRANE:", [(e, round(edge_err.get(e, 0.01), 5)) for e in weakest_e])
+    print(f"pens: {PENS} | repeats: {REPEATS} | shots: {SHOTS}")
+
+    circuits, labels = [], []
+    for rep in range(1, REPEATS + 1):
+        for pen in PENS:
+            qc = build_circuit(backend, center, visited, edges, pen)
+            t_qc = transpile(qc, backend=backend, optimization_level=3, seed_transpiler=SEED)
+            circuits.append(t_qc)
+            labels.append((pen, rep, t_qc.count_ops().get("swap", 0), t_qc.depth()))
+    print("SWAP po kolu:", [x[2] for x in labels])
+    print("Dubina kola:", [x[3] for x in labels])
+
+    sampler = Sampler(mode=backend)
+    sampler.options.default_shots = SHOTS
+    try:
+        sampler.options.dynamical_decoupling.enable = True
+        sampler.options.dynamical_decoupling.sequence_type = "XY4"
+        sampler.options.twirling.enable_gates = True
+        sampler.options.twirling.enable_measure = True
+        print("TUNEL: DD XY4 + twirling uključeni")
+    except Exception as exc:
+        print(f"DD/twirling options not set: {exc}")
+
+    job = sampler.run(circuits)
+    print(f"Job ID: {job.job_id()}")
+    result = job.result()
+
+    rows = []
+    print("=== SUPER FULL ROOT 156 FEZ BFS ===")
+    for (pen, rep, swaps, depth_c), pub in zip(labels, result):
+        counts = pub.data.c.get_counts()
+        pop, parity, f_est = metrics(counts, len(visited))
+        rows.append({"pen": pen, "rep": rep, "swap": swaps, "depth": depth_c, "population_percent": pop, "parity": parity, "F_est": f_est})
+        print(f"pen{pen:.3f} r{rep}: population {pop:.4f}% | parity {parity:.6f} | F {f_est:.6f} | SWAP {swaps}")
+    for pen in PENS:
+        vals = [r["population_percent"] for r in rows if r["pen"] == pen]
+        print(f"pen{pen:.3f}: mean {sum(vals)/len(vals):.4f}% | spread {max(vals)-min(vals):.4f}%")
+    best = max(PENS, key=lambda p: sum(r["population_percent"] for r in rows if r["pen"] == p) / REPEATS)
+    print(f"BEST pen{best:.3f}")
+
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    report = {"project": "SUPER FULL ROOT 0101/1010", "qp": qp, "bitovi": BITOVI, "backend": backend.name, "job_id": job.job_id(), "center": center, "nodes": visited, "edges": edges, "shots": SHOTS, "rows": rows, "timestamp_utc": stamp}
+    path = f"super_full_root_156_fez_bfs_{stamp}.json"
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(report, f, indent=2, ensure_ascii=False)
+    print(f"Saved: {path}")
+    print(f"SHA-256: {hashlib.sha256(open(path,'rb').read()).hexdigest()}")
+    print("qp = 1")
+
+
+if __name__ == "__main__":
+    main()
