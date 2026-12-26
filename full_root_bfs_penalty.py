@@ -28,6 +28,30 @@ WEAK_PENALTY = {
     19: 4.0,
     35: 3.0,
     34: 3.0,
+    # iz analize grana: roditelji grana koje pucaju najvise
+    39: 6.0,   # grana (39,33) puca 29-32% na svakoj velicini
+    31: 4.0,   # grana (31,32) puca 18-22%
+    89: 4.0,   # grana (89,90) puca 17-29%
+    90: 3.0,   # grana (90,91) puca 16-24%
+    47: 4.0,   # grane (47,46) i (47,57) pucaju 15-27%
+    52: 3.0,   # grana (52,53) puca 14-23%
+    150: 6.0,  # grana (150,149) puca 48-54% na 156
+    147: 4.0,  # grana (147,148) puca 40-41% na 156
+    71: 4.0,   # grana (71,72) puca 50% na 156
+}
+# Kazna za tacnu granu, iz izmjerenog pucanja veze
+EDGE_PENALTY = {
+    (39, 33): 10.0,
+    (71, 72): 10.0,
+    (150, 149): 10.0,
+    (147, 148): 8.0,
+    (31, 32): 6.0,
+    (89, 90): 6.0,
+    (47, 46): 6.0,
+    (47, 57): 5.0,
+    (90, 91): 5.0,
+    (52, 53): 5.0,
+    (33, 34): 4.0,
 }
 # Najbolji oko centra, greška 6-11%: 50, 58, 70, 71, 78, 88
 
@@ -38,6 +62,9 @@ def local_check():
     print("Kazne za slabe kubite:")
     for q, p in sorted(WEAK_PENALTY.items(), key=lambda x: -x[1]):
         print(f"  qubit {q}: penalty {p}")
+    print("Kazne za grane koje pucaju:")
+    for e, p in sorted(EDGE_PENALTY.items(), key=lambda x: -x[1]):
+        print(f"  grana {e}: penalty {p}")
     assert qp == 1
     assert NODES % 2 == 0, "VAGA: broj kubita mora biti paran"
     print(f"VAGA: {NODES//2} = {NODES//2}")
