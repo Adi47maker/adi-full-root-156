@@ -100,3 +100,13 @@ cost = depth x 1.1 + weak qubit penalty + weak edge penalty
 Prepared test: 144 qubits, pen 0.025, 20000 shots,
 against previous Hamming mean 32.47. Waiting for new quota.
 qp = 1
+## V2 V3 V4 measured same day 2026-12-26
+
+144 qubits, pen 0.025, 20000 shots, center 58.
+V2 strong penalties: depth 22, population 0.0100%, hamming 35.41.
+V3 vaga center 0, penalties half: depth 19, population 0.0050%, hamming 35.91.
+V4 control, penalties zero: depth 19, population 0.0150%, hamming 35.42.
+Conclusion: penalties are not the cause. ibm_fez calibration
+is heavier today than at hamming 32.47. BFS side is unchanged,
+Fez side moved. Next: measure Fez side from new counts, BFS vs Fez.
+qp = 1
