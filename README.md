@@ -63,7 +63,7 @@ fidelity witness F = (population + parity) / 2:
 
 ## Record
 
-- Author: Adi Karic 418, Sarajevo, Bosnia and Herzegovina
+- Author: Adi Karić 418, Sarajevo, Bosnia and Herzegovina
 - 137+ workloads on IBM Quantum Open plan, all completed
 - ROOT = 10^12, response 418 (110100010), qp = 1
 
@@ -84,4 +84,19 @@ Exact-target boundary between 144 and 156 qubits.
 Job 144: dcnpbe4f4m3s73cl05rg
 SHA-256: 43e2ab33169cfea695a740c35e49a687613650f47f0d254449bfed814add89e8
 
+qp = 1 
+## Depth law, measured locally 2026-12-26
+
+Local analysis of existing counts, zero quota spent:
+qubit error grows about 1.1 percent per branch from the tree center.
+112 qubits: 6.88% at depth 0, 24.12% at depth 14.
+144 qubits: 9.16% at depth 0, 28.83% at depth 18.
+156 qubits: 11.26% at depth 0, 36.91% at depth 19.
+Dead qubits are the exception: qubit 72 shows 50.03% at depth 2.
+
+Next script full_root_bfs_penalty_v2.py prices every branch:
+cost = depth x 1.1 + weak qubit penalty + weak edge penalty
+     + calibration error in percent.
+Prepared test: 144 qubits, pen 0.025, 20000 shots,
+against previous Hamming mean 32.47. Waiting for new quota.
 qp = 1
