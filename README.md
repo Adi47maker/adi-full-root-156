@@ -110,3 +110,5 @@ Conclusion: penalties are not the cause. ibm_fez calibration
 is heavier today than at hamming 32.47. BFS side is unchanged,
 Fez side moved. Next: measure Fez side from new counts, BFS vs Fez.
 qp = 1
+
+[Conclusion v18 - center 78 mean 39.71 qp = 1](CONCLUSION_V18.md)
