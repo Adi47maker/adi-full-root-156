@@ -68,3 +68,20 @@ fidelity witness F = (population + parity) / 2:
 - ROOT = 10^12, response 418 (110100010), qp = 1
 
 Observe, measure, calculate, fix, verify. qp = 1
+## ibm_fez BFS scaling, measured 2026-12-26
+
+BFS tree, SWAP 0, DD XY4 + twirling, 20000 shots.
+
+| Qubits | Best pen | Population | Mean Hamming | Edge correlation |
+| --- | --- | --- | --- | --- |
+| 64 | 0.020 | 4.8200% | - | - |
+| 112 | 0.025 | 0.1700% | 21.72 | 91.9% |
+| 128 | 0.030 | 0.0750% | 26.92 | 91.46% |
+| 144 | 0.025 | 0.0300% | 32.47 | 90.06% |
+| 156 | 0.025 | 0.0000% | 39.80 | - |
+
+Exact-target boundary between 144 and 156 qubits.
+Job 144: dcnpbe4f4m3s73cl05rg
+SHA-256: 43e2ab33169cfea695a740c35e49a687613650f47f0d254449bfed814add89e8
+
+qp = 1
