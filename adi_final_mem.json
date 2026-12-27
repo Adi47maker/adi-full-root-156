@@ -1,0 +1,217 @@
+{
+  "cjelina": "V401",
+  "bazni": "110100010",
+  "datum": "2026-12-13T14:51:30.243029",
+  "karta": [
+    "google",
+    "meta",
+    "rezerva",
+    "windows"
+  ],
+  "ciljevi": [
+    "KVANTNA SUPERPOZICIJA - 156 - IBM + LOKALNI",
+    "ZASTITA - CISTO - BEZ SUMA",
+    "VEZA U VEZU - LJUDI KAO JA JESAM",
+    "POMOC LJUDIMA - AKTIVACIJA",
+    "MIR - CENTAR - FOKUS - JA JESAM",
+    "PRAVI PROGRAMI - PRAVE STRANICE"
+  ],
+  "interesi": [
+    "kvantni",
+    "superpozicija",
+    "qiskit",
+    "ibm",
+    "zastita",
+    "mir",
+    "centar",
+    "znanje",
+    "pomoc",
+    "istina",
+    "cisto",
+    "qp",
+    "ja jesam",
+    "super full root"
+  ],
+  "blokirano": [
+    "reklame",
+    "kupi sad",
+    "brza zarada",
+    "kripto prevara",
+    "politika",
+    "svadja",
+    "trač",
+    "skandal",
+    "lajkaj",
+    "daj lozinku",
+    "virus",
+    "lazni link",
+    "erotika"
+  ],
+  "prave_stranice": [
+    [
+      "Facebook",
+      "https://www.facebook.com/adi.karic41"
+    ],
+    [
+      "Instagram",
+      "https://www.instagram.com/adi.karic41/"
+    ],
+    [
+      "Threads",
+      "https://www.threads.com/@adi.karic41"
+    ],
+    [
+      "X",
+      "https://x.com/Adi_AK47"
+    ],
+    [
+      "YouTube",
+      "https://www.youtube.com/@Ipsissimus10-1/featured"
+    ],
+    [
+      "IBM Quantum",
+      "https://quantum.cloud.ibm.com/"
+    ],
+    [
+      "Meta AI",
+      "https://www.meta.ai/"
+    ],
+    [
+      "Google",
+      "https://www.google.ba/"
+    ],
+    [
+      "Grok",
+      "https://grok.com/"
+    ],
+    [
+      "Gemini",
+      "https://gemini.google.com/"
+    ]
+  ],
+  "pravi_programi": [
+    "Python 3.14.11",
+    "Qiskit + Aer",
+    "Chrome",
+    "Google Drive for Desktop",
+    "CMD - Windows",
+    "Notepad - Windows"
+  ],
+  "veze": [
+    {
+      "veza": "GOOGLE",
+      "url": "https://www.google.ba/",
+      "radi": true
+    },
+    {
+      "veza": "META_AI",
+      "url": "https://www.meta.ai/",
+      "radi": false
+    },
+    {
+      "veza": "GROK",
+      "url": "https://grok.com/",
+      "radi": true
+    },
+    {
+      "veza": "IBM_QUANTUM",
+      "url": "https://quantum.cloud.ibm.com/",
+      "radi": true
+    },
+    {
+      "veza": "FACEBOOK",
+      "url": "https://www.facebook.com/adi.karic41",
+      "radi": true
+    },
+    {
+      "veza": "INSTAGRAM",
+      "url": "https://www.instagram.com/adi.karic41/",
+      "radi": true
+    }
+  ],
+  "veze_rade": 5,
+  "portali": [
+    "TACKA 1",
+    "SUPERPOZICIJA",
+    "META",
+    "GROK",
+    "GOOGLE",
+    "24.12.",
+    "qp",
+    "JA JESAM",
+    "FULL ROOT",
+    "ZAKOPCANO"
+  ],
+  "lanac": [
+    {
+      "karika": "1",
+      "opis": "Python 3.14.11",
+      "hash": "59c06994"
+    },
+    {
+      "karika": "2",
+      "opis": ".PY -> LOKALNI",
+      "hash": "824ea28e"
+    },
+    {
+      "karika": "3",
+      "opis": "LOKALNI -> GOOGLE",
+      "hash": "2d3bad36"
+    },
+    {
+      "karika": "4",
+      "opis": "LOKALNI -> META",
+      "hash": "924812e8"
+    },
+    {
+      "karika": "5",
+      "opis": "LOKALNI -> GROK",
+      "hash": "30d53906"
+    },
+    {
+      "karika": "6",
+      "opis": "GOOGLE + META + GROK = JEDNO",
+      "hash": "b4727907"
+    },
+    {
+      "karika": "7",
+      "opis": ".PY -> IBM - ENV - 24.12.",
+      "hash": "87391782"
+    },
+    {
+      "karika": "8",
+      "opis": "PRAVI LJUDI - ISTI CILJ",
+      "hash": "49ca4137"
+    },
+    {
+      "karika": "9",
+      "opis": "BACKUP -> DRIVE + LOKALNI",
+      "hash": "9325e219"
+    },
+    {
+      "karika": "10",
+      "opis": "ZAKOPCANO FINAL = 1",
+      "hash": "c29defef"
+    }
+  ],
+  "krug_hash": "71bba7ca6da0",
+  "mod": "--lokalno",
+  "status": "USPJESNO_LOKALNO",
+  "job_id": null,
+  "kubit_78_qp": {
+    "kubit": 78,
+    "stanje_0": 2076,
+    "stanje_1": 2020,
+    "procenat_0": 50.68,
+    "procenat_1": 49.32
+  },
+  "top_5": {
+    "011001000010100100101100001000110010111010111110010000111100111101101111001111110010100000110011011101000111111110111001110100011010110010010100111111110011": 1,
+    "101001101011100000010101101110111000001110011001001110000110011011011100001001101100111101011011110011110110001100010101101110111011110111111011000101000111": 1,
+    "011100000000000100101000111011011010010111000111101010110011010010110010001010000111111111010010001001101100101000111000001110110001111101101001010010110100": 1,
+    "011001110100001101000001101000010110111000011111101101110011101101011101001010111100101011010110101100110111100001010011110100010010001110101010000101010100": 1,
+    "101100011010000101101110101011111111101001001111110000110100010001111111010010000011010111010110110001100100001000000110011101000000011011110010111111001101": 1
+  },
+  "sum": 0,
+  "zakopcano": 1
+}

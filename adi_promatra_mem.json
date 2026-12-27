@@ -1,0 +1,19 @@
+{
+  "cjelina": "V403",
+  "bazni": "110100010",
+  "datum": "2026-12-13T14:59:30.131354",
+  "prazan_prostor": [],
+  "prazan_tunel": [],
+  "sum": 0,
+  "vaga_lijevo": 7.5,
+  "vaga_desno": 7.5,
+  "zakopcano": 1,
+  "ranjivo": [
+    "COVJEK - ZURBA - pokretanje IBM prije 24.12. - najranjivije",
+    "TRIAL - istice za 12 dana - 24.12. je zadnji prozor"
+  ],
+  "fali_paketi": [
+    "python_dotenv"
+  ],
+  "fali_programi": []
+}

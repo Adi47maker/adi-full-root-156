@@ -1,0 +1,27 @@
+{
+  "cjelina": "V405",
+  "bazni": "110100010",
+  "datum": "2026-12-13T15:07:10.659901",
+  "mod": "--lokalno",
+  "status": "USPJESNO_LOKALNO",
+  "job_id": null,
+  "kubit_78_qp": {
+    "kubit": 78,
+    "stanje_0": 2060,
+    "stanje_1": 2036,
+    "procenat_0": 50.29,
+    "procenat_1": 49.71
+  },
+  "checklista_24_12": [
+    "12:30 - Otvori CMD - provjeri Drive Ažurno",
+    "12:30 - Otvori Chrome - quantum.cloud.ibm.com - provjeri RUs > 0",
+    "12:30 - Otvori CMD - python -c \"import os; print('IBM_TOKEN' in os.environ)\" - mora pisati True",
+    "12:35 - Zatvori sve ostalo - samo CMD + Chrome",
+    "12:37 - Pokreni: python V405_FINAL_STA_JOS_NEDOSTAJE.py --ibm",
+    "12:37 - Kad pita DA / NE - ukucaj DA - Enter",
+    "12:37 - Cekaj Job ID - NE gasi kompjuter",
+    "Kad zavrsi - Slikaj - Kopiraj adi_izvjestaj.txt + adi_histogram u BACKUP"
+  ],
+  "sum": 0,
+  "zakopcano": 1
+}

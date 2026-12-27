@@ -1,0 +1,16 @@
+{
+  "cjelina": "V407",
+  "bazni": "110100010",
+  "datum": "2026-12-13T15:23:37.693930",
+  "mod": "--lokalno",
+  "status": "USPJESNO_LOKALNO_AUTO",
+  "job_id": null,
+  "kubit_78_qp": {
+    "kubit": 78,
+    "procenat_0": 25.17,
+    "procenat_1": 74.83
+  },
+  "dozvola": false,
+  "sum": 0,
+  "zakopcano": 1
+}

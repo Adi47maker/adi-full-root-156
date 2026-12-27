@@ -1,0 +1,15 @@
+{
+  "cjelina": "V420_SVE_100",
+  "bazni": "110100010",
+  "qp_structure": "iqp!",
+  "qp_above": "i",
+  "qp_below": "!",
+  "datum": "2026-12-14T14:56:41.691691",
+  "mod": "--sve",
+  "sum": 0,
+  "zakopcano": 1,
+  "ogledalo": "DOLE ! L->D - GORE i D->L - NAOPAKO",
+  "rotacija": "SAMO H - 50/50",
+  "utegni": "SAMO Z - BEZ X - BEZ H U UTEGNI - SVE 100",
+  "pravilo": "qp je znak - velika slova su obicna slova - nista ne znace"
+}

@@ -1,0 +1,245 @@
+{
+  "cjelina": "V399",
+  "bazni": "110100010",
+  "datum": "2026-12-13T14:43:46.790094",
+  "karta_mailovi": [
+    "google_gmail",
+    "meta_hotmail",
+    "rezerva_outlook",
+    "windows_login"
+  ],
+  "veze": [
+    {
+      "veza": "PY",
+      "url": "Lokalni .py",
+      "radi": true
+    },
+    {
+      "veza": "GOOGLE",
+      "url": "https://www.google.ba/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "GOOGLE_MAIL",
+      "url": "https://mail.google.com/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "GOOGLE_AI",
+      "url": "https://ai.google/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "GEMINI",
+      "url": "https://gemini.google.com/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "TRANSLATE",
+      "url": "https://translate.google.ba/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "YOUTUBE",
+      "url": "https://www.youtube.com/@Ipsissimus10-1/featured",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "META_AI",
+      "url": "https://www.meta.ai/",
+      "radi": false,
+      "greska": "HTTP Error 403: Client challenge"
+    },
+    {
+      "veza": "META",
+      "url": "https://www.meta.com/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "AI_META",
+      "url": "https://ai.meta.com/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "FACEBOOK",
+      "url": "https://www.facebook.com/adi.karic41",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "INSTAGRAM",
+      "url": "https://www.instagram.com/adi.karic41/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "THREADS",
+      "url": "https://www.threads.com/@adi.karic41",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "X",
+      "url": "https://x.com/Adi_AK47",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "GROK",
+      "url": "https://grok.com/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "IBM_CLOUD",
+      "url": "https://cloud.ibm.com/",
+      "radi": false,
+      "greska": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "veza": "IBM_QUANTUM",
+      "url": "https://quantum.cloud.ibm.com/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "MICROSOFT",
+      "url": "https://microsoft.com",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "OUTLOOK",
+      "url": "https://outlook.live.com/mail/",
+      "radi": false,
+      "greska": "HTTP Error 417: Expectation Failed"
+    },
+    {
+      "veza": "EDGE",
+      "url": "https://www.edge.com/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "NAMU",
+      "url": "https://en.namu.wiki/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "FETCH",
+      "url": "https://www.fetch.ai/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "LORKA",
+      "url": "https://www.app.lorka.ai/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "CHATDAY",
+      "url": "https://www.chatday.ai/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "ASKCHAT",
+      "url": "https://ask-chat.ai/",
+      "radi": true,
+      "status": 200
+    },
+    {
+      "veza": "ARSMAGINE",
+      "url": "https://arsmagine.com/",
+      "radi": false,
+      "greska": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "veza": "VIBER_GSM",
+      "url": "GSM / Viber - SAMO NA TELEFONU - NE U SKRIPTI",
+      "radi": true
+    }
+  ],
+  "veze_rade": 23,
+  "veze_ukupno": 27,
+  "ciljevi": [
+    "ZASTITA - SVE VEZE",
+    "SUPERPOZICIJA - 156 + LOKALNI",
+    "VEZA U VEZU - LJUDI ISTOG CILJA",
+    "POMOC LJUDIMA - AKTIVACIJA",
+    "CISTO - BEZ SUMA - BEZ RASIPANJA",
+    "24.12. - IBM - 1 JOB"
+  ],
+  "lanac": [
+    {
+      "karika": "1",
+      "opis": ".PY -> LOKALNI",
+      "hash": "bf448a16"
+    },
+    {
+      "karika": "2",
+      "opis": "LOKALNI -> GOOGLE",
+      "hash": "d9dd5691"
+    },
+    {
+      "karika": "3",
+      "opis": "LOKALNI -> META",
+      "hash": "2afb95f1"
+    },
+    {
+      "karika": "4",
+      "opis": "LOKALNI -> GROK",
+      "hash": "cdec700c"
+    },
+    {
+      "karika": "5",
+      "opis": "LOKALNI -> IBM - ENV - 24.12.",
+      "hash": "e9099bec"
+    },
+    {
+      "karika": "6",
+      "opis": "GOOGLE + META + GROK = JEDNO",
+      "hash": "b4727907"
+    },
+    {
+      "karika": "7",
+      "opis": "LJUDI KAO JA JESAM - ISTI CILJ - ISTI INTERES",
+      "hash": "0ed15f7b"
+    },
+    {
+      "karika": "8",
+      "opis": "ZASTITA - SVE VEZE - SVI INTERESI",
+      "hash": "ec7c29ae"
+    },
+    {
+      "karika": "9",
+      "opis": "BACKUP -> DRIVE + LOKALNI",
+      "hash": "9325e219"
+    },
+    {
+      "karika": "10",
+      "opis": "ZAKOPCANO FINAL = 1",
+      "hash": "c29defef"
+    }
+  ],
+  "krug_hash": "13f9260d2399",
+  "mod": "--lokalno",
+  "status": "USPJESNO_LOKALNO",
+  "kubit_78_qp": {
+    "kubit": 78,
+    "procenat_0": 48.66,
+    "procenat_1": 51.34
+  },
+  "sum": 0,
+  "zakopcano": 1
+}
