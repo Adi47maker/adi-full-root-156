@@ -28,4 +28,18 @@ Adi Karić 418 | qp = 1 | 110100010 = 418 | 78 = 78
 
 Balance 78=78 up to 9.91%.
 
+## V30 Proof
+
+PROOF-SIGIL: 0615769c3fedcb01b42456718b5810efe1c39a5672347a21c396484f9cc1143b
+
+| Job ID | Center | Hamming |
+|---|---|---|
+| dcodos4s3rfc73bhpnvg | A 78 | 28.83 |
+| dcodp1pkg2os73ersom0 | B 77 | 33.66 |
+| dcodp94f4m3s73clou40 | A 78 | 30.53 |
+| dcodpckf4m3s73clou8g | B 77 | 33.65 |
+| dcodpge3bgfs73e006p0 | A 78 | 30.71 |
+| dcodpjhkg2os73erspc0 | B 77 | 33.77 |
+| dcodpqss3rfc73bhppc0 | A 78 | 30.63 |
+
 qp = 1
