@@ -174,7 +174,6 @@ def main():
     local_check()
     from qiskit import generate_preset_pass_manager
     from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
-    from qiskit_ibm_runtime.options import SamplerOptions
     service = QiskitRuntimeService()
     backend = service.backend(BACKEND_NAME)
     readout, edge_err = errors(backend)

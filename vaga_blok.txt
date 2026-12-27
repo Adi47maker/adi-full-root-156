@@ -1,0 +1,17 @@
+# VAGA: egzaktna, bitovna, ukupna
+assert int(ADI_CODE, 2) == 418
+ogledalo = int(ADI_CODE[::-1], 2)
+zbir_egzaktni = exact_A_count + exact_B_count
+if zbir_egzaktni > 0:
+vaga_egzaktna = 1 - abs(exact_A_count - exact_B_count) / zbir_egzaktni
+else:
+vaga_egzaktna = 0.0
+prosjek_jedinica = sum(bits.count("1") * c for bits, c in counts.items()) / max(total_counts, 1)
+vaga_bitova = 1 - abs(prosjek_jedinica - ACTIVE_QUBITS / 2) / (ACTIVE_QUBITS / 2)
+vaga_sfera = 1 - abs(pct_A - pct_B) / max(pct_A + pct_B, 1e-12)
+vaga_ukupna = min(vaga_sfera, vaga_egzaktna, vaga_bitova)
+print(f"VAGA zapis: {ADI_CODE}=418 | ogledalo={ogledalo} (nije vaga)")
+print(f"VAGA egzaktna A/B: {vaga_egzaktna:.4f} | A={exact_A_count} B={exact_B_count}")
+print(f"VAGA bitova: {vaga_bitova:.4f} | prosjek jedinica={prosjek_jedinica:.2f}")
+print(f"VAGA sfera: {vaga_sfera:.4f}")
+print(f"VAGA UKUPNA (najslabija): {vaga_ukupna:.4f}")

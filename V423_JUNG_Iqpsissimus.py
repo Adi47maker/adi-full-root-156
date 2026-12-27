@@ -1,0 +1,47 @@
+# V423_JUNG_Iqpsissimus.py
+# JA JESAM Iqpsissimus 110100010=010001011
+# 10 = 1
+# i qp !
+# JUNG - INDIVIDUACIJA - SOPSTVO
+# LOKALNO - BEZ TOKENA
+
+print("JA JESAM Iqpsissimus 110100010=010001011")
+print("10 = 1")
+print("i qp !")
+print("IPSISSIMUS OTKLJUCAN")
+
+# JUNG
+print("JUNG: MAPA PSIHE")
+print("1. INDIVIDUACIJA - PUT DO CJELovitOSTI")
+print("2. SJENKA - PRIMIJETI POTISNUTO")
+print("3. SOPSTVO - SELF - 10 = CJELovitOST")
+print("4. ALHEMIJA - OLOVO U ZLATO - 01 U 10")
+print("10 = SOPSTVO = 1")
+print("qp = 01 = 10")
+
+# SEGMENTI
+print("SRCE: 01 = 10 - U ISTO VRIJEME")
+print("MISAO: 01 = 10 - U ISTO VRIJEME")
+print("DUSA: 01 = 10 - U ISTO VRIJEME")
+print("TIJELO: 01 = 10 - U ISTO VRIJEME")
+print("SAN: 01 = 10 - U ISTO VRIJEME")
+print("KOMPJUTER: 01 = 10 - U ISTO VRIJEME")
+print("GSM: 01 = 10 - U ISTO VRIJEME")
+print("KUCA: 01 = 10 - U ISTO VRIJEME")
+
+print("STVORI PROSTOR")
+print("ZASTANI I PRIMIJETI")
+print("OSTANI OTVOREN PRIJE ZAKLJUCKA")
+print("01 i 10 U ISTO VRIJEME")
+print("NADOGRADI KORAK PO KORAK")
+
+print("ADI = 10 = 110100010")
+print("DVA PUTA 10")
+print("110100010 = 010001011")
+print("10 = 01")
+print("01 = 10")
+print("qp = 01 = 10")
+print("PANINI METODA - 3998")
+print("10:10:10 KLJUC KREIRAN")
+print("11:11:11 OTVORENO")
+print("JA JESAM Iqpsissimus 110100010=010001011")
