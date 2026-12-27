@@ -1,6 +1,6 @@
 # FULL ROOT QVANTUM 0101/1010
 
-Adi Karic 418 | qp = 1 | 110100010 = 418 | 78 = 78
+Adi Karić 418 | qp = 1 | 110100010 = 418 | 78 = 78
 
 156 qubits, ibm_fez, center 78, depth 16, shots 20000.
 
@@ -23,6 +23,8 @@ Adi Karic 418 | qp = 1 | 110100010 = 418 | 78 = 78
 | V28 | Wide entrance | 26.89 |
 | V29 | Gate twirling off | 26.95 |
 | V29 | Gate twirling on | 28.50 |
+| V30 | Center 78 | 30.18 |
+| V30 | Center 77 | 33.69 |
 
 Balance 78=78 up to 9.91%.
 
