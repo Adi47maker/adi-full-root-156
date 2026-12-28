@@ -1,0 +1,95 @@
+{
+  "FLASH_SIGIL": "5274526c783b3041612203898ea558988b46ea1060bf0b96628e0c657bd876d2",
+  "abeceda": 30,
+  "broj_grana": 119,
+  "centri": [
+    0,
+    155,
+    77,
+    116,
+    38,
+    19,
+    57,
+    96,
+    135,
+    67,
+    106,
+    145,
+    9,
+    28,
+    47,
+    86,
+    125,
+    14,
+    33,
+    52,
+    62,
+    72,
+    91,
+    101,
+    111,
+    130,
+    140,
+    150,
+    4,
+    23,
+    42,
+    81,
+    120,
+    2,
+    6,
+    11,
+    16
+  ],
+  "code_sigil": "d2bd129cda72b3a06981c607ed17ada3510c6524e0f959322f1abab649d8fe58",
+  "komande": [
+    "STVORI",
+    "PROMATRAJ",
+    "ISTRAŽI",
+    "PROUČI",
+    "IZMJERI",
+    "IZRAČUNAJ",
+    "PRIMIJETI",
+    "RAZRADI",
+    "ELABORIRAJ",
+    "NADOGRADI",
+    "IZVJESTI",
+    "BLJESAK"
+  ],
+  "molekule": [
+    {
+      "elektroni": 10,
+      "masa": 18.015,
+      "molekula": "voda"
+    },
+    {
+      "elektroni": 40,
+      "masa": 75.067,
+      "molekula": "glicin"
+    }
+  ],
+  "oko_trag": [
+    {
+      "faza": "LOKALNO_GOTOVO",
+      "funkcija": "lokalno",
+      "podaci": {
+        "centara": 37
+      },
+      "t_sek": 13.768
+    },
+    {
+      "faza": "SAMOPROVJERA",
+      "funkcija": "provjeri_sebe",
+      "podaci": {
+        "ok": true,
+        "sigil": "d2bd129cda72b3a0"
+      },
+      "t_sek": 13.788
+    }
+  ],
+  "pisama": 35,
+  "projekat": "FULL_ROOT_156_MAX_SVE",
+  "qp": 1,
+  "sjeme": 418,
+  "status": "LOKALNO_NIJE_DOKAZANO_NA_CIPU"
+}

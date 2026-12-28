@@ -1,0 +1,10 @@
+metrika,vrijednost
+shots_ukupno,200000
+hamming_prosjek,77.1238
+min_hamming,46
+p_pop,0.0
+p_parity_even,0.500055
+p_balansirano_78_78,0.062075
+F,0.250028
+status,NIJE_DOKAZANO
+PROOF_SIGIL,b9a23ea4805103cbae33367b76b7f5c0a4aed8d0c5ef7b69df7bcc46e82fa574
