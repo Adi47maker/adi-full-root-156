@@ -1,0 +1,5 @@
+label,job_id,depth,hamming,dist_to_saturation,proof_sigil,qp
+F,dcompv4f4m3s73cm3e2g,1,4.6319,73.3681,6ce15df000a1f41d,1
+D,dcomq9ks3rfc73bi4a2g,171,19.24311,58.75689,6ce15df000a1f41d,1
+D,dcomr8ss3rfc73bi4b00,171,19.54229,58.45771,6ce15df000a1f41d,1
+F,dcomsbe3bgfs73e0auug,1,4.8098,73.1902,6ce15df000a1f41d,1
