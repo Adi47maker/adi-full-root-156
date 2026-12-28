@@ -1,0 +1,12 @@
+{
+  "verzija": "v159",
+  "oznaka": "HERON2",
+  "qp": 1,
+  "izvor": "adi_v155_okreni10.py",
+  "sha256_izvor": "21394f6ca22a14d09bc254f4b4edf2179d4626501a79e850f12b35383b90a760",
+  "cilj": "adi_v159_heron.py",
+  "sha256_cilj": "ca581f011337a4bdace7ce25c8743ffb3456b7781b0e0917447eb6622fe90db8",
+  "velicina": 20543,
+  "json": "adi_v159_heron.json",
+  "eksperiment": "FULL_ROOT_156_HERON2"
+}

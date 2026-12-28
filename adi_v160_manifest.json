@@ -1,0 +1,14 @@
+{
+  "verzija": "v160",
+  "oznaka": "DIJKSTRA_T",
+  "qp": 1,
+  "izvor": "adi_v159_heron.py",
+  "sha256_izvor": "ca581f011337a4bdace7ce25c8743ffb3456b7781b0e0917447eb6622fe90db8",
+  "cilj": "adi_v160_dijkstra_trajanje.py",
+  "sha256_cilj": "77c117e9172dad1eaf22fd98f9c64080579581d5de959fd7749707a4ae0532e8",
+  "velicina": 21350,
+  "json": "adi_v160_dijkstra_trajanje.json",
+  "eksperiment": "FULL_ROOT_156_DIJKSTRA_T",
+  "lam": 0.15,
+  "stablo": "zamrznuto v148, tezina jos ne bira grane"
+}
