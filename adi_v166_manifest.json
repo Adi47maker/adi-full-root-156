@@ -1,0 +1,14 @@
+{
+  "verzija": "v166",
+  "backend": "ibm_kingston",
+  "qp": 1,
+  "shots": 100000,
+  "kubit_32": "otkljucan",
+  "izmjena": "paralelni_slojevi_linija_189",
+  "izvor": "adi_v164_svi_kubiti.py",
+  "sha256_izvor": "6607ffac3affb8b39930cc53421bb676b62b148e7449674ea6ed56489e2b8251",
+  "cilj": "adi_v166_kingston_depth.py",
+  "sha256_cilj": "d3404d89538beac4ae96797b8629ff51e7e3deeb7308edeb95e3206ad8a44c59",
+  "json": "adi_v166_kingston_depth.json",
+  "prag_cz": 0.9
+}
