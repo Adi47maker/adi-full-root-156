@@ -1,0 +1,17 @@
+{
+  "verzija": "v161",
+  "oznaka": "BEZ_145_146",
+  "qp": 1,
+  "izvor": "adi_v160_dijkstra_trajanje.py",
+  "sha256_izvor": "77c117e9172dad1eaf22fd98f9c64080579581d5de959fd7749707a4ae0532e8",
+  "cilj": "adi_v161_bez_145_146.py",
+  "sha256_cilj": "53053a808bdb828ff6a9ac2dc642beaba939bc3dd4567c50036a4ba5e43b6167",
+  "velicina": 21550,
+  "json": "adi_v161_bez_145_146.json",
+  "eksperiment": "FULL_ROOT_156_BEZ_145_146",
+  "uklonjena_grana": [
+    145,
+    146
+  ],
+  "razlog": "cz greska 1.0 oba susjeda, citanje 146 0.4940, kalibracija 2026-12-29 09:08"
+}

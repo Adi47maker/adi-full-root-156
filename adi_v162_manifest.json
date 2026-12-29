@@ -1,0 +1,14 @@
+{
+  "verzija": "v162",
+  "oznaka": "AUTO_FILTER",
+  "qp": 1,
+  "izvor": "adi_v160_dijkstra_trajanje.py",
+  "sha256_izvor": "b4b3e4658694a4ee295c39851c7bbef2d7f6434017e1bbde68e855e6a5cd6cf9",
+  "cilj": "adi_v162_auto_filter.py",
+  "sha256_cilj": "928a1b4d9a70262d1f56f6df39b463663622ed9782043ab69eaf392f80b98da1",
+  "velicina": 22016,
+  "json": "adi_v162_auto_filter.json",
+  "eksperiment": "FULL_ROOT_156_AUTO_FILTER",
+  "prag_cz": 0.9,
+  "pravilo": "preskoci svaku granu sa cz error >= 0.90; vrati je cim nova kalibracija padne ispod praga"
+}
