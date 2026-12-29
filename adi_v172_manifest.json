@@ -16,10 +16,20 @@
                          88
                      ],
     "uklanjanje_slabih_kubita":  false,
-    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO",
     "sha256_izvor":  "4de570644ae5ef88e558765404e59555ff315a4a69afac3d7ceb03e0712e8416",
     "sha256_cilj":  "1a54f4be838897ec0ae0db3a6ab689bfbc7232c8c80cc453ec7ba050616db22e",
     "izlaz_json":  "adi_v172_fez_bfs_readout.json",
     "trampolina_json":  "trampolina_418_ibm_fez_v172.json",
-    "status_joba":  "SPREMNO"
+    "balans_jedinice":  0,
+    "balans_nule":  0,
+    "flash_sigil":  "SIGIL",
+    "job_id":  "dcpr0uh0gkds738km8lg",
+    "status_joba":  "ZAVRSENO",
+    "F":  0,
+    "z_score":  17.36,
+    "hamming":  9.1301,
+    "hamming_korigovani":  7.0501,
+    "smetnja_veza":  0,
+    "status_prag":  "NIJE_DOKAZANO",
+    "sha256_izlaz_json":  "8f4137552d3e88e90f333f58c5f553b158efdb10404f473e21fdbdc14f77045d"
 }
