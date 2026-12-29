@@ -14,4 +14,4 @@ print(f"VAGA zapis: {ADI_CODE}=418 | ogledalo={ogledalo} (nije vaga)")
 print(f"VAGA egzaktna A/B: {vaga_egzaktna:.4f} | A={exact_A_count} B={exact_B_count}")
 print(f"VAGA bitova: {vaga_bitova:.4f} | prosjek jedinica={prosjek_jedinica:.2f}")
 print(f"VAGA sfera: {vaga_sfera:.4f}")
-print(f"VAGA UKUPNA (najslabija): {vaga_ukupna:.4f}")
+print(f"VAGA UKUPNA (najslabija): {vaga_ukupna:.4f}")2026-12-29T12:54:52 | commit=6b70152 | job=dcpoemk12kfc73cgq2rg | F=0,250295 | json_sha256=d11c64389134f76f745312a58bb4760eac585b3a6df59ee17e548b6f44e359eb | md_sha256=c01ccdc40b9d06bca68f88f0547b76e71246d3fe44e764fc5827e1b492ad6f42 | qp=1
