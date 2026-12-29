@@ -10,6 +10,10 @@
     "sha256_izvor":  "d5bb20aaa9152dd9a2fbd350a7331daf7d66860937c7ae589e2579320ad2a1bc",
     "cilj":  "adi_v167_kingston_ablacija.py",
     "sha256_cilj":  "469660e0fd59dc50f89c9d5dddf117971edc23b7bf79261fe822b5eb42a75644",
-    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO",
-    "ablacioni_korak":  "XY4_dd_enable_True_bez_twirlinga"
+    "ablacioni_korak":  "XY4_dd_enable_True_bez_twirlinga",
+    "izlaz_json":  "adi_v167_kingston_ablacija.json",
+    "sha256_izlaz_json":  "0aa07a01042b56814499b11624649b48e1c91f054c1eb6a4af311cffe7d9766d",
+    "job_id":  "dcpq3nqqamls73fn0800",
+    "F":  0.249545,
+    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO"
 }

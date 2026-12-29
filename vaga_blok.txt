@@ -16,3 +16,4 @@ print(f"VAGA bitova: {vaga_bitova:.4f} | prosjek jedinica={prosjek_jedinica:.2f}
 print(f"VAGA sfera: {vaga_sfera:.4f}")
 print(f"VAGA UKUPNA (najslabija): {vaga_ukupna:.4f}")2026-12-29T12:54:52 | commit=6b70152 | job=dcpoemk12kfc73cgq2rg | F=0,250295 | json_sha256=d11c64389134f76f745312a58bb4760eac585b3a6df59ee17e548b6f44e359eb | md_sha256=c01ccdc40b9d06bca68f88f0547b76e71246d3fe44e764fc5827e1b492ad6f42 | qp=1
 2026-12-29T12:57:03 | head=a4e1b52 | job=dcpoemk12kfc73cgq2rg | F=0.250295 | json_sha256=d11c64389134f76f745312a58bb4760eac585b3a6df59ee17e548b6f44e359eb | md_sha256=6f1dd5c828c06f3c3bc5d28b2fef2743ece2073b3694e4465cf18b4f3dd17afb | qp=1
+2026-12-29T13:11:50 | v167 | job=dcpq3nqqamls73fn0800 | F=0.249545 | status=NIJE_DOKAZANO | v166_json_sha256=d11c64389134f76f745312a58bb4760eac585b3a6df59ee17e548b6f44e359eb | v167_json_sha256=0aa07a01042b56814499b11624649b48e1c91f054c1eb6a4af311cffe7d9766d | qp=1
