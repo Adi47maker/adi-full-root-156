@@ -9,6 +9,7 @@
     "izvor":  "adi_v166_kingston_depth.py",
     "sha256_izvor":  "d5bb20aaa9152dd9a2fbd350a7331daf7d66860937c7ae589e2579320ad2a1bc",
     "cilj":  "adi_v167_kingston_ablacija.py",
-    "sha256_cilj":  "d5bb20aaa9152dd9a2fbd350a7331daf7d66860937c7ae589e2579320ad2a1bc",
-    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO"
+    "sha256_cilj":  "469660e0fd59dc50f89c9d5dddf117971edc23b7bf79261fe822b5eb42a75644",
+    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO",
+    "ablacioni_korak":  "XY4_dd_enable_True_bez_twirlinga"
 }

@@ -207,7 +207,7 @@ def glavni_run():
     sampler.options.default_shots = SHOTOVI
     sampler.options.twirling.enable_gates = False
     sampler.options.twirling.enable_measure = False
-    sampler.options.dynamical_decoupling.enable = False
+    sampler.options.dynamical_decoupling.enable = True
     sampler.options.dynamical_decoupling.sequence_type = "XY4"
     from qiskit import QuantumCircuit as _QC
     _kal = _QC(BROJ_KUBITA)
