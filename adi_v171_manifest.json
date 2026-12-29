@@ -1,0 +1,19 @@
+{
+    "verzija":  "v171",
+    "izvor":  "adi_v169_fez_bfs.py",
+    "cilj":  "adi_v171_fez_bfs_balans.py",
+    "backend":  "ibm_fez",
+    "rutina":  "BFS_BALANS_HAMMING",
+    "shots":  100000,
+    "swap":  0,
+    "qp":  1,
+    "binarno":  "110100010",
+    "cilj_balans":  "78=78",
+    "cilj_metrika":  "smanjenje_hamminga_i_smetnja_veza",
+    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO",
+    "sha256_izvor":  "92c515c5b76e9b4f558efacd90c1373025a9b8c9cff6bf69cb2d02df72ded0c6",
+    "sha256_cilj":  "4de570644ae5ef88e558765404e59555ff315a4a69afac3d7ceb03e0712e8416",
+    "izlaz_json":  "adi_v171_fez_bfs_balans.json",
+    "trampolina_json":  "trampolina_418_ibm_fez_v171.json",
+    "status_joba":  "SPREMNO"
+}
