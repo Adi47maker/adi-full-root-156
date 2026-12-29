@@ -14,5 +14,13 @@
     "sha256_cilj":  "92c515c5b76e9b4f558efacd90c1373025a9b8c9cff6bf69cb2d02df72ded0c6",
     "izlaz_json":  "adi_v169_fez_bfs.json",
     "trampolina_json":  "trampolina_418_ibm_fez.json",
-    "status_joba":  "SPREMNO"
+    "job_id":  "dcpqf0qqamls73fn0khg",
+    "zadnji_job_id":  "dcpqf0qqamls73fn0khg",
+    "status_joba":  "ZAVRSENO",
+    "F":  0.250495,
+    "z_score":  24.03,
+    "hamming":  9.0648,
+    "hamming_korigovani":  7.0132,
+    "smetnja_veza":  5.6593,
+    "sha256_izlaz_json":  "9fe81b797d4f2a47b34043c7972ee353a13df8a585a574d01f8d472cd9ea4314"
 }

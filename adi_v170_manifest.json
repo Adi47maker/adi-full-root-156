@@ -1,0 +1,16 @@
+{
+    "verzija":  "v170",
+    "izvor":  "adi_v169_fez_bfs.py",
+    "cilj":  "adi_v170_fez_bfs_200k.py",
+    "backend":  "ibm_fez",
+    "rutina":  "BFS",
+    "shots":  200000,
+    "swap":  0,
+    "qp":  1,
+    "binarno":  "110100010",
+    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO",
+    "sha256_izvor":  "92c515c5b76e9b4f558efacd90c1373025a9b8c9cff6bf69cb2d02df72ded0c6",
+    "sha256_cilj":  "af4861dd79ad94f8fe332bc1112376ae77de759e75faaa9e6d85d26f1531e3f9",
+    "izlaz_json":  "adi_v170_fez_bfs_200k.json",
+    "status_joba":  "SPREMNO"
+}
