@@ -1,0 +1,11 @@
+{
+  "verzija": "v163",
+  "backend": "ibm_fez",
+  "qp": 1,
+  "izvor": "adi_v162_auto_filter.py",
+  "sha256_izvor": "ff403be4a2d122138219638c153fade80f3f42332ff9aa20315343be87143483",
+  "cilj": "adi_v163_fez_auto_filter.py",
+  "sha256_cilj": "c4329cb16c5e52cd95aaf3cecbc0209974adda56b27a55a228983696a2358d82",
+  "json": "adi_v163_fez_auto_filter.json",
+  "prag_cz": 0.9
+}
