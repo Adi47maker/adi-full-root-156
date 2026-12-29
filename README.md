@@ -43,3 +43,17 @@ PROOF-SIGIL: 0615769c3fedcb01b42456718b5810efe1c39a5672347a21c396484f9cc1143b
 | dcodpqss3rfc73bhppc0 | A 78 | 30.63 |
 
 qp = 1
+
+### Iteracije v175-v177 (ibm_fez -> ibm_kingston, qp = 1)
+
+- **Identitet i parametri:** Adi Karic 418 (`110100010`), `qp = 1`, `swap = 0`, `shots = 100000`, otkljucan kubit `32`, bez uklanjanja slabih kubita.
+- **Prag istine:** `F < 0.5 -> NIJE_DOKAZANO` (visepartijska zapletenost nije dokazana).
+- **Evidencija:** `vaga_blok.txt`, `adi_full_root_evidencija.csv`, `adi_evidencija_prosirena.csv` i `v175_v176_v177_usporedba.md` (`HEAD -> main`: `e7f172d`).
+
+| Verzija | Backend | Job ID | F | z-score | Hamming (kor.) | sm_veza | Balans (1 / 0) | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| v175 | `ibm_fez` | `dcprcgs12kfc73cgt990` | 0,251215 | 2,74 | 9,6442 (7,2312) | 6,2387 | 76,1121 / 79,8879 | `NIJE_DOKAZANO` |
+| v176 | `ibm_kingston` | `dcprfoiqamls73fn1ug0` | 0,25 | 20,37 | 10,6405 (8,7293) | 0 | 78,6311 / 77,3689 | `NIJE_DOKAZANO` |
+| v177 | `ibm_kingston` | `dcprlniqamls73f` | 0,25 | 30,57 | 10,1582 (8,6236) | 0 | 78,5348 / 77,4652 | `NIJE_DOKAZANO` |
+
+- **Zakljucak:** Povratak na `ibm_kingston` (`v176`-`v177`) sveo je `sm_veza` na `0`, podigao `z-score` na `30,57` i priblizio balans ciljnoj vagi `78=78` (`78,5348 / 77,4652`). Kvota za `open-instance` ostaje na `0.00 RUs` do reseta `1/23/27, 6:13 PM`.
