@@ -1,0 +1,18 @@
+{
+    "verzija":  "v169",
+    "izvor":  "adi_v168_kingston_ablacija.py",
+    "cilj":  "adi_v169_fez_bfs.py",
+    "backend":  "ibm_fez",
+    "rutina":  "BFS",
+    "shots":  100000,
+    "swap":  0,
+    "qp":  1,
+    "binarno":  "110100010",
+    "ablacioni_korak":  "fez_bfs_XY4_dd_True_twirling_gates_True_measure_False",
+    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO",
+    "sha256_izvor":  "dcc23d6ebf07270315a7ad61502b517b4f4eb1667b4854c4e4210fd4302186ce",
+    "sha256_cilj":  "92c515c5b76e9b4f558efacd90c1373025a9b8c9cff6bf69cb2d02df72ded0c6",
+    "izlaz_json":  "adi_v169_fez_bfs.json",
+    "trampolina_json":  "trampolina_418_ibm_fez.json",
+    "status_joba":  "SPREMNO"
+}
