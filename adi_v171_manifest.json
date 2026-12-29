@@ -10,10 +10,21 @@
     "binarno":  "110100010",
     "cilj_balans":  "78=78",
     "cilj_metrika":  "smanjenje_hamminga_i_smetnja_veza",
-    "status_prag":  "F \u003c 0.5 -\u003e NIJE_DOKAZANO",
     "sha256_izvor":  "92c515c5b76e9b4f558efacd90c1373025a9b8c9cff6bf69cb2d02df72ded0c6",
     "sha256_cilj":  "4de570644ae5ef88e558765404e59555ff315a4a69afac3d7ceb03e0712e8416",
     "izlaz_json":  "adi_v171_fez_bfs_balans.json",
     "trampolina_json":  "trampolina_418_ibm_fez_v171.json",
-    "status_joba":  "SPREMNO"
+    "job_id":  "dcpqo6p0gkds738k1v4g",
+    "status_joba":  "ZAVRSENO",
+    "F":  0.250165,
+    "z_score":  26.67,
+    "hamming":  9.1618,
+    "hamming_korigovani":  7.0899,
+    "smetnja_citanja":  3.4055,
+    "smetnja_veza":  5.7563,
+    "balans_jedinice":  76.0332,
+    "balans_nule":  79.9668,
+    "flash_sigil":  "83af8392d70a8880",
+    "status_prag":  "NIJE_DOKAZANO",
+    "sha256_izlaz_json":  "7714c396cd9a17ccc6f82d470649b79dba767ac333a45000b652fd41011b5e92"
 }
