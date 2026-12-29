@@ -1,0 +1,13 @@
+{
+  "verzija": "v164",
+  "backend": "ibm_kingston",
+  "qp": 1,
+  "shots": 100000,
+  "izvor": "adi_v162_auto_filter.py",
+  "sha256_izvor": "ff403be4a2d122138219638c153fade80f3f42332ff9aa20315343be87143483",
+  "cilj": "adi_v164_svi_kubiti.py",
+  "sha256_cilj": "94509b06961d636b4bf2fa5f55a04c189367d8b09f71c4e2acac48534fb5bc9b",
+  "json": "adi_v164_svi_kubiti.json",
+  "prag_cz": 0.9,
+  "kubit_32": "otkljucan"
+}
