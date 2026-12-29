@@ -12,5 +12,13 @@
     "sha256_izvor":  "469660e0fd59dc50f89c9d5dddf117971edc23b7bf79261fe822b5eb42a75644",
     "sha256_cilj":  "dcc23d6ebf07270315a7ad61502b517b4f4eb1667b4854c4e4210fd4302186ce",
     "izlaz_json":  "adi_v168_kingston_ablacija.json",
-    "status_joba":  "SPREMNO"
+    "job_id":  "dcpq9j1fk25c7381a4tg",
+    "zadnji_job_id":  "dcpq9j1fk25c7381a4tg",
+    "status_joba":  "ZAVRSENO",
+    "F":  0.249285,
+    "z_score":  28.5,
+    "hamming":  10.2944,
+    "hamming_korigovani":  8.1399,
+    "smetnja_veza":  7.0833,
+    "sha256_izlaz_json":  "414ee2cd6b7ee2f8e7d1e7e4d8b22c5ce540d55c46c42241515ff88cc8337295"
 }
