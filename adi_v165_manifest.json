@@ -1,0 +1,13 @@
+{
+  "verzija": "v165",
+  "backend": "ibm_fez",
+  "qp": 1,
+  "shots": 100000,
+  "kubit_32": "otkljucan",
+  "izvor": "adi_v164_svi_kubiti.py",
+  "sha256_izvor": "6607ffac3affb8b39930cc53421bb676b62b148e7449674ea6ed56489e2b8251",
+  "cilj": "adi_v165_fez_bfs_100k.py",
+  "sha256_cilj": "8da2410f4fd9ee854a2bbc337fa8e050ef0d114fac7c0c91ae73f24ae0e11f75",
+  "json": "adi_v165_fez_bfs_100k.json",
+  "prag_cz": 0.9
+}
