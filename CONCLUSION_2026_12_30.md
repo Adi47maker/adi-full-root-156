@@ -76,3 +76,11 @@ ibm_kingston i ibm_fez BFS, seed 418, vaga 78|0|78,
 Istina suma: cilj je istina, istinite vrijednosti,
 zdravi kubiti svih 156, nijedno jednako prekriveno ni
 prekrizeno, qp = 1.
+
+## Dopuna poslije Napomene istine
+
+- Napomena u INDEX izmjerena i istinita: korijen 633 fajla, 356 PY, 170 JSON, 35 CSV, 33 TXT, 23 MD, backup repo 12, roditelj 33 foldera i 4435 fajlova, originali se ne brisu.
+- Token je bio upisan u adi_v194.py red 10, duzine 44, uklonjen, sada iz okoline IBM_QUANTUM_TOKEN, broj dodjela tokena u kodu 0, stari token se opoziva na 【entity-IBM¦canonical_name=IBM】 strani.
+- Rupe u nizu izmjerene: 178-183, 185-187, 191 nemaju fajl u repou, imaju 159-177, 184, 188-190, 192-196.
+- Najnoviji krug 9 od 9, 96.38 s, palo 0, manifest 416, sigil OK 416, PY 360 losa sintaksa 0, SUM 324, SUM sa kvacicom 201, fajlova u gitu 637, nepostojeci 0, najbolji krug ostaje 75.66 s.
+- Git 0 0, zadnji commit 15411db, lokalno = GitHub, cisto, svih 156 ostaje, nijedno jednako prekriveno ni prekrizeno, qp = 1.
