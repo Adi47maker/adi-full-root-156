@@ -1,7 +1,7 @@
 # PROVJERI STRUKTURU qp = 1
-# Cipovi, mozak, stabla, korijen, tuneli, veze, trajnost,
-# istrajnost, prazan prostor, 0 na svom mjestu.
-# Jedan prolaz kroz fajlove, svi pojmovi odjednom.
+# Cip, mozak, stablo, korijen, tunel, veze, trajnost,
+# prazan prostor, 0 na svom mjestu.
+# Jedan prolaz, fajl se cita jednom kao bajtovi.
 # Lokalno, bez JOB, bez RU. Nista ne mijenja, samo cita.
 import os
 import re
@@ -21,7 +21,7 @@ u_gitu = subprocess.check_output(
 ).splitlines()
 
 pojmovi = [
-    "cip", "čip", "mozak", "brain",
+    "čip", "ćip", "mozak", "brain",
     "stablo", "stabla", "tree", "bfs",
     "korijen", "korjen", "root",
     "tunel", "tunnel",
@@ -32,7 +32,7 @@ pojmovi = [
     "vaga", "balans",
     "ćelija", "celija", "ćelije", "celije", "cell",
     "neuron", "neuroni", "sinapsa", "sinapse", "synapse",
-    "dendrit", "akson", "axon", "dnk", "dna",   
+    "dendrit", "akson", "axon", "dnk", "dna",
 ]
 
 tekst_fajlovi = [
@@ -41,21 +41,25 @@ tekst_fajlovi = [
 ]
 
 # najduzi pojam prvi, da istrajnost ne pojede trajnost
+pojmovi_b = {p.encode("utf-8"): p for p in pojmovi}
 uzorak = re.compile(
-    "|".join(re.escape(p) for p in sorted(pojmovi, key=len, reverse=True))
-)
+    b"|".join(re.escape(p) for p in
+              sorted(pojmovi_b, key=len, reverse=True)))
 
 pojava = {p: 0 for p in pojmovi}
 fajlova = {p: 0 for p in pojmovi}
 samo_razmaci = []
 
 for f in tekst_fajlovi:
-    sadrzaj = open(f, encoding="utf-8", errors="ignore").read().lower()
-    if sadrzaj.strip() == "":
+    sadrzaj = open(f, "rb").read().lower()
+    sadrzaj = sadrzaj.replace(
+        "Ć".encode("utf-8"), "ć".encode("utf-8")).replace(
+        "Č".encode("utf-8"), "č".encode("utf-8"))
+    if not sadrzaj.strip():
         samo_razmaci.append(f)
     nadjeno_u_fajlu = set()
     for pogodak in uzorak.finditer(sadrzaj):
-        pojam = pogodak.group(0)
+        pojam = pojmovi_b[pogodak.group(0)]
         pojava[pojam] += 1
         nadjeno_u_fajlu.add(pojam)
     # istrajnost u sebi nosi trajnost, istina se vraca
