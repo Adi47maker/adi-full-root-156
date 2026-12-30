@@ -3,6 +3,10 @@
 qp = 1. Najnovije gore.
 
 ## 2026-12-30
+- adi_v196_teret_puls.py napravljena od Adi_V85, kolo isto, u JSON snima coupling, readout po kubitu, edge_error, depth, owner, owner_center, edges, members, puls razlika 0.4180
+- VEZE_SVI_SEGMENTI.md: mozak, master mind, fles mozak, puls srce mozak 0101/1010, teret centra i vlasnik
+- Zdravlje svih 156 izmjereno iz v85 i v84, slabi centri bez H 112, 146, 113, 121, 130, 131, vaga greske lijevo 2.36216 desno 4.725, nista prekriveno ni prekrizeno
+- Duplikati obrisani, dokaz 0 grupa duplikata, LICENSE, release v177
 
 - Provjeren cijeli repo kroz CMD: 765 fajlova u korijenu, 771 u Gitu
 - 400 PY, 239 JSON, 66 CSV, 32 TXT, 13 MD, 13 slika i video

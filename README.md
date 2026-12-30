@@ -17,6 +17,8 @@ Stanje 2026-12-30: niz do v177.
 Svaka verzija v159 do v177 ima skriptu, JSON rezultat i manifest.
 Zadnje mjerenje: v177 ibm_kingston balans ablacija, z=30.57, bal=78.5348/77.4652.
 Prije toga: v176 kingston z=20.37, v173 i v174 fez BFS balans.
+Nova skripta: adi_v196_teret_puls.py, kolo F B C F kao V85, centri A37 i A38, NO_H 24, u JSON snima vezu coupling, readout po kubitu, edge_error, depth, owner, owner_center, edges, members, puls 0101/1010 razlika 0.4180, vaga 78|0|78. Local provjera prosla, JOB nije poslan, qp = 1.
+Veze svih segmenata: VEZE_SVI_SEGMENTI.md, mozak, srce, puls, teret, jezik, 【entity-Panini¦canonical_name=Panini】, Da Vinci, atom, molekula.
 
 Pocni ovdje:
 - INDEX.md, mapa cijelog repoa

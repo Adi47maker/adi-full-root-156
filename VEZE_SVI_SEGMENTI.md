@@ -157,6 +157,13 @@ vaga 78|0|78, measured to v177, qp = 1
 - Skripte provjeri_teret.py i provjeri_owner.py mjere
   teret lokalno, qp = 1.
 
+## 12 V196 teret puls
+
+- adi_v196_teret_puls.py je kopija Adi_V85 kola F B C F, centri A37 i A38 centar 23, NO_H 24, puls 0101/1010, vaga 78|0|78, seed 418, shots 100000, ibm_kingston.
+- Novo je samo snimanje istine veze u JSON: coupling, readout po kubitu, edge_error, depth, owner, owner_center, edges, members, puls razlika 0.4180.
+- Local provjera prosla 2026-12-30, GENESIS 5117bc0565840530, CODE fbab8a704fafc4c1, parent sigil 0d8ba266f07c9b21 od V85, lanac nije prekinut.
+- Zadnje mjerenje ostaje v177, JOB za V196 nije poslan, kvota open-instance 0.00 RUs, ceka komandu, qp = 1.
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,

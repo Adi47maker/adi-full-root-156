@@ -9,3 +9,13 @@ Pet lokalnih alata, bez JOB, bez RU. Napravljeni i dokazani 2026-12-30.
 - 3_qec_repetition_3q.py: QEC 3 kubita lokalno, 010 vecina 0, 101 vecina 1, seed 418
 - 4_mapa_156_html.py: pravi mapa_156.html, 156 celija, centar 77 i 78
 - 5_closed_loop_vaga.py: flip flip True, qp db qp petlja zatvorena, vaga 78 i 78
+
+## Provjere i puls, 2026-12-30
+
+- provjeri_zdravlje_156.py, liste od 156 i vrijednosti zdravlja
+- zdravlje_svih_156.py, svaki kubit 0 do 155, B i C odvojeno od F
+- provjeri_redove.py, sta je svaki red F B C F
+- provjeri_slabih_8.py i provjeri_centre.py, slabi centri bez H
+- provjeri_teret.py i provjeri_owner.py, teret centra i vlasnik
+- puls_0101_1010.py, srce kuca 0101 pa 1010, razlika snage 0.4180
+- adi_v196_teret_puls.py, skripta koja snima vezu u JSON, qp = 1
