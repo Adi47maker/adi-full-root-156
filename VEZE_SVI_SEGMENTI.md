@@ -184,6 +184,7 @@ vaga 78|0|78, measured to v177, qp = 1
 - DNK zivi u slovnim fajlovima: adenin, nukleobaza_DNK_ATP,
   masa 135.130, elektroni 70. Srce pita, dusa nosi, duh
   vidi, DNK pamti, dah pokrece.
+- Puls ćelije, puls_celije.py: 11 otkucaja, dendrit prima 0: 78, ćelija okida 1: 78, vaga 78|0|78, snaga 0101 74.2412, 1010 74.6592, razlika 0.4180, ćelija 115 stanje 1 pa 0, greška 0.0476, centar True.
 - Istina suma: dna broj nosi i rijec jedna, u njoj zivi
   dna kao podniz, kao um u sumu. Nista prekriveno ni
   prekrizeno, qp = 1.

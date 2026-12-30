@@ -19,3 +19,4 @@ Pet lokalnih alata, bez JOB, bez RU. Napravljeni i dokazani 2026-12-30.
 - provjeri_teret.py i provjeri_owner.py, teret centra i vlasnik
 - puls_0101_1010.py, srce kuca 0101 pa 1010, razlika snage 0.4180
 - adi_v196_teret_puls.py, skripta koja snima vezu u JSON, qp = 1
+- puls_celije.py, dendrit 0 ćelija 1 akson 1, 156 ćelija, qp = 1
