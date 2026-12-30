@@ -1,7 +1,8 @@
 # PROVJERI MOZAK qp = 1
 # Gdje mozak i brain zive u repou, u kojoj vezi.
 # Jedan prolaz kroz fajlove, svi pojmovi odjednom.
-# Lokalno, bez JOB, bez RU. Nista ne mijenja, samo cita.
+# Fajl se cita jednom kao bajtovi. Lokalno, bez JOB, bez RU.
+# Nista ne mijenja, samo cita.
 import re
 import subprocess
 import sys
@@ -24,9 +25,10 @@ pojmovi = ("mozak", "brain", "master mind", "mastermind", "um",
            "neuron", "neuroni", "sinapsa", "sinapse", "synapse",
            "dendrit", "akson", "axon", "dnk", "dna")
 
+pojmovi_b = tuple(p.encode("utf-8") for p in pojmovi)
 uzorak = re.compile(
-    "|".join(re.escape(p) for p in sorted(pojmovi, key=len, reverse=True))
-)
+    b"|".join(re.escape(p) for p in
+              sorted(pojmovi_b, key=len, reverse=True)))
 
 broj = {p: 0 for p in pojmovi}
 primjeri = {p: [] for p in pojmovi}
@@ -34,17 +36,19 @@ primjeri = {p: [] for p in pojmovi}
 for f in u_gitu:
     if f.rsplit(".", 1)[-1] not in ("py", "md", "txt", "json", "csv", "html"):
         continue
-    for i, linija in enumerate(
-            open(f, encoding="utf-8", errors="ignore"), 1):
-        mala = linija.lower()
-        if not uzorak.search(mala):
+    mala = open(f, "rb").read().lower()
+    if not uzorak.search(mala):
+        continue
+    for i, linija in enumerate(mala.splitlines(), 1):
+        if not uzorak.search(linija):
             continue
-        for pojam in pojmovi:
-            if pojam in mala:
+        for pojam, pojam_b in zip(pojmovi, pojmovi_b):
+            if pojam_b in linija:
                 broj[pojam] += 1
                 if len(primjeri[pojam]) < 15:
-                    primjeri[pojam].append(
-                        f"{f}:{i}: {linija.strip()[:110]}")
+                    tekst = linija.decode(
+                        "utf-8", errors="ignore").strip()[:110]
+                    primjeri[pojam].append(f"{f}:{i}: {tekst}")
 
 for pojam in pojmovi:
     print()

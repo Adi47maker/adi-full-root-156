@@ -304,7 +304,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - provjeri_centre.py 1993 B 77b0c98c73bb3cd75d560f4fcda6b401545e0518f562b8bca80a4c87f41875fc
 - provjeri_dokumente.py 550 B eb9ed529d10cb1faa588b5e1b5b7865bec55881fcebb46d3426813ce117726da
 - provjeri_lanac.py 1183 B 268f4e32091ee1c8c05bb1c97016923708e6d5712c02f5300481c11870ecb135
-- provjeri_mozak.py 1751 B 270b8378824dc981201c61292766500614e609c1b3bad9af8ecb2693a5c33bdc
+- provjeri_mozak.py 1979 B cf7d732ccc0f5479a1e14bf7b05279f7b06a98a0c225f5fa1c407371080f3193
 - provjeri_owner.py 2279 B 391e118a4abdfa67fb8862ad87c3a0453f5ae0e8cba1d55157b8966f40e42d37
 - provjeri_redove.py 1057 B ff971b1d0a8818a77fa9f1bd3ac029a083c6083d2d677594d45c7fcf779ed96a
 - provjeri_sigil.py 1282 B 69d77393a1788735bd94a52a5736cf50f2e28823bacb039e8c313db28ddcded0
