@@ -36,6 +36,13 @@ Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
 - GITHUB_EXPORT_ADI47MAKER_20261226_205803 - arhiva v7-v21
 - FULL_ROOT_MASTER_ARHIVA_20261226_194635.json i .csv
 
+## Provjere i krug
+- provjeri_sve.py - krug svih 9 provjera u jednoj komandi, proslo 9 od 9, palo 0, ukupno 84.2 s, git 0 0, qp = 1
+- provjeri_sigil.py, provjeri_baze.py, provjeri_strukturu.py, provjeri_lanac.py, provjeri_mozak.py, zdravlje_svih_156.py, puls_0101_1010.py, puls_celije.py, adi_v196_teret_puls.py
+- ALATI.md - lista alata i provjera
+- VEZE_SVI_SEGMENTI.md - veze svih segmenata, mozak, srce, puls, teret, jezik, Panini, Da Vinci, atom, molekula
+- adi_v196_teret_puls.py - nova skripta, teret i puls, local provjera prolazi, JOB nije poslan
+
 ## Napomena
 
 Korijen ima 765 fajlova: 400 PY, 239 JSON, 66 CSV, 32 TXT, 13 MD, 13 slika i video.
