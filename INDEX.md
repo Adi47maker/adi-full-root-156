@@ -24,6 +24,7 @@ Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
 
 ## Zakljucci
 
+- CONCLUSION_2026_12_30.md - zakljucak sadasnjeg stanja, v177 zadnje mjerenje, v196 spremna, krug 9 od 9, 75.66 s, qp = 1
 - CONCLUSION_V18.md, V21, V22, V23, V24_V25_V28
 - DOKAZ_FULL_ROOT_418.md
 - v175_v176_v177_usporedba.md

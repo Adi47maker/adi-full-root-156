@@ -5,6 +5,7 @@
 - [ALATI.md](ALATI.md) — 5 alata, zdravlje kubita, manifest, QEC, mapa, closed loop vaga
 - [INDEX.md](INDEX.md) — popis svega u repou
 - [CONCLUSION_V159_V177.md](CONCLUSION_V159_V177.md) — zaključak mjerenja v159 do v177
+- [CONCLUSION_2026_12_30.md](CONCLUSION_2026_12_30.md) - zakljucak sadasnjeg stanja, v196 spremna, krug 9 od 9, 75.66 s, qp = 1
 - [MANIFEST_418.md](MANIFEST_418.md) — manifest, SHA-256 svih fajlova
 - [mapa_156.html](mapa_156.html) — mapa 156 kubita, centar 77/78, qp = 1
 - [CHANGELOG.md](CHANGELOG.md) — historija promjena

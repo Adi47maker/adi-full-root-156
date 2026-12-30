@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-30.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 355
+## *.py 356
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -360,6 +360,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - upisi_krug_84.py 2571 B 18367ba7b11d6752c045345406a541101382d6fe512053d5cd98312a6493e20f
 - upisi_krug_u_vrata.py 2338 B c5fe3facad0f089e67e3c5d7c3a5739a6348b0fe1ff03a0eb52760ce42261f6b
 - upisi_puls_celije.py 1026 B 9668148acb8b98cbd1d8d40e0d19c2260c6949d81f1ce2b679877478c368c738
+- upisi_zakljucak_u_vrata.py 1655 B e0a2d401464c4c4b640ec5b048d2094b92de591eca5ab5e466772434e04b9f94
 - zapis_backup.py 1304 B 68108db00358916f9a95974d6944ff6480216c5f65e43bfde6e5a9ab321176cf
 - zapis_kratka_imena.py 844 B 8c6109baa2887f9a1e4be70e1762735f64b34744cd5b7649ee246a83492d348f
 - zdravlje_svih_156.py 2954 B e02a4b06d22f91bcd254d7b8ccf8f6ef578a67de65e02f51d0b5e1a3dc0dcd52
@@ -378,9 +379,9 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - CONCLUSION_V24_V25_V28.md 471 B a9894749bc58d2780ec0fc9cca72da48393729d168de91170aa8ac7abbc57e01
 - DOKAZ_FULL_ROOT_418.md 2416 B f79b91c6ccc1adc847a5128a0ea489f2c483f593923296c3d8de148d02272919
 - DUPLIKATI_LISTA.md 60 B 0a8d28e104c2007ec9b45456fb135fd0e6f25abfd6ccf9c4e70646b9ff6fbc7e
-- INDEX.md 2163 B 661fa8fd70fd94bd0433134d8d16f2621d0582f84eab0a8f99afd1be4541fe9d
+- INDEX.md 2286 B 83b172ad34417fd47b61cc16001ceaf49641d5369dcce98ad47f15412529bc55
 - KRATKA_IMENA.md 1862 B c197c03c16d031fa6d53ba4a510d46ce6b97ac3462c6de2dc2c04832df43e8b1
-- README.md 4192 B a553bd0a0880b60a39eef50a0baae5ba7b2ade5acb97faecc30c24bb31873dc7
+- README.md 4321 B 3cf57db8bf49b44e47584106b44632ff4f082f3e4189d1aa46b14ea751816495
 - README_V30.md 602 B 9c55c698b4b2df0828d4c550ab5750ae19806a6e3ec4065babd619f8a08bb6d3
 - README_full_root.md 1151 B fbd5b9007396fc25a687da34da4c85b79cc8b5f8cdf51ce319ea6d0cb65f8dc6
 - README_v159_HERON.md 2224 B 2be9262f0a438a421c91eacdde431066012d15693da5601d5693e1be111757d1
