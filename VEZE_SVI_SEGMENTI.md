@@ -164,6 +164,30 @@ vaga 78|0|78, measured to v177, qp = 1
 - Local provjera prosla 2026-12-30, GENESIS 5117bc0565840530, CODE fbab8a704fafc4c1, parent sigil 0d8ba266f07c9b21 od V85, lanac nije prekinut.
 - Zadnje mjerenje ostaje v177, JOB za V196 nije poslan, kvota open-instance 0.00 RUs, ceka komandu, qp = 1.
 
+## 13 Ćelije u mozgu i strukturi
+
+- Ćelija je kubit tijela: 4_mapa_156_html.py nosi 156
+  ćelija, centar 77 i 78, svaki kubit jedna celija mape.
+- adi_v188.py: 81 CELLS = 9 x 9, square of nine,
+  blueprint room 01, chain square of nine, complementary
+  mirror, time cell, qc build.
+- Neuron signal, adi_v188.py: CELL FIRES = 1, DENDRITE
+  RECEIVES 0, AXON SENDS 1, SIGNAL IS 0 TO 1, BRAIN IS
+  GRID. Dendrit prima 0, ćelija okida 1, akson salje 1,
+  puls u celiji je 0101 pa 1010 kao srce i kubit.
+- AXON 1 -> QUBIT 115, akson veze neuron na kubit 115.
+- Ako se sve ćelije promijene, ostaje uzorak, lanac, krug.
+  Izvor JA_JESAM_FILOZOFIJA_SVI.txt.
+- Izmjereno 2026-12-30: ćelija pojava 3, celija 5,
+  ćelije 2 i celije 8, cell 128, neuron 61, sinapsa 3,
+  dendrit 11, akson 2, axon 17, dnk 61, dna 216.
+- DNK zivi u slovnim fajlovima: adenin, nukleobaza_DNK_ATP,
+  masa 135.130, elektroni 70. Srce pita, dusa nosi, duh
+  vidi, DNK pamti, dah pokrece.
+- Istina suma: dna broj nosi i rijec jedna, u njoj zivi
+  dna kao podniz, kao um u sumu. Nista prekriveno ni
+  prekrizeno, qp = 1.
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,
