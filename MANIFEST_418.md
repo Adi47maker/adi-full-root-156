@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-30.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 357
+## *.py 358
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -354,6 +354,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - super_full_root_v9.py 8248 B 5f4c0140a803bd338154a1335b1a56f1996678ed0bf402ee32cea0141b4591c3
 - superpozicija_ibm.py 705 B e1ed369347a846b3086aacbe3bf157e7275ee6e41cb5d56fb325db397bf06c42
 - superpozicija_lokalno.py 500 B 2b8cfc529c096e92240b3ccfdb23ce75215dd58c40c15a3d0bb0e20fd067d373
+- upisi_backup_istina.py 955 B 6abbfa017dadb793b11e4fa348304ccbb8d04d0c086114aed6f359fe2e3c4558
 - upisi_index_krug.py 1367 B d1c585cd4cde7ec4ccccc16a9e8c33d6bb08e24acd11bfcc2ffc590b005bdedf
 - upisi_krug_111.py 2483 B 88ba3c368c9de33493dde63a44fbfc42414be394135222d3f50b64c7b874afc1
 - upisi_krug_75.py 2508 B 7325c00009c2b73935d5d3835c2e564815b5549c0e9e5c061349da4ec1740a7d
@@ -380,7 +381,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - CONCLUSION_V24_V25_V28.md 471 B a9894749bc58d2780ec0fc9cca72da48393729d168de91170aa8ac7abbc57e01
 - DOKAZ_FULL_ROOT_418.md 2416 B f79b91c6ccc1adc847a5128a0ea489f2c483f593923296c3d8de148d02272919
 - DUPLIKATI_LISTA.md 60 B 0a8d28e104c2007ec9b45456fb135fd0e6f25abfd6ccf9c4e70646b9ff6fbc7e
-- INDEX.md 2322 B b0c09e29920951d788b83fd8e6600716350bcbff083c07a63281d814d0766240
+- INDEX.md 2413 B 60da557047d12afe10c3b19386273777e40e98d18c598dbbe80402bfad83a841
 - KRATKA_IMENA.md 1862 B c197c03c16d031fa6d53ba4a510d46ce6b97ac3462c6de2dc2c04832df43e8b1
 - README.md 4321 B 3cf57db8bf49b44e47584106b44632ff4f082f3e4189d1aa46b14ea751816495
 - README_V30.md 602 B 9c55c698b4b2df0828d4c550ab5750ae19806a6e3ec4065babd619f8a08bb6d3

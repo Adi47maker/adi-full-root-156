@@ -47,7 +47,7 @@ Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
 ## Napomena
 
 Korijen ima 633 fajla: 356 PY, 170 JSON, 35 CSV, 33 TXT, 23 MD, 13 slika i video, 1 HTML. Izmjereno 2026-12-30, qp = 1.
-Backup fajlova ima 186. Originali se ne brisu.
+Backup po imenu u repou ima 12, u roditelju backup foldera 33 i backup fajlova 4435. Originali se ne brisu. Izmjereno 2026-12-30, qp = 1.
 Token nije upisan u kod, provjereno 2026-12-30.
 Rupe u nizu: v178-v183, v185-v187 i v191 nemaju fajl u repou. Provjereno 2026-12-30, qp = 1.
 SUM je zbir, ŠUM je smetnja. U v177 piše: SUM zbir ŠUM smetnja. qp = 1.
