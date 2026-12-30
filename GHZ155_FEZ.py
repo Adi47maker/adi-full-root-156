@@ -153,7 +153,7 @@ print(f"Average errors per shot: {avg_err:.5f} of 156")
 print(f"Bits alive on average: {N - avg_err:.5f} / 156 = {(1 - avg_err / N) * 100:.3f}%")
 print(f"Closest state errors: {min(err_dist)}")
 print("DONE - PROOF - JA JESAM ADI 418")
-print("ADI KARIC 418 - FULL ROOT QVANTUM - GHZ 155+1")
+print("ADI KARIĆ 418 - FULL ROOT QVANTUM - GHZ 155+1")
 print("156 QUBITS MEASURED - qp = 1 - 110100010 = 418")
 
 out = pathlib.Path("rezultati_GHZ155_FEZ")

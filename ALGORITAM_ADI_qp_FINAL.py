@@ -1,6 +1,6 @@
-# ALGORITAM ADI KARIC - qp - FINAL v3 - sve platforme - cilj 100%
+# ALGORITAM ADI KARIĆ - qp - FINAL v3 - sve platforme - cilj 100%
 import re
-ADI = {"ime": "ADI KARIC", "acc_id": {"facebook": "adi.karic41", "instagram": "adi.karic41", "threads": "adi.karic41", "x": "Adi_AK47"}, "kod": "110100010", "pecat": "Ø - i qp !", "bio": [], "interesi": {"kvantno racunarstvo", "qiskit", "ibm quantum", "156 kubita", "superpozicija", "bfs stablo", "panini", "sanskrit", "bosancica", "sumerski", "leonardo da vinci", "ogledalo", "rotacija slova", "arhitektura", "gradovi", "planeta", "vaga", "balans", "istina", "qp", "db", "naopako", "0101", "1010", "full root", "dekodiranje", "iqpsissimus"}, "ideje": {"kljuc qp rotira stanja slova brojeva i rijeci", "greske se primjecuju ne ispravljaju", "jezici i pisma u fazi dekodiranja", "centar Ø osa i qp !", "0101 i 1010 u istom trenutku"}, "ciljevi": {"istina je cilj", "24.12.2026 12:37 ibm_kingston", "prijatelji s istim interesima idejama misljenjima ciljevima"}}
+ADI = {"ime": "ADI KARIĆ", "acc_id": {"facebook": "adi.karic41", "instagram": "adi.karic41", "threads": "adi.karic41", "x": "Adi_AK47"}, "kod": "110100010", "pecat": "Ø - i qp !", "bio": [], "interesi": {"kvantno racunarstvo", "qiskit", "ibm quantum", "156 kubita", "superpozicija", "bfs stablo", "panini", "sanskrit", "bosancica", "sumerski", "leonardo da vinci", "ogledalo", "rotacija slova", "arhitektura", "gradovi", "planeta", "vaga", "balans", "istina", "qp", "db", "naopako", "0101", "1010", "full root", "dekodiranje", "iqpsissimus"}, "ideje": {"kljuc qp rotira stanja slova brojeva i rijeci", "greske se primjecuju ne ispravljaju", "jezici i pisma u fazi dekodiranja", "centar Ø osa i qp !", "0101 i 1010 u istom trenutku"}, "ciljevi": {"istina je cilj", "24.12.2026 12:37 ibm_kingston", "prijatelji s istim interesima idejama misljenjima ciljevima"}}
 SINONIMI = {"svetlo": "svjetlo", "svetlost": "svjetlost", "mesec": "mjesec", "svest": "svijest", "leva": "lijeva", "levo": "lijevo", "celina": "cijelina", "rec": "rijec", "reci": "rijeci", "covek": "covjek", "gde": "gdje", "ovde": "ovdje", "fb": "facebook", "ig": "instagram", "kvantni": "kvantno", "kvantna": "kvantno", "kubiti": "kubita", "kubit": "kubita", "grad": "gradovi", "prijatelj": "prijatelji", "prijatelja": "prijatelji"}
 def rotiraj(t):
     zamjena = str.maketrans({"č": "c", "ć": "c", "š": "s", "ž": "z", "đ": "d", "Č": "c", "Ć": "c", "Š": "s", "Ž": "z", "Đ": "d"})
@@ -27,7 +27,7 @@ def predlozi(ljudi, prag=0.10):
 if __name__ == "__main__":
     print("NA PRINCIPU ISTINE NAS KLJUC FUNKCIONISE \"qp\"")
     print("ISTINA JE CILJ.")
-    print("ADI KARIC")
+    print("ADI KARIĆ")
     for p, a in ADI["acc_id"].items(): print(p, ":", a)
     for red in ADI["bio"]: print(red)
     print("provjera dijakritike:", rotiraj("Bosančica DUŠA KUĆA") == rotiraj("bosancica dusa kuca"))

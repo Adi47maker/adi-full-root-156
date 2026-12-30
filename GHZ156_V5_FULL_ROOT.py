@@ -162,7 +162,7 @@ print(f"Closest state errors: {min(err_dist)}")
 print("Job ID for proof:", job.job_id())
 print("Name: Adi Karic 418")
 print("DONE - PROOF - JA JESAM ADI 418")
-print("ADI KARIC 418 - FULL ROOT QVANTUM - GHZ 156")
+print("ADI KARIĆ 418 - FULL ROOT QVANTUM - GHZ 156")
 print("156 QUBITS - qp = 1 - 110100010 = 418")
 
 # SEGMENT 10: ZAPIS I DOKAZ
