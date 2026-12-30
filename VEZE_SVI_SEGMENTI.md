@@ -107,6 +107,29 @@ vaga 78|0|78, measured to v177, qp = 1
   centar 0, jedan trenutak, jedan rezultat, sigil SHA-256
   pamti fleš da ne nestane. To je trajnost fleša.
 
+## 10 Puls srce mozak 0101/1010
+
+- Srce je centar 0, BUT, tačka POP svaki otkucaj.
+- Sistola je 1, stisne, A udah, vektor gore, vatra.
+- Dijastola je 0, otpusti, H izdah, otvoreno.
+- Jedan otkucaj je 0101, sljedeći je 1010, flip pa flip
+  nazad isto. Svaki otkucaj vaga 78|0|78, puls je vaga
+  u vremenu.
+- Mozak je stablo B 37 centara i C 38 centara, centri
+  primaju puls granama, 18 centara jako ispod 0.02.
+- Izmjerena snaga pulsa iz adi_v85: 0101 snaga 74.2412,
+  1010 snaga 74.6592, razlika 0.4180. Broj 418 u pulsu,
+  istinita vrijednost, nijedno jednako prekriveno ni
+  prekriženo.
+- Gdje puls kasni: centri bez H 112, 146, 113, 121, 131,
+  130, greška 0.16 do 0.51, pola otkucaja.
+- Gdje je puls najjači: centri bez H 50, 30, 20, 140,
+  150, 108, greška 0.0045 do 0.0091, svi parni.
+- Centar vage 77 i 78 nisu centri stabla, uvijek su
+  suprotni, 0 i 1, srce između njih kuca.
+- Skripta puls_0101_1010.py mjeri puls lokalno, 11
+  otkucaja, 11 komandi, qp = 1.
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,
