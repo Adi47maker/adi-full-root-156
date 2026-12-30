@@ -5,7 +5,7 @@ import csv, hashlib, json, shutil, time
 from datetime import datetime, timezone
 from pathlib import Path
 from qiskit_ibm_runtime import QiskitRuntimeService
-SEED=418; BITS="110100010"; QP="qp"; BACKEND_NAME="ibm_kingston"
+SEED=418; BITS="110100010"; qp="qp"; BACKEND_NAME="ibm_kingston"
 JOB_ID="dcn58cks3rfc73bg7pn0"
 N_LIST=[64,96,112,128,156]; PENALTY=0.002; BAD=0.025; T0=time.time()
 def log(m): print(f"[{time.time()-T0:7.1f}s] {m}",flush=True)
@@ -45,7 +45,7 @@ def branches(nodes):
     A="".join(bits); B="".join("1" if c=="0" else "0" for c in A)
     return A,B
 def main():
-    assert int(BITS,2)==418 and QP=="qp"
+    assert int(BITS,2)==418 and qp=="qp"
     service=QiskitRuntimeService(); backend=service.backend(BACKEND_NAME)
     readout,edge,scores=calibration(backend); center=min(scores,key=scores.get)
     log(f"Backend {backend.name} | center {center} score {scores[center]:.6f}")
@@ -76,7 +76,7 @@ def main():
         witness[str(n)]={"population_percent":round(100*pop,4),"parity":round(par,6),"fidelity":round(F,6)}
         log(f"WITNESS N={n}: population {100*pop:.4f}% | parity {par:.6f} | F {F:.6f}")
     stamp=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S"); out=Path(f"full_root_v13_recovery_{stamp}"); out.mkdir(parents=True,exist_ok=True)
-    record={"project":"FULL ROOT 0101/1010 V13 RECOVERY","author":"Adi Karic 418","qp":QP,"seed":SEED,"bits":BITS,"backend":backend.name,"job_id":JOB_ID,"center":center,"witness":witness,"rows":rows}
+    record={"project":"FULL ROOT 0101/1010 V13 RECOVERY","author":"Adi Karic 418","qp":qp,"seed":SEED,"bits":BITS,"backend":backend.name,"job_id":JOB_ID,"center":center,"witness":witness,"rows":rows}
     jp=out/"result.json"; cp=out/"witness.csv"; jp.write_text(json.dumps(record,indent=2,ensure_ascii=False),encoding="utf-8")
     with cp.open("w",newline="",encoding="utf-8") as f:
         w=csv.writer(f); w.writerow(["n","population_percent","parity","fidelity"])

@@ -15,7 +15,7 @@ from pathlib import Path
 from qiskit import QuantumCircuit, transpile
 from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
 
-SEED=418; BITS="110100010"; QP="qp"
+SEED=418; BITS="110100010"; qp="qp"
 N_LIST=[24,32,48,64]; PENALTY=0.002; BAD_READOUT=0.025
 REPEATS=2; SHOTS=2048; K_DEPTH=0.02; T0=time.time()
 def log(m): print(f"[{time.time()-T0:7.1f}s] {m}",flush=True)
@@ -131,7 +131,7 @@ def run_chip(service,name,digest):
         log(f"WITNESS {name} N={n}: population {100*pop:.4f}% | parity {par:.6f} | F {F:.6f}")
     stamp=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
     out=Path(f"full_root_v12_{name}_{stamp}"); out.mkdir(parents=True,exist_ok=True)
-    record={"project":"FULL ROOT 0101/1010 V12 START-CORRECT","author":"Adi Karic 418","qp":QP,"seed":SEED,"bits":BITS,"backend":name,"job_id":job.job_id(),"center":center,"center_score":scores[center],"bad_excluded":bad,"penalty":PENALTY,"shots":SHOTS,"script_sha256":digest,"summary":summary,"witness":witness,"rows":rows}
+    record={"project":"FULL ROOT 0101/1010 V12 START-CORRECT","author":"Adi Karic 418","qp":qp,"seed":SEED,"bits":BITS,"backend":name,"job_id":job.job_id(),"center":center,"center_score":scores[center],"bad_excluded":bad,"penalty":PENALTY,"shots":SHOTS,"script_sha256":digest,"summary":summary,"witness":witness,"rows":rows}
     jp=out/"result.json"; cp=out/"witness.csv"
     jp.write_text(json.dumps(record,indent=2,ensure_ascii=False),encoding="utf-8")
     with cp.open("w",newline="",encoding="utf-8") as f:
@@ -144,7 +144,7 @@ def run_chip(service,name,digest):
     return witness
 
 def main():
-    assert int(BITS,2)==418 and QP=="qp"
+    assert int(BITS,2)==418 and qp=="qp"
     me=Path(__file__); stamp=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
     backup=me.with_name(f"{me.stem}_backup_{stamp}.py"); shutil.copy2(me,backup)
     digest=hashlib.sha256(me.read_bytes()).hexdigest()

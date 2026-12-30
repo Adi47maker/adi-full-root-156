@@ -21,7 +21,7 @@ SEED = 418
 ROOT = 10**12
 RESPONSE = 418
 BITS = "110100010"
-QP = "qp"
+qp = "qp"
 N_QUBITS = 156
 SHOTS = 1024
 SUBMIT = False  # protection: local check first, submit only on command
@@ -122,7 +122,7 @@ def save_record(record, counts):
 
 def main():
     assert int(BITS, 2) == RESPONSE == 418
-    assert QP == "qp" and QP.islower()
+    assert qp == "qp" and qp.islower()
     service = QiskitRuntimeService()
     backend = service.least_busy(operational=True, simulator=False, min_num_qubits=N_QUBITS)
     print(f"Backend: {backend.name} | qubits: {backend.num_qubits}")
@@ -163,7 +163,7 @@ def main():
     record = {
         "project": "FULL ROOT 0101/1010",
         "author": "Adi Karic 418",
-        "qp": QP,
+        "qp": qp,
         "seed": SEED,
         "root": ROOT,
         "bits": BITS,

@@ -103,7 +103,7 @@ def dokazi_start():
     print("C. Kopiranje bez provjere = 0 - provjera poslije pisanja = 1")
     print("START = 1 - LANAC = 1 - 1")
 dokazi_start()
-qp_print(f"V433 FULL FIX12 - QP={QP_SIGN} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
+qp_print(f"V433 FULL FIX12 - qp={QP_SIGN} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
 print(f"POSTOJANJA 8/8: {POSTOJANJA}")
 print(f"PORTALI 10/10: {PORTALI}")
 print(f"OKO_ZNACENJE 12: {len(OKO_ZNACENJE)}")

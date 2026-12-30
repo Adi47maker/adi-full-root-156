@@ -24,7 +24,7 @@ SEED = 418
 ROOT = 10**12
 RESPONSE = 418
 BITS = "110100010"
-QP = "qp"
+qp = "qp"
 BACKEND_NAME = "ibm_kingston"
 N_LIST = [24, 32, 48, 64, 96]
 PENALTIES = [0.0, 0.001, 0.002, 0.004, 0.008, 0.016, 0.032]
@@ -148,7 +148,7 @@ def analyze(counts, branch_a, branch_b):
 
 def main():
     assert int(BITS, 2) == RESPONSE == 418
-    assert QP == "qp" and QP.islower()
+    assert qp == "qp" and qp.islower()
 
     me = Path(__file__)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
@@ -220,7 +220,7 @@ def main():
     record = {
         "project": "FULL ROOT 0101/1010 V7",
         "author": "Adi Karic 418",
-        "qp": QP, "seed": SEED, "root": ROOT, "bits": BITS,
+        "qp": qp, "seed": SEED, "root": ROOT, "bits": BITS,
         "backend": backend.name, "job_id": job.job_id(),
         "center": center, "center_score": scores[center],
         "shots": SHOTS, "script_sha256": digest, "rows": rows,

@@ -49,7 +49,7 @@ def zaustavi_ako(uslov, poruka):
         print(f"STOP - {poruka} - 1")
         raise SystemExit(0)
 # 6. SVE KONSTANTE SE KORISTE - NEMA MRTVOG KODA
-qp_print(f"V433 FULL FIX - QP={QP_SIGN} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
+qp_print(f"V433 FULL FIX - qp={QP_SIGN} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
 print(f"POSTOJANJA 8/8: {POSTOJANJA}")
 print(f"PORTALI 10/10: {PORTALI}")
 print(f"OKO_ZNACENJE 12: {len(OKO_ZNACENJE)}")
