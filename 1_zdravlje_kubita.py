@@ -3,6 +3,7 @@
 import ast
 import importlib
 import pathlib
+import subprocess
 
 qp = 1
 print("qp =", qp)
@@ -15,30 +16,38 @@ for paket in ("numpy", "scipy", "qiskit", "qiskit_aer", "qiskit_ibm_runtime", "m
     except Exception as e:
         print(paket, "FALI", e)
 
-skripte = sorted(pathlib.Path(".").glob("*.py"))
-print("skripti:", len(skripte))
+u_gitu = subprocess.check_output(
+    ["git", "ls-files"], text=True, encoding="utf-8"
+).splitlines()
+
+skripte = [f for f in u_gitu if f.endswith(".py")]
+print("skripti u gitu:", len(skripte))
 
 greske = 0
-for p in skripte:
+for f in skripte:
     try:
-        ast.parse(p.read_text(encoding="utf-8", errors="ignore"))
+        ast.parse(pathlib.Path(f).read_text(encoding="utf-8"))
     except SyntaxError:
         greske += 1
-        print("SINTAKSA GRESKA", p.name)
+        print("SINTAKSA GRESKA", f)
 print("sintaksa gresaka:", greske)
 
 znak = chr(81) + chr(80)
 veliko = 0
-for uzorak in ("*.py", "*.md", "*.txt"):
-    for p in pathlib.Path(".").glob(uzorak):
-        veliko += p.read_text(encoding="utf-8", errors="ignore").count(znak)
-print("velikog znaka u py md txt:", veliko)
+for f in u_gitu:
+    if f.rsplit(".", 1)[-1] in ("py", "md", "txt"):
+        veliko += pathlib.Path(f).read_text(
+            encoding="utf-8", errors="ignore"
+        ).count(znak)
+print("velikog znaka u gitu py md txt:", veliko)
 
-for uzorak in ("*.json", "*.csv", "*.md", "*.txt", "*.jpg", "*.png"):
-    print(uzorak, len(list(pathlib.Path(".").glob(uzorak))))
+for nastavak in ("json", "csv", "md", "txt", "jpg", "png"):
+    broj = len([f for f in u_gitu if f.endswith("." + nastavak)])
+    print("*." + nastavak, broj)
 
-nula = "0101" * 39
-jedan = "1010" * 39
-print("vaga lijevo nula:", nula.count("0"), "jedinica:", nula.count("1"))
-print("vaga desno nula:", jedan.count("0"), "jedinica:", jedan.count("1"))
-print("ukupno kubita:", len(nula))
+uzorak_0101 = "0101" * 39
+uzorak_1010 = "1010" * 39
+print("uzorak 0101 nula:", uzorak_0101.count("0"), "jedinica:", uzorak_0101.count("1"))
+print("uzorak 1010 nula:", uzorak_1010.count("0"), "jedinica:", uzorak_1010.count("1"))
+print("vaga 78|0|78")
+print("ukupno kubita:", len(uzorak_0101))
