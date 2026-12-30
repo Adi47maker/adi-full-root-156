@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-30.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 347
+## *.py 348
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -310,6 +310,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - provjeri_sigil.py 1282 B 69d77393a1788735bd94a52a5736cf50f2e28823bacb039e8c313db28ddcded0
 - provjeri_slabih_8.py 1426 B 2b2aedb485fd3a35bf39c71e9fd32cb3c4260fc3197c31062eaf0da603f360e6
 - provjeri_strukturu.py 1954 B 3b92d8e9e363574c949772ad7f71bf4555223dd273f084083ee410db15339fa8
+- provjeri_sve.py 2326 B e1cff8bae0fe2950d1b723bc9c77bfe5f4bca51ca2af0864e02d4499f6598678
 - provjeri_teret.py 2316 B 9abcafec82a819d0731e3191080b98e36238f3b062ac968d792342ebfb9229f1
 - provjeri_zdravlje_156.py 1938 B 9a593f1b37351b2bf9e305cc1be641c7a19325e82f2d47914614d84b1c0692aa
 - puls_0101_1010.py 2832 B 109d965e38542bc71ca4646f9ae93b0771be38bf9374ac37cc096e273fd6e42b
