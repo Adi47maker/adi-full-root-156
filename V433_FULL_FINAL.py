@@ -21,15 +21,15 @@
 #     Prije: sum(counts) == SHOTS predstavljen kao dokaz = 0 - Sampler vraca zbroj = SHOTS po konstrukciji = 0
 #     Sada: sum(counts) == SHOTS je samo konzistencija = 1 - SHOTS = 20000 je primarni ulaz = 1 - primarni se priznaje = 1
 # 2. TACKA I KLJUC SADA RAZDVOJENI I U VARIJABLI = 1
-#    Prije: tacka = QP_SIGN, kljuc = qp, QP_SIGN = "qp" = 0 - isti string = 0
-#    Sada: QP_POINT = "." = tacka = 1, QP_KEY = "qp" = kljuc = 1 - razliciti stringovi = 1
-#    qp_print koristi QP_KEY = 1 - tacka se koristi samo gdje je tacka = 1
+#    Prije: tacka = qp_znak, kljuc = qp, qp_znak = "qp" = 0 - isti string = 0
+#    Sada: qp_POINT = "." = tacka = 1, qp_KEY = "qp" = kljuc = 1 - razliciti stringovi = 1
+#    qp_print koristi qp_KEY = 1 - tacka se koristi samo gdje je tacka = 1
 # 3. RED KODA != RED STVARNOSTI = 1 - Path TRY/EXCEPT, kapije != dubina, SHOTS != dubina = 1
 # 4. PARITET DOKAZAN = 1 - DEPTH_WARN = 472 + (BEST_CENTER % 2) = 1 - REAL_DEPTH provjerava model = 1
 # PADDING 14 maknut = 1, MARGINA 25% maknuta = 1, CENT = 78 maknut = 1, kapije = dubina maknuto = 1
 # FALLBACK = N//2 je izvod iz N = 1, ali izbor da je sredina zamjena za centar bliskosti i dalje je izbor = 0 - zabiljezeno, ne skriveno = 1
 # JASNOCA: Ne grijesim u racunu = 1 - grijesim u startu = 0 - kad start = 1, lanac = 1 = 1
-# FINAL ZATVARANJE = 1 - QP_SIGN alias maknut = 1 - QP_FORM = 0.1 koristi tacku = 1 - FALLBACK_CENTER maknut = 1 - centar samo iz coupling mape, inace STOP = 1
+# FINAL ZATVARANJE = 1 - qp_znak alias maknut = 1 - qp_FORM = 0.1 koristi tacku = 1 - FALLBACK_CENTER maknut = 1 - centar samo iz coupling mape, inace STOP = 1
 # FINAL = FIX15 + 3 ciscenja = 1 - nista drugo nije dirano = 1 - V431 SE NE DIRA = 1 - V432 SE NE DIRA = 1
 from qiskit import QuantumCircuit
 from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
@@ -61,9 +61,9 @@ SUM_ZNACENJE = "zbroj"
 SUM_BUKA_ZNACENJE = "decoherence"
 PI = math.pi
 PI_OBJASNJENJE = "krug = opseg / precnik - puni iz math.pi"
-QP_POINT = "."
-QP_KEY = "qp"
-QP_FORM = "0" + QP_POINT + "1"
+qp_POINT = "."
+qp_KEY = "qp"
+qp_FORM = "0" + qp_POINT + "1"
 CENT = None
 # FALLBACK_CENTER MAKNUT = 1 - nema tihe zamjene sredine za centar bliskosti = 1 - ako se centar ne izracuna, STOP = 1
 SIGMA_MULT = 3
@@ -82,7 +82,7 @@ PARITY_EXTRA = 0
 PHASE_INDEX_PROOF = RESPONSE % N_QUBITS
 RY_ANGLE_PROOF = RESPONSE / 1000
 def qp_print(msg):
-    print(f"{QP_KEY}: {msg} - 1")
+    print(f"{qp_KEY}: {msg} - 1")
 def zaustavi_ako(uslov, poruka):
     if uslov:
         print(f"STOP - {poruka} - 1")
@@ -110,17 +110,17 @@ def dokazi_start():
     zaustavi_ako(CENT is not None, "START 0: CENT mora biti None prije funkcije")
     print("2a. CENT = None na startu = 1")
     print("2b. FALLBACK MAKNUT = 1 - nema N//2 kao zamjene za centar bliskosti = 1 - centar mora doci iz coupling mape, inace STOP = 1")
-    zaustavi_ako(QP_POINT == QP_KEY, "START 0: TACKA i KLJUC moraju biti razliciti stringovi")
-    print(f"2c. QP_POINT = '{QP_POINT}' != QP_KEY = '{QP_KEY}' = 1 - tacka i kljuc razdvojeni i u varijabli = 1")
-    zaustavi_ako(QP_FORM != "0.1", "START 0: QP_FORM mora biti 0 tacka 1")
-    print(f"2c2. QP_FORM = {QP_FORM} = qp = 0 tacka 1 = 1 = 1 - tacka se koristi, ne samo deklarira = 1")
+    zaustavi_ako(qp_POINT == qp_KEY, "START 0: TACKA i KLJUC moraju biti razliciti stringovi")
+    print(f"2c. qp_POINT = '{qp_POINT}' != qp_KEY = '{qp_KEY}' = 1 - tacka i kljuc razdvojeni i u varijabli = 1")
+    zaustavi_ako(qp_FORM != "0.1", "START 0: qp_FORM mora biti 0 tacka 1")
+    print(f"2c2. qp_FORM = {qp_FORM} = qp = 0 tacka 1 = 1 = 1 - tacka se koristi, ne samo deklarira = 1")
     print("2d. (Pc,Pt) vs PHASE = 1 - P dvostruko maknuto = 1")
     print("2e. SUM_ZBROJ vs SUM_BUKA = 1 - SUM vs SUM razdvojeno = 1")
     print("3. RED KODA != RED STVARNOSTI = 1 - Path TRY/EXCEPT, kapije != dubina, SHOTS != dubina = 1")
     print("4. PARITET = DEPTH_WARN = 472 + (BEST_CENTER % 2) = 1 - paritet se racuna poslije BEST_CENTER = 1")
     print("START = 1 - LANAC = 1 - 1")
 dokazi_start()
-qp_print(f"V433 FULL FINAL - QP_KEY={QP_KEY} QP_POINT={QP_POINT} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
+qp_print(f"V433 FULL FINAL - qp_KEY={qp_KEY} qp_POINT={qp_POINT} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
 print(f"POSTOJANJA 8/8: {POSTOJANJA}")
 print(f"PORTALI 10/10: {PORTALI}")
 print(f"OKO_ZNACENJE 12: {len(OKO_ZNACENJE)}")

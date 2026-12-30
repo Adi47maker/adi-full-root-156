@@ -26,7 +26,7 @@ TOTAL_QUBITS = 156
 DROP_WORST = 10
 ACTIVE_QUBITS = TOTAL_QUBITS - DROP_WORST
 SHOTS = 4000
-USE_REAL_QPU = False
+USE_REAL_qpU = False
 BACKEND_NAME = "ibm_kingston"
 API_TOKEN = ""  # OSTAVI PRAZNO - koristi sacuvani nalog - NE UPISUJ TOKEN OVDJE
 SAVE_DIR = "rezultati_kvantni"
@@ -89,12 +89,12 @@ def run_experiment():
         "active_qubits": ACTIVE_QUBITS,
         "dropped_qubits_count": DROP_WORST,
         "shots": SHOTS,
-        "mode": "IBM_QPU" if USE_REAL_QPU else "LOCAL_SIMULATOR",
-        "backend": BACKEND_NAME if USE_REAL_QPU else "AerSimulator_MPS",
+        "mode": "IBM_qpU" if USE_REAL_qpU else "LOCAL_SIMULATOR",
+        "backend": BACKEND_NAME if USE_REAL_qpU else "AerSimulator_MPS",
         "selected_layout": [],
         "dropped_layout": [],
     }
-    if USE_REAL_QPU:
+    if USE_REAL_qpU:
         # FIX: ako je token prazan koristi sacuvani nalog, ne javlja gresku
         if API_TOKEN and API_TOKEN != "TVOJ_IBM_QUANTUM_TOKEN":
             service = QiskitRuntimeService(channel="ibm_quantum", token=API_TOKEN)

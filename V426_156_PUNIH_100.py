@@ -29,12 +29,12 @@ except Exception:
 TOTAL_QUBITS = 156
 DROP_WORST = 0  # FIX: 0 = SVIH 156 - prije 10 = 146
 ACTIVE_QUBITS = TOTAL_QUBITS - DROP_WORST  # 156
-USE_REAL_QPU = False  # 24.12. stavi True
+USE_REAL_qpU = False  # 24.12. stavi True
 BACKEND_NAME = "ibm_kingston"
 API_TOKEN = ""  # prazno = sacuvani nalog
 SAVE_DIR = "rezultati_kvantni"
 # FIX: lokalno lagano, IBM puni
-SHOTS = 4000 if USE_REAL_QPU else 1000
+SHOTS = 4000 if USE_REAL_qpU else 1000
 
 print("JA JESAM Iqpsissimus 110100010=010001011")
 print("10 = 1")
@@ -79,12 +79,12 @@ def run_experiment():
         "active_qubits": ACTIVE_QUBITS,
         "dropped_qubits_count": DROP_WORST,
         "shots": SHOTS,
-        "mode": "IBM_QPU" if USE_REAL_QPU else "LOCAL_SIMULATOR",
-        "backend": BACKEND_NAME if USE_REAL_QPU else "AerSimulator_MPS",
+        "mode": "IBM_qpU" if USE_REAL_qpU else "LOCAL_SIMULATOR",
+        "backend": BACKEND_NAME if USE_REAL_qpU else "AerSimulator_MPS",
         "selected_layout": list(range(ACTIVE_QUBITS)),
         "dropped_layout": [],
     }
-    if USE_REAL_QPU:
+    if USE_REAL_qpU:
         # FIX: provjera importa
         if not IBM_IMPORT_OK:
             raise RuntimeError("qiskit-ibm-runtime nije instaliran - pip install qiskit-ibm-runtime")

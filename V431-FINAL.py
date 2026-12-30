@@ -30,15 +30,15 @@ JOB_ID_FILE = "job_id_24_12_FINAL.txt"
 ERROR_FILE = "greska_24_12_FINAL.txt"
 
 # --- FINAL START: PRIMARNI SE PRIZNAJU, NE DOKAZUJU SAMI SOBOM = 1 ---
-# Primarni ulazi (ne dokazuju se): TOTAL_QUBITS, ACTIVE_QUBITS, SHOTS, BACKEND_NAME, DROP_WORST, QP_KEY, QP_POINT = 1
+# Primarni ulazi (ne dokazuju se): TOTAL_QUBITS, ACTIVE_QUBITS, SHOTS, BACKEND_NAME, DROP_WORST, qp_KEY, qp_POINT = 1
 # Izvedeno (provjerava se): RESPONSE iz RESPONSE_BITS, ROOT iz SUPERPOSITION, PHASE_INDEX, RY_ANGLE, HAMMING, DEPTH_MODEL = 1
 RESPONSE_BITS = "110100010"
 RESPONSE = int(RESPONSE_BITS, 2)
 SUPERPOSITION = 1000000
 ROOT = SUPERPOSITION ** 2
-QP_POINT = "."
-QP_KEY = "qp"
-QP_FORM = "0" + QP_POINT + "1"
+qp_POINT = "."
+qp_KEY = "qp"
+qp_FORM = "0" + qp_POINT + "1"
 import math as _math
 PI = _math.pi
 HAMMING_LOW = 60
@@ -57,9 +57,9 @@ def dokazi_start():
     print("1b. ROOT=SUPERPOSITION**2=1000000**2=10^12 = 1 - ROOT izveden, SUPERPOSITION primarni = 1")
     zaustavi_ako(RESPONSE % TOTAL_QUBITS != 106, "START 0: PHASE_INDEX mora biti 418%156=106")
     print("1c. PHASE_INDEX=418%156=106 = 1")
-    zaustavi_ako(QP_POINT == QP_KEY, "START 0: TACKA i KLJUC moraju biti razliciti stringovi")
-    zaustavi_ako(QP_FORM != "0.1", "START 0: QP_FORM mora biti 0 tacka 1")
-    print(f"1d. QP_POINT='{QP_POINT}' != QP_KEY='{QP_KEY}' QP_FORM={QP_FORM} = 1 - tacka i kljuc razdvojeni i u varijabli = 1")
+    zaustavi_ako(qp_POINT == qp_KEY, "START 0: TACKA i KLJUC moraju biti razliciti stringovi")
+    zaustavi_ako(qp_FORM != "0.1", "START 0: qp_FORM mora biti 0 tacka 1")
+    print(f"1d. qp_POINT='{qp_POINT}' != qp_KEY='{qp_KEY}' qp_FORM={qp_FORM} = 1 - tacka i kljuc razdvojeni i u varijabli = 1")
     zaustavi_ako(abs(PI - _math.pi) > 0, "START 0: PI mora biti math.pi")
     print("1e. PI=math.pi = 1")
     print("START = 1 - LANAC = 1 - 1")
@@ -89,8 +89,8 @@ def provjera_segmenata():
         ("KUĆA sa Ć", "KUĆA" in POSTOJANJA),
         ("PORTALI 10/10", len(PORTALI) == 10),
         ("PORTALI bez duplikata", len(set(PORTALI)) == 10),
-        ("QP_POINT != QP_KEY", QP_POINT != QP_KEY),
-        ("QP_FORM 0.1", QP_FORM == "0.1"),
+        ("qp_POINT != qp_KEY", qp_POINT != qp_KEY),
+        ("qp_FORM 0.1", qp_FORM == "0.1"),
         ("RESPONSE iz bitova", int(RESPONSE_BITS, 2) == RESPONSE),
     ]
     print("\n--- PROVJERA SEGMENATA - FULL ROOT (V431_FINAL) ---")
@@ -213,7 +213,7 @@ def run_ibm():
     print("i qp ! - run_ibm")
     provjera_segmenata()
     provjera_rotacije()
-    metadata = {"version": "V431_FINAL", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"), "datum": "24.12.2026", "vrijeme": "12:37", "total_qpu_qubits": TOTAL_QUBITS, "active_qubits": ACTIVE_QUBITS, "dropped_qubits_count": DROP_WORST, "shots": SHOTS, "mode": "IBM_QPU", "backend": BACKEND_NAME, "job_id": "", "full_root": "CILJ 100% - 10 / 10 - rezultat se cita poslije runa, ne prije = 1", "key": "10:10:10 KEY CREATED", "postojanja": POSTOJANJA, "portali": PORTALI}
+    metadata = {"version": "V431_FINAL", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"), "datum": "24.12.2026", "vrijeme": "12:37", "total_qpu_qubits": TOTAL_QUBITS, "active_qubits": ACTIVE_QUBITS, "dropped_qubits_count": DROP_WORST, "shots": SHOTS, "mode": "IBM_qpU", "backend": BACKEND_NAME, "job_id": "", "full_root": "CILJ 100% - 10 / 10 - rezultat se cita poslije runa, ne prije = 1", "key": "10:10:10 KEY CREATED", "postojanja": POSTOJANJA, "portali": PORTALI}
     try:
         if API_TOKEN and API_TOKEN != "TVOJ_ibm_quantum_platform_TOKEN":
             service = QiskitRuntimeService(channel="ibm_quantum_platform", token=API_TOKEN)

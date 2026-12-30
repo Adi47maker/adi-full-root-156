@@ -9,7 +9,7 @@ from pathlib import Path
 from qiskit import QuantumCircuit, transpile
 from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
 
-SEED=418; BITS="110100010"; QP="qp"; BACKEND_NAME="ibm_kingston"
+SEED=418; BITS="110100010"; qp="qp"; BACKEND_NAME="ibm_kingston"
 N_LIST=[32,48,64]; PENALTIES=[0.0005,0.001,0.002,0.003,0.004,0.006]
 REPEATS=2; SHOTS=2048; SUBMIT=True; T0=time.time()
 def log(m): print(f"[{time.time()-T0:7.1f}s] {m}",flush=True)
@@ -60,7 +60,7 @@ def build(nodes,parent,center):
     return qc,A,B
 
 def main():
-    assert int(BITS,2)==418 and QP=="qp"
+    assert int(BITS,2)==418 and qp=="qp"
     me=Path(__file__); stamp=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
     backup=me.with_name(f"{me.stem}_backup_{stamp}.py"); shutil.copy2(me,backup)
     digest=hashlib.sha256(me.read_bytes()).hexdigest()
@@ -105,7 +105,7 @@ def main():
         log(f"  {cfg}: {vals} | mean {mean:.4f}% | spread {spread:.4f}")
     stamp=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
     out=Path(f"full_root_v9_kingston_{stamp}"); out.mkdir(parents=True,exist_ok=True)
-    record={"project":"FULL ROOT 0101/1010 V9","author":"Adi Karic 418","qp":QP,"seed":SEED,"bits":BITS,"backend":backend.name,"job_id":job.job_id(),"center":center,"center_score":scores[center],"shots":SHOTS,"script_sha256":digest,"summary":summary,"rows":rows}
+    record={"project":"FULL ROOT 0101/1010 V9","author":"Adi Karic 418","qp":qp,"seed":SEED,"bits":BITS,"backend":backend.name,"job_id":job.job_id(),"center":center,"center_score":scores[center],"shots":SHOTS,"script_sha256":digest,"summary":summary,"rows":rows}
     jp=out/"result.json"; cp=out/"curve.csv"
     jp.write_text(json.dumps(record,indent=2,ensure_ascii=False),encoding="utf-8")
     with cp.open("w",newline="",encoding="utf-8") as f:

@@ -41,7 +41,7 @@ SUM_BUKA_ZNACENJE = "decoherence"
 PI = 3.14159
 PI_OBJASNJENJE = "krug = opseg / precnik"
 # qp
-QP_SIGN = "qp"
+qp_znak = "qp"
 def qp_print(msg):
     print(f"qp: {msg} - 1")
 def zaustavi_ako(uslov, poruka):

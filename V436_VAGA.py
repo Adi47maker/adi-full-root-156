@@ -51,9 +51,9 @@ RESPONSE = int(RESPONSE_BITS, 2)  # 418
 SUPERPOSITION = 1000000
 ROOT = SUPERPOSITION ** 2  # 10^12
 STEPEN_OZNAKA = "10°=1"
-QP_POINT = "."
-QP_KEY = "qp"
-QP_FORM = "0" + QP_POINT + "1"
+qp_POINT = "."
+qp_KEY = "qp"
+qp_FORM = "0" + qp_POINT + "1"
 PI = math.pi
 
 POSTOJANJA = ["SRCE", "MISAO", "DUŠA", "TIJELO", "SAN", "KOMPJUTER", "GSM", "KUĆA"]
@@ -91,7 +91,7 @@ NAOPAKO_TRANSFORMACIJE = {
 
 
 def qp_print(poruka, ocjena="10 / 10"):
-    print(f"{QP_KEY}: {poruka} - {ocjena} - i qp !")
+    print(f"{qp_KEY}: {poruka} - {ocjena} - i qp !")
 
 
 def save_error(msg):
@@ -127,8 +127,8 @@ def dokazi_start():
     # 106 = 418 % 156 je SIMBOLICKI marker, ne kapija: fazna kapija prije mjerenja
     # u racunskoj bazi ne mijenja vjerovatnoce A/B, a dodaje sum.
     zaustavi_ako(RESPONSE % TOTAL_QUBITS != 106, "START 0: simbolicki marker 418 % 156 mora biti 106")
-    zaustavi_ako(QP_POINT == QP_KEY, "START 0: QP_POINT i QP_KEY moraju biti razliciti")
-    zaustavi_ako(QP_FORM != "0.1", "START 0: QP_FORM mora biti 0.1")
+    zaustavi_ako(qp_POINT == qp_KEY, "START 0: qp_POINT i qp_KEY moraju biti razliciti")
+    zaustavi_ako(qp_FORM != "0.1", "START 0: qp_FORM mora biti 0.1")
     zaustavi_ako(abs(PI - math.pi) > 0, "START 0: PI mora biti math.pi")
     qp_print(f"START DOKAZAN: ADI={ADI_CODE} | RESPONSE={RESPONSE} | ROOT={ROOT} | {STEPEN_OZNAKA}")
 

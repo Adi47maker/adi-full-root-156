@@ -68,7 +68,7 @@ def run_ibm():
         "active_qubits": ACTIVE_QUBITS,
         "dropped_qubits_count": DROP_WORST,
         "shots": SHOTS,
-        "mode": "IBM_QPU",
+        "mode": "IBM_qpU",
         "backend": BACKEND_NAME,
         "selected_layout": list(range(ACTIVE_QUBITS)),
         "dropped_layout": [],

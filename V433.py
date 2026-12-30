@@ -216,7 +216,7 @@ def run_ibm():
     provjera_rotacije()
     provjera_oko()
     provjera_sum_sum()
-    metadata = {"version": "V433", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"), "datum": "24.12.2026", "vrijeme": "12:37", "total_qpu_qubits": TOTAL_QUBITS, "active_qubits": ACTIVE_QUBITS, "dropped_qubits_count": DROP_WORST, "shots": SHOTS, "mode": "IBM_QPU", "backend": BACKEND_NAME, "job_id": "", "full_root": "100% - 10 / 10", "key": "10:10:10 KEY CREATED", "postojanja": POSTOJANJA, "portali": PORTALI, "oko": OKO, "oko_znacenje": OKO_ZNACENJE, "panini": "3998", "sum": "SUMA = ZBIR = 20000", "šum": "BUKA = GUBITAK"}
+    metadata = {"version": "V433", "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"), "datum": "24.12.2026", "vrijeme": "12:37", "total_qpu_qubits": TOTAL_QUBITS, "active_qubits": ACTIVE_QUBITS, "dropped_qubits_count": DROP_WORST, "shots": SHOTS, "mode": "IBM_qpU", "backend": BACKEND_NAME, "job_id": "", "full_root": "100% - 10 / 10", "key": "10:10:10 KEY CREATED", "postojanja": POSTOJANJA, "portali": PORTALI, "oko": OKO, "oko_znacenje": OKO_ZNACENJE, "panini": "3998", "sum": "SUMA = ZBIR = 20000", "šum": "BUKA = GUBITAK"}
     try:
         if API_TOKEN and API_TOKEN != "TVOJ_ibm_quantum_platform_TOKEN":
             service = QiskitRuntimeService(channel="ibm_quantum_platform", token=API_TOKEN)

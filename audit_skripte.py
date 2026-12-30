@@ -16,7 +16,7 @@ for p in sorted(pathlib.Path(".").glob("*.py")):
         ok += 1
     except SyntaxError as e:
         greske.append((p.name, "linija " + str(e.lineno) + ": " + str(e.msg)))
-    if "QP" in tekst:
+    if "qp" in tekst:
         veliko_qp.append(p.name)
 
 print("qp = 1")
@@ -25,6 +25,6 @@ print("sintaksa OK:", ok)
 print("gresaka:", len(greske))
 for ime, opis in greske:
     print("GRESKA", ime, opis)
-print("fajlova sa velikim QP:", len(veliko_qp))
+print("fajlova sa velikim qp:", len(veliko_qp))
 for ime in veliko_qp:
-    print("QP", ime)
+    print("qp", ime)

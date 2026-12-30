@@ -52,7 +52,7 @@ print("[PROVJERI] auto_filter", ubaceno)
 assert ubaceno, "auto_filter"
 
 s = "".join(izlaz)
-assert chr(81) + chr(80) not in s, "veliko QP pronadjeno"
+assert chr(81) + chr(80) not in s, "veliko qp pronadjeno"
 
 open(cilj, "w", encoding="utf-8").write(s)
 py_compile.compile(cilj, doraise=True)

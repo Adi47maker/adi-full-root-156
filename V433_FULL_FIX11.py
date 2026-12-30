@@ -56,7 +56,7 @@ SUM_ZNACENJE = "zbroj"
 SUM_BUKA_ZNACENJE = "decoherence"
 PI = math.pi
 PI_OBJASNJENJE = "krug = opseg / precnik - puni iz math.pi"
-QP_SIGN = "qp"
+qp_znak = "qp"
 CENT = None
 FALLBACK_CENTER = N_QUBITS // 2
 SIGMA_MULT = 3
@@ -71,12 +71,12 @@ DEPTH_SINGLE_LAYERS = 4
 DEPTH_WARN = LAYERS_PER_TWIRLED_CX * CX_COUNT + DEPTH_SINGLE_LAYERS
 DEPTH_MAX = DEPTH_WARN
 def qp_print(msg):
-    print(f"{QP_SIGN}: {msg} - 1")
+    print(f"{qp_znak}: {msg} - 1")
 def zaustavi_ako(uslov, poruka):
     if uslov:
         print(f"STOP - {poruka} - 1")
         raise SystemExit(0)
-qp_print(f"V433 FULL FIX11 - qp={QP_SIGN} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
+qp_print(f"V433 FULL FIX11 - qp={qp_znak} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
 print(f"POSTOJANJA 8/8: {POSTOJANJA}")
 print(f"PORTALI 10/10: {PORTALI}")
 print(f"OKO_ZNACENJE 12: {len(OKO_ZNACENJE)}")

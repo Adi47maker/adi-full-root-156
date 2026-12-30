@@ -16,7 +16,7 @@ for p in sorted(pathlib.Path(".").glob("*.py")):
     try:
         tokeni = tokenize.generate_tokens(io.StringIO(tekst).readline)
         for tok in tokeni:
-            broj = len(re.findall(r"\bQP\b", tok.string))
+            broj = len(re.findall(r"\bqp\b", tok.string))
             if broj == 0:
                 continue
             if tok.type == tokenize.STRING:
@@ -32,7 +32,7 @@ for p in sorted(pathlib.Path(".").glob("*.py")):
         fajlova_tekst += 1
 
 print("qp = 1")
-print("QP u tekstu navodnika:", u_tekstu)
-print("fajlova sa QP u tekstu:", fajlova_tekst)
-print("QP u komentarima:", u_komentaru)
-print("QP u kodu:", u_kodu)
+print("qp u tekstu navodnika:", u_tekstu)
+print("fajlova sa qp u tekstu:", fajlova_tekst)
+print("qp u komentarima:", u_komentaru)
+print("qp u kodu:", u_kodu)

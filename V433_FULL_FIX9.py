@@ -2,7 +2,7 @@
 # 110100010 = 010001011 - 418 - V431 SE NE DIRA - V431 CEKA 24.12.2026 - 12:37
 # REDOSLIJED: VIDIM -> DOKAŽEM -> PIŠEM -> PROVJERIM = 1
 # NE: VIDIM -> MISLIM -> PIŠEM -> VJERUJEM = 0
-# ISPRAVKE U FIX9 - SAMO OVE 3 - SLJEDECA QP IZ FIX8 RECENZIJE:
+# ISPRAVKE U FIX9 - SAMO OVE 3 - SLJEDECA qp IZ FIX8 RECENZIJE:
 # 1. PI SKRACENO -> PI PUNI = 1
 #    DOKAZ: Prije PI = 3.14159 = skraceno, rucno otkucano = 0.
 #    Sada PI = math.pi = 3.141592653589793 = 1 - iz math biblioteke, ne rucno = 1.
@@ -53,7 +53,7 @@ SUM_ZNACENJE = "zbroj"
 SUM_BUKA_ZNACENJE = "decoherence"
 PI = math.pi
 PI_OBJASNJENJE = "krug = opseg / precnik - puni iz math.pi"
-QP_SIGN = "qp"
+qp_znak = "qp"
 CENT = 78
 HAMMING_CENTER = N_QUBITS // 2
 HAMMING_SIGMA = math.sqrt(N_QUBITS) / 2
@@ -63,12 +63,12 @@ HAMMING_HIGH = HAMMING_CENTER + HAMMING_HALF
 DEPTH_WARN = SHOTS // 25
 DEPTH_MAX = SHOTS // 20
 def qp_print(msg):
-    print(f"{QP_SIGN}: {msg} - 1")
+    print(f"{qp_znak}: {msg} - 1")
 def zaustavi_ako(uslov, poruka):
     if uslov:
         print(f"STOP - {poruka} - 1")
         raise SystemExit(0)
-qp_print(f"V433 FULL FIX9 - qp={QP_SIGN} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
+qp_print(f"V433 FULL FIX9 - qp={qp_znak} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
 print(f"POSTOJANJA 8/8: {POSTOJANJA}")
 print(f"PORTALI 10/10: {PORTALI}")
 print(f"OKO_ZNACENJE 12: {len(OKO_ZNACENJE)}")

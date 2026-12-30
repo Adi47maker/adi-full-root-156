@@ -21,9 +21,9 @@
 #     Prije: sum(counts) == SHOTS predstavljen kao dokaz = 0 - Sampler vraca zbroj = SHOTS po konstrukciji = 0
 #     Sada: sum(counts) == SHOTS je samo konzistencija = 1 - SHOTS = 20000 je primarni ulaz = 1 - primarni se priznaje = 1
 # 2. TACKA I KLJUC SADA RAZDVOJENI I U VARIJABLI = 1
-#    Prije: tacka = QP_SIGN, kljuc = qp, QP_SIGN = "qp" = 0 - isti string = 0
-#    Sada: QP_POINT = "." = tacka = 1, QP_KEY = "qp" = kljuc = 1 - razliciti stringovi = 1
-#    qp_print koristi QP_KEY = 1 - tacka se koristi samo gdje je tacka = 1
+#    Prije: tacka = qp_znak, kljuc = qp, qp_znak = "qp" = 0 - isti string = 0
+#    Sada: qp_POINT = "." = tacka = 1, qp_KEY = "qp" = kljuc = 1 - razliciti stringovi = 1
+#    qp_print koristi qp_KEY = 1 - tacka se koristi samo gdje je tacka = 1
 # 3. RED KODA != RED STVARNOSTI = 1 - Path TRY/EXCEPT, kapije != dubina, SHOTS != dubina = 1
 # 4. PARITET DOKAZAN = 1 - DEPTH_WARN = 472 + (BEST_CENTER % 2) = 1 - REAL_DEPTH provjerava model = 1
 # PADDING 14 maknut = 1, MARGINA 25% maknuta = 1, CENT = 78 maknut = 1, kapije = dubina maknuto = 1
@@ -59,9 +59,9 @@ SUM_ZNACENJE = "zbroj"
 SUM_BUKA_ZNACENJE = "decoherence"
 PI = math.pi
 PI_OBJASNJENJE = "krug = opseg / precnik - puni iz math.pi"
-QP_POINT = "."
-QP_KEY = "qp"
-QP_SIGN = QP_KEY
+qp_POINT = "."
+qp_KEY = "qp"
+qp_znak = qp_KEY
 CENT = None
 FALLBACK_CENTER = N_QUBITS // 2
 SIGMA_MULT = 3
@@ -80,7 +80,7 @@ PARITY_EXTRA = 0
 PHASE_INDEX_PROOF = RESPONSE % N_QUBITS
 RY_ANGLE_PROOF = RESPONSE / 1000
 def qp_print(msg):
-    print(f"{QP_KEY}: {msg} - 1")
+    print(f"{qp_KEY}: {msg} - 1")
 def zaustavi_ako(uslov, poruka):
     if uslov:
         print(f"STOP - {poruka} - 1")
@@ -109,15 +109,15 @@ def dokazi_start():
     print("2a. CENT = None na startu = 1")
     zaustavi_ako(FALLBACK_CENTER != N_QUBITS // 2, "START 0: FALLBACK mora biti N//2")
     print("2b. FALLBACK = N//2 = 78 = 1 - izvod, ne fiksni = 1")
-    zaustavi_ako(QP_POINT == QP_KEY, "START 0: TACKA i KLJUC moraju biti razliciti stringovi")
-    print(f"2c. QP_POINT = '{QP_POINT}' != QP_KEY = '{QP_KEY}' = 1 - tacka i kljuc razdvojeni i u varijabli = 1")
+    zaustavi_ako(qp_POINT == qp_KEY, "START 0: TACKA i KLJUC moraju biti razliciti stringovi")
+    print(f"2c. qp_POINT = '{qp_POINT}' != qp_KEY = '{qp_KEY}' = 1 - tacka i kljuc razdvojeni i u varijabli = 1")
     print("2d. (Pc,Pt) vs PHASE = 1 - P dvostruko maknuto = 1")
     print("2e. SUM_ZBROJ vs SUM_BUKA = 1 - SUM vs SUM razdvojeno = 1")
     print("3. RED KODA != RED STVARNOSTI = 1 - Path TRY/EXCEPT, kapije != dubina, SHOTS != dubina = 1")
     print("4. PARITET = DEPTH_WARN = 472 + (BEST_CENTER % 2) = 1 - paritet se racuna poslije BEST_CENTER = 1")
     print("START = 1 - LANAC = 1 - 1")
 dokazi_start()
-qp_print(f"V433 FULL FIX15 - QP_KEY={QP_KEY} QP_POINT={QP_POINT} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
+qp_print(f"V433 FULL FIX15 - qp_KEY={qp_KEY} qp_POINT={qp_POINT} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
 print(f"POSTOJANJA 8/8: {POSTOJANJA}")
 print(f"PORTALI 10/10: {PORTALI}")
 print(f"OKO_ZNACENJE 12: {len(OKO_ZNACENJE)}")

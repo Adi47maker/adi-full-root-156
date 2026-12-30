@@ -17,7 +17,7 @@
 #    P = Pauli par + P = fazna kapija = 0 -> (Pc, Pt) vs PHASE = 1
 #    SUM = zbroj vs SUM = buka = 0 -> SUM_ZBROJ vs SUM_BUKA = 1
 #    CENT = centar vs CENT = dict = 0 -> CENT = None na startu, dict samo iz funkcije = 1
-#    P = tacka / kljuc / PATER = 0 ako se ne razdvoji = 0 -> tacka = QP_SIGN, kljuc = qp, PATER se ne koristi kao varijabla = 1
+#    P = tacka / kljuc / PATER = 0 ako se ne razdvoji = 0 -> tacka = qp_znak, kljuc = qp, PATER se ne koristi kao varijabla = 1
 # 3. PRETPOSTAVKA DA JE RED KODA = RED STVARNOSTI = 0 -> SADA PROVJERA OKOLINE = 1
 #    Path(__file__) = 0 -> TRY/EXCEPT, Colab fallback = 1
 #    CENT = CENT = 0 -> maknuto = 1
@@ -61,7 +61,7 @@ SUM_ZNACENJE = "zbroj"
 SUM_BUKA_ZNACENJE = "decoherence"
 PI = math.pi
 PI_OBJASNJENJE = "krug = opseg / precnik - puni iz math.pi"
-QP_SIGN = "qp"
+qp_znak = "qp"
 CENT = None
 FALLBACK_CENTER = N_QUBITS // 2
 SIGMA_MULT = 3
@@ -80,7 +80,7 @@ PARITY_EXTRA = 0
 PHASE_INDEX_PROOF = RESPONSE % N_QUBITS
 RY_ANGLE_PROOF = RESPONSE / 1000
 def qp_print(msg):
-    print(f"{QP_SIGN}: {msg} - 1")
+    print(f"{qp_znak}: {msg} - 1")
 def zaustavi_ako(uslov, poruka):
     if uslov:
         print(f"STOP - {poruka} - 1")
@@ -114,7 +114,7 @@ def dokazi_start():
     print("4. PARITET = DEPTH_WARN = 472 + (BEST_CENTER % 2) = 1 - paritet se racuna poslije BEST_CENTER = 1")
     print("START = 1 - LANAC = 1 - 1")
 dokazi_start()
-qp_print(f"V433 FULL FIX14 - qp={QP_SIGN} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
+qp_print(f"V433 FULL FIX14 - qp={qp_znak} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
 print(f"POSTOJANJA 8/8: {POSTOJANJA}")
 print(f"PORTALI 10/10: {PORTALI}")
 print(f"OKO_ZNACENJE 12: {len(OKO_ZNACENJE)}")

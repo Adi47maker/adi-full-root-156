@@ -16,7 +16,7 @@ fajlovi = [
 for ime in fajlovi:
     p = pathlib.Path(ime)
     tekst = p.read_text(encoding="utf-8")
-    novi, broj = re.subn(r"\bQP\b", "qp", tekst)
+    novi, broj = re.subn(r"\bqp\b", "qp", tekst)
     p.write_text(novi, encoding="utf-8")
     print(ime, "zamjena:", broj)
 print("qp = 1")

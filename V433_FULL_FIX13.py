@@ -40,7 +40,7 @@ SUM_ZNACENJE = "zbroj"
 SUM_BUKA_ZNACENJE = "decoherence"
 PI = math.pi
 PI_OBJASNJENJE = "krug = opseg / precnik - puni iz math.pi"
-QP_SIGN = "qp"
+qp_znak = "qp"
 CENT = None
 FALLBACK_CENTER = N_QUBITS // 2
 SIGMA_MULT = 3
@@ -59,7 +59,7 @@ PARITY_EXTRA = 0
 PHASE_INDEX_PROOF = RESPONSE % N_QUBITS
 RY_ANGLE_PROOF = RESPONSE / 1000
 def qp_print(msg):
-    print(f"{QP_SIGN}: {msg} - 1")
+    print(f"{qp_znak}: {msg} - 1")
 def zaustavi_ako(uslov, poruka):
     if uslov:
         print(f"STOP - {poruka} - 1")
@@ -86,7 +86,7 @@ def dokazi_start():
     print("C. Kopiranje bez provjere = 0 - provjera poslije pisanja = 1")
     print("START = 1 - LANAC = 1 - 1")
 dokazi_start()
-qp_print(f"V433 FULL FIX13 - qp={QP_SIGN} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
+qp_print(f"V433 FULL FIX13 - qp={qp_znak} ROOT={ROOT} SUPERPOSITION={SUPERPOSITION} DROP={DROP_WORST} CENT={CENT}")
 print(f"POSTOJANJA 8/8: {POSTOJANJA}")
 print(f"PORTALI 10/10: {PORTALI}")
 print(f"OKO_ZNACENJE 12: {len(OKO_ZNACENJE)}")
