@@ -3,6 +3,7 @@
 qp = 1. Najnovije gore.
 
 ## 2026-12-30
+- provjeri_sve.py krug 9 od 9, 111.02 s, palo 0: sigil 0.25 s, baze 22.15 s, struktura 37.4 s, lanac 0.18 s, mozak 44.08 s, zdravlje svih 156 1.01 s, puls srce mozak, puls celije 2.8 s, v196 0.12 s, git 0 0, commit 1f7f203, prije 650.93 s sa 8 i 378.99 s sa 9, nista prekriveno ni prekrizeno, qp = 1
 - adi_v196_teret_puls.py napravljena od Adi_V85, kolo isto, u JSON snima coupling, readout po kubitu, edge_error, depth, owner, owner_center, edges, members, puls razlika 0.4180
 - VEZE_SVI_SEGMENTI.md: mozak, master mind, fles mozak, puls srce mozak 0101/1010, teret centra i vlasnik
 - Zdravlje svih 156 izmjereno iz v85 i v84, slabi centri bez H 112, 146, 113, 121, 130, 131, vaga greske lijevo 2.36216 desno 4.725, nista prekriveno ni prekrizeno
