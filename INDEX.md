@@ -24,7 +24,7 @@ Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
 
 ## Zakljucci
 
-- CONCLUSION_2026_12_30.md - zakljucak sadasnjeg stanja, v177 zadnje mjerenje, v196 spremna, krug 9 od 9, 69.4 s, qp = 1
+- CONCLUSION_2026_12_30.md - zakljucak sadasnjeg stanja, v177 zadnje mjerenje, v196 spremna, krug 9 od 9, 41.93 s, qp = 1
 - CONCLUSION_V18.md, V21, V22, V23, V24_V25_V28
 - DOKAZ_FULL_ROOT_418.md
 - v175_v176_v177_usporedba.md
@@ -38,7 +38,7 @@ Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
 - FULL_ROOT_MASTER_ARHIVA_20261226_194635.json i .csv
 
 ## Provjere i krug
-- provjeri_sve.py - krug svih 9 provjera u jednoj komandi, proslo 9 od 9, palo 0, ukupno 69.4 s, git 0 0, qp = 1
+- provjeri_sve.py - krug svih 9 provjera u jednoj komandi, proslo 9 od 9, palo 0, ukupno 41.93 s, git 0 0, qp = 1
 - provjeri_sigil.py, provjeri_baze.py, provjeri_strukturu.py, provjeri_lanac.py, provjeri_mozak.py, zdravlje_svih_156.py, puls_0101_1010.py, puls_celije.py, adi_v196_teret_puls.py
 - ALATI.md - lista alata i provjera
 - VEZE_SVI_SEGMENTI.md - veze svih segmenata, mozak, srce, puls, teret, jezik, Panini, Da Vinci, atom, molekula

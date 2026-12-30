@@ -229,6 +229,13 @@ vaga 78|0|78, measured to v177, qp = 1
 - prijasnji najbolji 75.66 s ostaje u historiji, tag manifest-418 cuva trenutak 418 na f76005c
 - Istina suma: brze baze, isti brojevi, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
 
+## Novi najbolji krug 9 od 9, 41.93 s
+
+- poslije tri ubrzanja na 4 toka: baze JSON, mozak 25.77 na 12.53 s, struktura 21.35 na 11.15 s, krug 69.4 na 41.93 s
+- proslo 9 od 9, palo 0, puls celije 2.8 s, najzdravija 50, najveca greska 112, v196 0.13 s, git 0 0, commit 180f9b8, manifest 431
+- prijasnji najbolji 69.4 s, 75.66 s i 96.38 s ostaju u historiji, tag manifest-418 cuva trenutak 418 na f76005c
+- Istina suma: od 650.93 s do 41.93 s, isti brojevi, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,

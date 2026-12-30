@@ -3,6 +3,7 @@
 qp = 1. Najnovije gore.
 
 ## 2026-12-30
+- provjeri_sve.py novi najbolji krug 9 od 9, 41.93 s, palo 0, poslije mozak na 4 toka 25.77 na 12.53 s i struktura na 4 toka 21.35 na 11.15 s, puls celije 2.8 s, v196 0.13 s, git 0 0, commit 180f9b8, manifest 431, prijasnji najbolji 69.4 s ostaje u historiji, nista prekriveno ni prekrizeno, qp = 1
 - provjeri_sve.py novi najbolji krug 9 od 9, 69.4 s, palo 0, poslije JSON na 4 toka, baze 11.8 s, puls celije 2.79 s, v196 0.12 s, git 0 0, commit 20f516a, manifest 422, prijasnji najbolji 75.66 s ostaje u historiji, nista prekriveno ni prekrizeno, qp = 1
 - provjeri_sve.py najnoviji krug 9 od 9, 96.38 s, palo 0, manifest 415 sigil OK 415, baze 26.79 s PY 360 JSON 170 SUM 324 SUM sa kvacicom 201 fajlova u gitu 637, lanac 0.17 s, puls celije 2.99 s, v196 0.16 s, git 0 0, commit 90433e4, najbolji krug ostaje 75.66 s, nista prekriveno ni prekrizeno, qp = 1
 - provjeri_sve.py krug 9 od 9, 75.66 s, palo 0: sigil 0.26 s, baze bajt 21.39 s SUM 314 SUM sa kvacicom 201, lanac 0.13 s, zdravlje svih 156 1.03 s, puls celije 2.84 s, v196 0.17 s, git 0 0, commit e58a41a, prije 84.2 s, 111.02 s, 378.99 s i 650.93 s, nista prekriveno ni prekrizeno, qp = 1
