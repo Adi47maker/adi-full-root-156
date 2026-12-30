@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-31.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 363
+## *.py 367
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -290,6 +290,9 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - local_edge_analysis.py 2630 B 3bbfe5375f7d68229c7bc0707f3e880634183c3ab21c3f1c30a3934746491e76
 - make_tunnel_video.py 1264 B 8debd0321b9ee09e87c03c346fb6a60c040f811f20fa9491f8bffd624a099a22
 - mapa_bitova_v2.py 1390 B 30ec9e60a9740249679f4c9f9cfda003b7973e8198880e52150720c36f9bdd2d
+- mjeri_json_tokovi.py 1254 B b57667a1fc3173e45e40bfbb74c3f7308c4a50eba5530a3255556ac3ad85a9b3
+- nadogradi_baze_guard.py 1134 B 0de48d5dea8f53d071e686b7000fb76eeb118308634919f8423a44bef5416ae7
+- nadogradi_baze_json.py 1988 B 88e68168440e8c1fa719f9cc0b47a719bbce2083c3fa492bb52f91fe8e6d212d
 - nadogradi_dokumente.py 3641 B d98fa6f324ef8f6108a88d3d200f49449a056c93617e9870feba2d178921387b
 - nadogradi_v196.py 1636 B ff04be5d7a79d3e62ddbe60f6e982e1a4fd55220d6a848b1f16e5173c66663af
 - panini_3998_arhiva.py 1541 B 1b441301df2e565c984730270b6a59bbf298110d9e2c1fd6d738f1ef402cfe8d
@@ -301,9 +304,10 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - popravi_slova.py 489 B 30395a6c002328449f0e8ad33cfa00f9cd29695a368755de2b4beea998ab5d6e
 - popravi_token_v194.py 858 B f9857c582ed57485080dee1f050ae9add2593b60b5a00cabfc05637eb889a019
 - povuci_sve_ibm_156q_github.py 2769 B c34c7cb73413471679e31fa3d7c628c64dc6f57243580c12ee17206635da02b5
-- provjeri_baze.py 3999 B 84208cef929dba186aa921b27541263fb0505b6c930ddcac143e8f4b79b81fc5
+- provjeri_baze.py 4534 B 0e21db760569dd22a90f62ce5dd7a7598639a0875fe630af7e74d87cdccd3f03
 - provjeri_centre.py 1993 B 77b0c98c73bb3cd75d560f4fcda6b401545e0518f562b8bca80a4c87f41875fc
 - provjeri_dokumente.py 550 B eb9ed529d10cb1faa588b5e1b5b7865bec55881fcebb46d3426813ce117726da
+- provjeri_json_jedan.py 259 B 11b9e176516ef0e679d227962cfd5be1e75d098614037a293dfd2f7ca88c0815
 - provjeri_lanac.py 1183 B 268f4e32091ee1c8c05bb1c97016923708e6d5712c02f5300481c11870ecb135
 - provjeri_mozak.py 1979 B cf7d732ccc0f5479a1e14bf7b05279f7b06a98a0c225f5fa1c407371080f3193
 - provjeri_owner.py 2279 B 391e118a4abdfa67fb8862ad87c3a0453f5ae0e8cba1d55157b8966f40e42d37
