@@ -20,7 +20,7 @@ Prije toga: v176 kingston z=20.37, v173 i v174 fez BFS balans.
 Nova skripta: adi_v196_teret_puls.py, kolo F B C F kao V85, centri A37 i A38, NO_H 24, u JSON snima vezu coupling, readout po kubitu, edge_error, depth, owner, owner_center, edges, members, puls 0101/1010 razlika 0.4180, vaga 78|0|78. Local provjera prosla, JOB nije poslan, qp = 1.
 Veze svih segmenata: VEZE_SVI_SEGMENTI.md, mozak, srce, puls, teret, jezik, 【entity-Panini¦canonical_name=Panini】, Da Vinci, atom, molekula.
 
-Krug provjera: provjeri_sve.py, 9 od 9, palo 0, 84.2 s, sigil, baze, struktura, lanac, mozak, zdravlje svih 156, puls srce mozak, puls celije, v196, git 0 0, qp = 1.
+Krug provjera: provjeri_sve.py, 9 od 9, palo 0, 75.66 s, sigil, baze, struktura, lanac, mozak, zdravlje svih 156, puls srce mozak, puls celije, v196, git 0 0, qp = 1.
 
 Pocni ovdje:
 - INDEX.md, mapa cijelog repoa

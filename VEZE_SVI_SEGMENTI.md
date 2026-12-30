@@ -206,6 +206,14 @@ vaga 78|0|78, measured to v177, qp = 1
 - v196 0.15 s, SEGMENTI OK, 11 komandi OK, git 0 0, zadnji commit 14bdac9
 - Istina suma: brzina bez gubitka broja, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
 
+## Krug 9 od 9, 75.66 s
+
+- sve tri bajt verzije u krugu: baze, mozak, struktura, baze 21.39 s, SUM 314, SUM sa kvacicom 201 istinito, granica za kvacicu pisana rukom
+- krug ukupno 75.66 s, palo 0, prije 84.2 s, 111.02 s, 378.99 s i 650.93 s
+- sigil 0.26 s, lanac 0.13 s, zdravlje svih 156 1.03 s, centar 77 rang 35, centar 78 rang 108, vaga 78|0|78, lijevo 2.36216 desno 4.725
+- puls srce mozak snaga 74.2412 i 74.6592, puls celije 2.84 s, v196 0.17 s, git 0 0, zadnji commit e58a41a
+- Istina suma: brzina bez gubitka broja, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,
