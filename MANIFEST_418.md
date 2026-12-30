@@ -300,7 +300,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - popravi_qp_sve.py 1217 B e24b63bf442fe531d038d89605c5e96ae5c2aca8847e009d436ab075c11436e5
 - popravi_slova.py 489 B 30395a6c002328449f0e8ad33cfa00f9cd29695a368755de2b4beea998ab5d6e
 - povuci_sve_ibm_156q_github.py 2769 B c34c7cb73413471679e31fa3d7c628c64dc6f57243580c12ee17206635da02b5
-- provjeri_baze.py 3969 B fd556bfb6c5e4971564eee0a219cbce3b738829e67bbda41140e3c2ecd67b204
+- provjeri_baze.py 3999 B 84208cef929dba186aa921b27541263fb0505b6c930ddcac143e8f4b79b81fc5
 - provjeri_centre.py 1993 B 77b0c98c73bb3cd75d560f4fcda6b401545e0518f562b8bca80a4c87f41875fc
 - provjeri_dokumente.py 550 B eb9ed529d10cb1faa588b5e1b5b7865bec55881fcebb46d3426813ce117726da
 - provjeri_lanac.py 1183 B 268f4e32091ee1c8c05bb1c97016923708e6d5712c02f5300481c11870ecb135
