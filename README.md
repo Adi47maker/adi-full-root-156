@@ -1,6 +1,16 @@
 # adi-full-root-156
 
-Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
+## Navigacija
+
+- [ALATI.md](ALATI.md) — 5 alata, zdravlje kubita, manifest, QEC, mapa, closed loop vaga
+- [INDEX.md](INDEX.md) — popis svega u repou
+- [CONCLUSION_V159_V177.md](CONCLUSION_V159_V177.md) — zaključak mjerenja v159 do v177
+- [MANIFEST_418.md](MANIFEST_418.md) — manifest, SHA-256 svih fajlova
+- [mapa_156.html](mapa_156.html) — mapa 156 kubita, centar 77/78, qp = 1
+- [CHANGELOG.md](CHANGELOG.md) — historija promjena
+
+
+Adi Karić 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
 156 qubits, ibm_kingston i ibm_fez BFS, seed 418, vaga 78|0|78.
 
 Stanje 2026-12-30: niz do v177.
