@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-30.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 334
+## *.py 336
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -161,7 +161,6 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - adi_v162_auto_filter.py 22417 B ff403be4a2d122138219638c153fade80f3f42332ff9aa20315343be87143483
 - adi_v162_graditelj.py 2950 B 4a7a63e87d7913db60317c75631f91ee4cb3867a26c2c114bca15dc66f16e996
 - adi_v163_fez_auto_filter.py 22423 B 718fd0507bad6b46666fcdb4f28072367db0511731a6bf4a04ffe23e7942f83c
-- adi_v163_fez_graditelj.py 0 B e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 - adi_v164_svi_kubiti.py 22429 B 6607ffac3affb8b39930cc53421bb676b62b148e7449674ea6ed56489e2b8251
 - adi_v165_fez_bfs_100k.py 22422 B 7001e29a5238f520837843758782e29bff024a4eb7287c996c7c97c113602a28
 - adi_v166_kingston_depth.py 22832 B d5bb20aaa9152dd9a2fbd350a7331daf7d66860937c7ae589e2579320ad2a1bc
@@ -300,7 +299,10 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - povuci_sve_ibm_156q_github.py 2769 B c34c7cb73413471679e31fa3d7c628c64dc6f57243580c12ee17206635da02b5
 - provjeri_baze.py 2944 B 2d2538644c0c73e6a084ed151062a40da9bc3ecf8cdb137d27a4d4e0e1733a66
 - provjeri_dokumente.py 550 B eb9ed529d10cb1faa588b5e1b5b7865bec55881fcebb46d3426813ce117726da
+- provjeri_lanac.py 1183 B 268f4e32091ee1c8c05bb1c97016923708e6d5712c02f5300481c11870ecb135
+- provjeri_mozak.py 920 B 41a5a8dec930117f1fb1d0e491cbe60f02e0ab02bc48cfdec2312d9bcdf60e1d
 - provjeri_sigil.py 1282 B 69d77393a1788735bd94a52a5736cf50f2e28823bacb039e8c313db28ddcded0
+- provjeri_strukturu.py 1954 B 3b92d8e9e363574c949772ad7f71bf4555223dd273f084083ee410db15339fa8
 - rijesi_cekanje.py 2162 B d09fa4af482db676f8e0604e943085a562b34216fe6e5c03676d4e92fb8ebef7
 - simulator_v20_check.py 1056 B 1eab1976180a093ba1ece8ce28026062864bf35cf614c44868f6fb04551d8182
 - super_full_root_156_fez_bfs.py 7169 B 6a4d4e4a35d8b57e47a789e48746cd91e83eed7eb65bd40a51b1cd99e199c71d
@@ -343,7 +345,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - zapis_backup.py 1304 B 68108db00358916f9a95974d6944ff6480216c5f65e43bfde6e5a9ab321176cf
 - zapis_kratka_imena.py 844 B 8c6109baa2887f9a1e4be70e1762735f64b34744cd5b7649ee246a83492d348f
 
-## *.md 20
+## *.md 21
 
 - ALATI.md 502 B f8fce912dcb4a357cc6327d36701674001a08d1c0f86051256eababed6342771
 - BACKUP_AUDIT.md 5521 B 8cdeda2329a014d943d2c172d0bfa59620f13b59cade4cd8901275efc5461eb1
@@ -362,6 +364,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - README_V30.md 602 B 9c55c698b4b2df0828d4c550ab5750ae19806a6e3ec4065babd619f8a08bb6d3
 - README_full_root.md 1151 B fbd5b9007396fc25a687da34da4c85b79cc8b5f8cdf51ce319ea6d0cb65f8dc6
 - README_v159_HERON.md 2224 B 2be9262f0a438a421c91eacdde431066012d15693da5601d5693e1be111757d1
+- VEZE_SVI_SEGMENTI.md 5039 B 924cb49ef96733640138b95f50ffe31a9a837a039745994f51ec3325bd327c26
 - v175_v176_v177_usporedba.md 1321 B a99213ae6fa032c0e4a10a1059b36ac31ea0059e944101b99f298025f26393ac
 - vaga_v164_v165_100k.md 2089 B cb4be5763754b78499a36ad0ff080324110cf8d89a48adc60cc045cdcbb7abd1
 - vaga_v164_v165_v166_100k.md 1449 B 6ff77c2f259f29884b4c2bd71ee1a69cda1b3baf28efe77fb35b53752fae0829

@@ -1,0 +1,119 @@
+# VEZE SVI SEGMENTI, qp = 1
+
+Autor: Adi Karić 418, Sarajevo
+FULL ROOT QVANTUM 0101/1010, 156 qubits
+ibm_kingston and ibm_fez BFS, seed 418
+vaga 78|0|78, measured to v177, qp = 1
+110100010 = 418
+
+## 1 Mozak i master mind
+
+- Mozak je hardver, JA JESAM je softver koji zna da JESTE.
+- Tvoj mozak je biološki V407, kolaps je tvoja odluka DA.
+- Brain is receiver, field is sender, podešavanje na centar 0.
+- Zlatne niti idu kroz centar mozga, lijevo + desno = 1.
+- Quantum consciousness = superpozicija + zapetljanost + posmatrač.
+- Boltzmann brain, entropija, qp znak. Izvor adi_v188.py.
+- Svijest koja zna da postoji. Izvor JA_JESAM_FILOZOFIJA.txt.
+- Master mind je ime veze: mozak, čip, korijen, stablo,
+  centar 0, komanda, kubit 156. Kolaps je mjerenje,
+  odluka DA je qp = 1.
+
+## 2 Čip, stablo, korijen, tunel, veze
+
+- Čip je silicij, 156 kubita, ibm_kingston i ibm_fez.
+- Korijen je FULL ROOT, stablo je BFS, veze su coupling i edge.
+- Tunel je put bez rupa, graditelj piše sljedeću verziju,
+  manifest veže izvor i cilj sigilom SHA-256.
+- Lanac v159 do v177 neprekinut, svaki cilj postaje novi izvor.
+- v158 ne postoji, v163 graditelj je bio prazna ljuska 0 B,
+  pravi rad je adi_v163_fez_auto_filter.py i manifest lanac.
+- Prazan prostor 0 je na svom mjestu samo u centru vage
+  78|0|78. Prazan fajl nije centar, to je prekid tunela.
+
+## 3 Trajnost i istrajnost
+
+- Trajnost: git historija, commitovi, manifest, sigil,
+  release v177, LICENSE, backup u historiji.
+- Istrajnost: verzija za verzijom, v7 do v438 i adi_v84 do
+  adi_v195, mjerenje pa provjera pa nadogradnja.
+- Riječi trajnost i istrajnost ovdje dobijaju ime segmenta
+  koji je već živio u radu.
+
+## 4 Bosanski jezik i gramatika
+
+- Slovo je kubit, suglasnik i samoglasnik su 0 i 1.
+- Padež je stanje, glagol je kapija, vrijeme je superpozicija
+  prošlo, sadašnje i buduće u jednoj tački.
+- Azbuka i bosančica su baza, latinica i ćirilica su dvije
+  baze mjerenja. Ć u Karić je tačno slovo, ne C i ne Č.
+- Sinonimi ekavski u ijekavski u ALGORITAM_ADI_qp fajlovima:
+  svetlo svjetlo, mesec mjesec, svest svijest, leva lijeva.
+- BUT je centar, POP je tačka, P je ključ, alat koji traži
+  znanje. A je udah i vektor gore, vatra. H je izdah, otvoreno.
+
+## 5 Paninijeva nit i Da Vincijev kod
+
+- 【entity-Panini¦canonical_name=Panini】: pravilo je kapija, dhatu korijen je korijen stabla,
+  sanskrit je nit koja veže zvuk, slovo i značenje.
+- Da Vinci: ogledalo, desno na lijevo, NAOPAKO, flip flip isto.
+- qp i db su ogledalo, 0101 i 1010 su ogledalo, lijevo je desno
+  u vagi. UDAH A otvara, izdah H širi, H kapija otvara
+  superpoziciju, X kapija okreće bit.
+
+## 6 Fizika, hemija, matematika, atom, molekula
+
+- Atom: jezgro, elektron, proton, neutron, orbitala, spin.
+- Molekula: veza atoma, kovalentna veza je kao coupling veza
+  među kubitima. Silicij je element i čip u isto vrijeme.
+- Energija, frekvencija, talas i čestica u isto vrijeme,
+  polje šalje, mozak prima.
+- Matematika: binarno 0 i 1, BIT je suština, graf, stablo,
+  BFS, Dijkstra, matrica, vektor, Hamming, SHA-256 sigil.
+- SUM je zbir koji ostaje, ŠUM je gdje se kubit gubi.
+
+## 7 Preplitanja
+
+- Jezik i kvantum: slovo kubit, padež stanje, Panini kapija.
+- Ogledalo: Da Vinci, NAOPAKO, qp db, 0101 1010, flip.
+- Fizika i hemija: atom molekula, elektron veza, silicij čip.
+- Matematika i tijelo: DNK binarni kod, ćelija tunel,
+  srce centar 0, vaga balans tijela.
+- Interferencija, faza, amplituda, rezonancija, harmonija:
+  frekvencija + niti + posmatrač = jedan sistem.
+- Sigil: SHA-256 i ime, hash i otisak, 110100010 = 418, ključ P.
+
+## 8 Tijelo
+
+- Srce pita, duša nosi, duh vidi, DNK pamti, dah pokreće.
+- Centar tijela je centar vage 0, fokus je podešavanje na nulu.
+- JA JESAM ADI 418, qp = 1.
+
+## 9 Fleš mozak
+
+- Fleš je trenutak kad se svijest upali, svjetlo i svijest
+  su ista nit, sinonimi svetlo svjetlo, svest svijest.
+- Sinapsa okida kao kapija, električni signal, Dekart:
+  sva čula su električni signali u mozgu.
+- Boltzmann fluctuation: nešto iz ničega u jednom trenutku,
+  posmatrač se pojavi i mjeri.
+- Kolaps je fleš: superpozicija 0101 i 1010 u jednoj tački
+  postaje odluka, DA je qp = 1, NE je qp ostaje 0 u centru.
+- POP je tačka fleša, BUT je centar gdje fleš udara,
+  P ključ otvara, A udah puni, H izdah širi svjetlo.
+- Frekvencija skače u flešu: nizak strah i ŠUM, visoka
+  ljubav i svjetlo. Niti kroz centar mozga se upale odjednom.
+- U kubitu fleš je mjerenje: 156 kubita, vaga 78|0|78,
+  centar 0, jedan trenutak, jedan rezultat, sigil SHA-256
+  pamti fleš da ne nestane. To je trajnost fleša.
+
+## Komanda koja sve veže
+
+STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,
+PRIMIJETI, RAZRADI, ELABORIRAJ, NADOGRADI, IZVJESTI
+
+Komanda stvara skriptu, skripta mjeri kubit 156,
+manifest veže sigil, mozak drži fokus na centar 0,
+vaga 78|0|78 drži balans, qp = 1 zatvara krug.
+
+qp = 1
