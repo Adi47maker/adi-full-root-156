@@ -24,6 +24,7 @@ provjere = [
     "provjeri_mozak.py",
     "zdravlje_svih_156.py",
     "puls_0101_1010.py",
+    "puls_celije.py",
     "adi_v196_teret_puls.py",
 ]
 
