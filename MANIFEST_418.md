@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-31.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 368
+## *.py 372
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -284,6 +284,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - full_root_v82_zakopcana.py 10187 B 209d932bb9ad73c4b42685ed1f8359b59f4f36c7fb7e5566725ff6fa98c0622e
 - full_root_v8_kingston.py 8415 B d708a60bbd946cbeaf6118ee2311da91d21c15c05aa3cee53e8d15f10e9acf71
 - full_root_v9_kingston.py 6421 B 81996c197bdd1be0d6c92d29bf2f26cf6753f7737031cdb16b05bba393fc9410
+- ispravi_mozak_modul.py 732 B 0effdaa62794c567df2260ea85b12ab4fcdaae8a25167a524e345573fdbc8a1f
 - lista_duplikata.py 1303 B 2920a1adc95b64c5396eca13341c831ca2dfa41620e92aa21eae41c36e257792
 - local_analysis_full_root.py 2490 B e4cf396f652b974ca9c539e9dbd3c43f2bc8019abb6f6f20189afaf57da7a76e
 - local_depth_analysis.py 2901 B fd9e59b3a17245c6859067be88f1fa6abf8c0ef805ff9e9c15f968875fc91f4e
@@ -291,9 +292,11 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - make_tunnel_video.py 1264 B 8debd0321b9ee09e87c03c346fb6a60c040f811f20fa9491f8bffd624a099a22
 - mapa_bitova_v2.py 1390 B 30ec9e60a9740249679f4c9f9cfda003b7973e8198880e52150720c36f9bdd2d
 - mjeri_json_tokovi.py 1254 B b57667a1fc3173e45e40bfbb74c3f7308c4a50eba5530a3255556ac3ad85a9b3
+- mjeri_mozak_tokovi.py 2800 B 22e234cb06b00876d17c71fde000720838e2bacfe903233058e1c6ccdbbe4081
 - nadogradi_baze_guard.py 1134 B 0de48d5dea8f53d071e686b7000fb76eeb118308634919f8423a44bef5416ae7
 - nadogradi_baze_json.py 1988 B 88e68168440e8c1fa719f9cc0b47a719bbce2083c3fa492bb52f91fe8e6d212d
 - nadogradi_dokumente.py 3641 B d98fa6f324ef8f6108a88d3d200f49449a056c93617e9870feba2d178921387b
+- nadogradi_mozak_tokovi.py 2235 B 26ad0c74e0d9d9892077bb5c5d1af99c910ac083336708b6e527564eeb293360
 - nadogradi_v196.py 1636 B ff04be5d7a79d3e62ddbe60f6e982e1a4fd55220d6a848b1f16e5173c66663af
 - panini_3998_arhiva.py 1541 B 1b441301df2e565c984730270b6a59bbf298110d9e2c1fd6d738f1ef402cfe8d
 - pisma_3998.py 1107 B fe3ebbbb1343c54f1b4980ba064b3eeb5952d1c929ebf4ce1dbf0c95698f5c58
@@ -309,7 +312,8 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - provjeri_dokumente.py 550 B eb9ed529d10cb1faa588b5e1b5b7865bec55881fcebb46d3426813ce117726da
 - provjeri_json_jedan.py 259 B 11b9e176516ef0e679d227962cfd5be1e75d098614037a293dfd2f7ca88c0815
 - provjeri_lanac.py 1183 B 268f4e32091ee1c8c05bb1c97016923708e6d5712c02f5300481c11870ecb135
-- provjeri_mozak.py 1979 B cf7d732ccc0f5479a1e14bf7b05279f7b06a98a0c225f5fa1c407371080f3193
+- provjeri_mozak.py 1917 B b0e777da6369e39df78fb739229c9ef9c5bbb8c1209bb57c36aa1ffbd42cb53f
+- provjeri_mozak_jedan.py 1429 B 29b75f34cfae89dd702d9abab85bf9d7b95da5e1e97f63c5a58ca49ba0d0a739
 - provjeri_owner.py 2279 B 391e118a4abdfa67fb8862ad87c3a0453f5ae0e8cba1d55157b8966f40e42d37
 - provjeri_redove.py 1057 B ff971b1d0a8818a77fa9f1bd3ac029a083c6083d2d677594d45c7fcf779ed96a
 - provjeri_sigil.py 1282 B 69d77393a1788735bd94a52a5736cf50f2e28823bacb039e8c313db28ddcded0
