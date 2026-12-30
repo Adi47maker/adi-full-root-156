@@ -2,11 +2,11 @@
 
 qp = 1
 
-Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-30.
+Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-31.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 360
+## *.py 361
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -360,6 +360,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - upisi_krug_111.py 2483 B 88ba3c368c9de33493dde63a44fbfc42414be394135222d3f50b64c7b874afc1
 - upisi_krug_75.py 2508 B 7325c00009c2b73935d5d3835c2e564815b5549c0e9e5c061349da4ec1740a7d
 - upisi_krug_84.py 2571 B 18367ba7b11d6752c045345406a541101382d6fe512053d5cd98312a6493e20f
+- upisi_krug_96.py 2246 B d5d2ce4764772761aa908047be4b0fd7c7de678e0fe5f7cfc46dc09786bf8d90
 - upisi_krug_u_vrata.py 2338 B c5fe3facad0f089e67e3c5d7c3a5739a6348b0fe1ff03a0eb52760ce42261f6b
 - upisi_napomena_korijen.py 986 B 2bedb7bbc49f62cf5509e51caee596b335e974b27b284ee2cb291123a77177a5
 - upisi_puls_celije.py 1026 B 9668148acb8b98cbd1d8d40e0d19c2260c6949d81f1ce2b679877478c368c738
@@ -373,7 +374,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
 - ALATI.md 1722 B f9d9bdd9dcbc848c4d0667f2e3307143cf7fc800b238532374a26e8872d620ed
 - BACKUP_AUDIT.md 5521 B 8cdeda2329a014d943d2c172d0bfa59620f13b59cade4cd8901275efc5461eb1
-- CHANGELOG.md 2802 B c40c791194ab5e93642bde12183d6a162d4cc78ad681535e39f8f9f1f88048f8
+- CHANGELOG.md 3106 B 5439c1b0a654f6fdc9dba2aa9a10bd5fd8a47a10299349a4c05e37b835a45c43
 - CONCLUSION_2026_12_30.md 2588 B 776178d4aee39d9fb3cf72a66e61390319d2905daed18db930af87e5fe3033a9
 - CONCLUSION_V159_V177.md 1940 B 0d9686903858362e1014fcdf0611bdc336ea4d978a47078705a99bd88b921f3d
 - CONCLUSION_V18.md 768 B d543a64df6676318b242addcb5d1ba7043ec255b40faffd8b870dac53b54d23e
@@ -389,7 +390,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - README_V30.md 602 B 9c55c698b4b2df0828d4c550ab5750ae19806a6e3ec4065babd619f8a08bb6d3
 - README_full_root.md 1151 B fbd5b9007396fc25a687da34da4c85b79cc8b5f8cdf51ce319ea6d0cb65f8dc6
 - README_v159_HERON.md 2224 B 2be9262f0a438a421c91eacdde431066012d15693da5601d5693e1be111757d1
-- VEZE_SVI_SEGMENTI.md 11159 B 398e96962d4cc952c49f607f5311d038b79f4cbd6e33b3af91499cdd7f9743b6
+- VEZE_SVI_SEGMENTI.md 11748 B 47232f319f1e668eab7300f4789e0b0037348fcb7b051b62e75ddbec191d65ae
 - v175_v176_v177_usporedba.md 1321 B a99213ae6fa032c0e4a10a1059b36ac31ea0059e944101b99f298025f26393ac
 - vaga_v164_v165_100k.md 2089 B cb4be5763754b78499a36ad0ff080324110cf8d89a48adc60cc045cdcbb7abd1
 - vaga_v164_v165_v166_100k.md 1449 B 6ff77c2f259f29884b4c2bd71ee1a69cda1b3baf28efe77fb35b53752fae0829

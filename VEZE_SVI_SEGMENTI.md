@@ -214,6 +214,14 @@ vaga 78|0|78, measured to v177, qp = 1
 - puls srce mozak snaga 74.2412 i 74.6592, puls celije 2.84 s, v196 0.17 s, git 0 0, zadnji commit e58a41a
 - Istina suma: brzina bez gubitka broja, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
 
+## Najnoviji krug 9 od 9, 96.38 s
+
+- poslije Napomene istine, korijen 633, backup 12 / 33 / 4435, token uklonjen broj 0, rupe 178-183, 185-187, 191, krug opet 9 od 9, palo 0
+- ukupno 96.38 s, JSON baza 22.92 s nosi teret, najbolji krug ostaje 75.66 s na vratima
+- manifest 415, sigil OK 415, PY 360 losa sintaksa 0, SUM 324, SUM sa kvacicom 201, fajlova u gitu 637, nepostojeci 0
+- puls celije 2.99 s, najzdravija 50, najveca greska 112, v196 0.16 s, git 0 0, commit 90433e4
+- Istina suma: najnovije i najbolje oboje stoji, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,
