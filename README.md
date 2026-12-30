@@ -1,3 +1,24 @@
+# adi-full-root-156
+
+Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
+156 qubits, ibm_kingston i ibm_fez BFS, seed 418, vaga 78|0|78.
+
+Stanje 2026-12-30: niz do v177.
+Svaka verzija v159 do v177 ima skriptu, JSON rezultat i manifest.
+Zadnje mjerenje: v177 ibm_kingston balans ablacija, z=30.57, bal=78.5348/77.4652.
+Prije toga: v176 kingston z=20.37, v173 i v174 fez BFS balans.
+
+Pocni ovdje:
+- INDEX.md, mapa cijelog repoa
+- CONCLUSION_V159_V177.md, zakljucak zadnjeg niza i vaga v167-v177
+- CHANGELOG.md, sta je dodano i kada
+- requirements.txt, paketi i verzije
+- adi_evidencija_prosirena.csv, evidencija do v177
+
+Ispod je stari README, historija od pocetka, centar 78, depth 16, V7 do V30.
+Nista nije obrisano.
+
+---
 # FULL ROOT QVANTUM 0101/1010
 
 Adi Karić 418 | qp = 1 | 110100010 = 418 | 78 = 78

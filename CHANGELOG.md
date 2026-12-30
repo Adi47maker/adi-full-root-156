@@ -1,0 +1,42 @@
+# CHANGELOG - adi-full-root-156
+
+qp = 1. Najnovije gore.
+
+## 2026-12-30
+
+- Provjeren cijeli repo kroz CMD: 765 fajlova u korijenu, 771 u Gitu
+- 400 PY, 239 JSON, 66 CSV, 32 TXT, 13 MD, 13 slika i video
+- Backup fajlova 186, originali se ne brisu
+- Token provjeren: nije upisan u kod, rezultat 0 i 0
+- .gitignore dopunjen: *.pyc, .env, *.log
+- requirements.txt napravljen sa pravim verzijama paketa
+- INDEX.md napravljen, mapa repoa
+- CHANGELOG.md napravljen, ovaj fajl
+- JSON nosi 99,7 posto velicine repoa, oko 3,1 GB ukupno
+
+## 2026-12-29
+
+- README sazetak niza v175-v177
+- v177 balans ablacija ibm_kingston, z=30.57, bal=78.5348/77.4652
+- v176 povratak na ibm_kingston, z=20.37, bal=78.6311/77.3689
+- v175 balans3 ibm_fez BFS
+- v174 ablacija balansa ibm_fez BFS, z=21.89
+- v173 balans2 ibm_fez BFS, z=17.50, bal=75.8790/80.1210
+- v170 i v171 fez BFS 200k i balans
+- v169 fez BFS baza
+- v167 i v168 kingston ablacija XY4 i twirling
+- v166 kingston depth 25/26, 100k, svih 156
+- v165 fez BFS 100k, svih 156
+- v164 kingston 100k, svih 156
+- v163 fez auto_filter
+- v161 i v162 auto_filter, trampolina 86
+- v160 dijkstra trajanje, smetnja_veza 5.171
+- v159 HERON2
+
+## Ranije
+
+- adi_v84 do adi_v158, glavni mjerni niz
+- full_root v5 do v82, super_full_root v7 do v37
+- V408 do V438, filozofija, vaga, jezgro
+- GHZ156, MASTER, NAOPAKO, rani korijen
+- Arhive v7-v18 i v7-v21 u GITHUB_EXPORT folderima

@@ -1,0 +1,43 @@
+# INDEX - adi-full-root-156
+
+Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
+156 qubits, ibm_kingston i ibm_fez BFS, seed 418, vaga 78|0|78.
+
+## Gdje poceti
+
+- README.md - glavni opis i rezultati
+- requirements.txt - paketi i verzije
+- adi_evidencija_prosirena.csv - evidencija mjerenja
+- adi_full_root_evidencija.csv - evidencija mjerenja
+- trampolina_418_ibm_kingston.json - trampolina kingston
+- trampolina_418_ibm_fez.json - trampolina fez
+
+## Nizovi skripti
+
+- GHZ156, MASTER, NAOPAKO - rani korijen
+- V408 do V438 - filozofija, vaga, jezgro
+- full_root v5 do v82 - kingston i fez, pulse, xbasis, circle
+- super_full_root v7 do v37 - centar 78, XY4, twirling, ablacije
+- adi_v84 do adi_v177 - glavni mjerni niz
+- adi_v159 do adi_v177 - skripta, JSON i manifest za svaku verziju
+- adi_v184, adi_v188 do adi_v195 - kasniji korijen
+
+## Zakljucci
+
+- CONCLUSION_V18.md, V21, V22, V23, V24_V25_V28
+- DOKAZ_FULL_ROOT_418.md
+- v175_v176_v177_usporedba.md
+- vaga_v164_v165_100k.md
+- vaga_v164_v165_v166_100k.md
+
+## Arhive
+
+- GITHUB_EXPORT_ADI47MAKER_20261226_195103 - arhiva v7-v18
+- GITHUB_EXPORT_ADI47MAKER_20261226_205803 - arhiva v7-v21
+- FULL_ROOT_MASTER_ARHIVA_20261226_194635.json i .csv
+
+## Napomena
+
+Korijen ima 765 fajlova: 400 PY, 239 JSON, 66 CSV, 32 TXT, 13 MD, 13 slika i video.
+Backup fajlova ima 186. Originali se ne brisu.
+Token nije upisan u kod, provjereno 2026-12-30.
