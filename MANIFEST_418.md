@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-30.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 358
+## *.py 359
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -182,7 +182,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - adi_v192.py 5877 B 6a13bcf18ce40d0a433c334d8a9cdfecf97cd2ca99e12f403b5831506b317c3f
 - adi_v193.py 6455 B 74a208cee754d8eedbadf0c82e0de5e5dd11df7805d4c10e42c60f3fdc7733fb
 - adi_v193_BACKUP.py 5902 B e4499c1ffa7c3f2a2272b16d9c212386cbd33d985886bdcd901c09f775fd3577
-- adi_v194.py 6561 B 2ebc077adf6354ba24b05d25fcee5b9c0dbaf2120e9612d72dfb68074c27f395
+- adi_v194.py 6565 B f4d2b05e5de10aa3f42996a4fb8d4f1b795ef03f604d123b1fbce36845191f26
 - adi_v194_BACKUP.py 6533 B b4d6e572dc90d9eb62418d428511767a38139701faac73017bad8cf4b7ae5c77
 - adi_v195_FULL_ROOT.py 6800 B 13234145cbe8dd9d8f0f1765348bc98fac9f2eb4089f37b624fbe6b894e74a88
 - adi_v196_teret_puls.py 11338 B fbab8a704fafc4c109a74ce1dab11e96c6fc61c12bbb205654713f21297ae75b
@@ -299,6 +299,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - popravi_qp2.py 631 B 6c9f177d10ab687bdec3448c128d110b039ce9c3981d6f24e7853e753e811092
 - popravi_qp_sve.py 1217 B e24b63bf442fe531d038d89605c5e96ae5c2aca8847e009d436ab075c11436e5
 - popravi_slova.py 489 B 30395a6c002328449f0e8ad33cfa00f9cd29695a368755de2b4beea998ab5d6e
+- popravi_token_v194.py 858 B f9857c582ed57485080dee1f050ae9add2593b60b5a00cabfc05637eb889a019
 - povuci_sve_ibm_156q_github.py 2769 B c34c7cb73413471679e31fa3d7c628c64dc6f57243580c12ee17206635da02b5
 - provjeri_baze.py 3999 B 84208cef929dba186aa921b27541263fb0505b6c930ddcac143e8f4b79b81fc5
 - provjeri_centre.py 1993 B 77b0c98c73bb3cd75d560f4fcda6b401545e0518f562b8bca80a4c87f41875fc

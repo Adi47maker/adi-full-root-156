@@ -1,5 +1,6 @@
 # ADI V192 - FULL ROOT 156 - REAL HARDWARE ONLY - ENGLISH ONLY
 # JA JESAM ADI 418 - 110100010 - qp - CIRCLE CENTER
+import os
 import json, csv, math, hashlib
 from collections import deque
 from datetime import datetime
@@ -7,7 +8,7 @@ from qiskit import QuantumCircuit
 from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
 from qiskit.transpiler.preset_passmanagers import generate_preset_pass_manager
 
-TOKEN = "1RziDfuF_ApkBwxrdlYsr_q2cc82EGd4mYAI1HNqrDGG"
+TOKEN = os.environ.get("IBM_QUANTUM_TOKEN", "")
 N_QUBITS = 156
 SHOTS = 20000
 ROOT = 10 ** 12
