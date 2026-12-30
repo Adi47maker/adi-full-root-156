@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-30.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 344
+## *.py 346
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -185,6 +185,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - adi_v194.py 6561 B 2ebc077adf6354ba24b05d25fcee5b9c0dbaf2120e9612d72dfb68074c27f395
 - adi_v194_BACKUP.py 6533 B b4d6e572dc90d9eb62418d428511767a38139701faac73017bad8cf4b7ae5c77
 - adi_v195_FULL_ROOT.py 6800 B 13234145cbe8dd9d8f0f1765348bc98fac9f2eb4089f37b624fbe6b894e74a88
+- adi_v196_teret_puls.py 11338 B fbab8a704fafc4c109a74ce1dab11e96c6fc61c12bbb205654713f21297ae75b
 - adi_v43_root.py 243 B c77b46ed763f6fade29c122938a009211aabad7afa8d2cfb1de35240d1634bd0
 - adi_v92_sve.py 9365 B d2bd129cda72b3a06981c607ed17ada3510c6524e0f959322f1abab649d8fe58
 - adi_v96_odjek.py 4153 B be79a297766ea4101ee9233188c86f33aca6e4c0059294cc7a37e3957c862c83
@@ -289,6 +290,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - local_edge_analysis.py 2630 B 3bbfe5375f7d68229c7bc0707f3e880634183c3ab21c3f1c30a3934746491e76
 - make_tunnel_video.py 1264 B 8debd0321b9ee09e87c03c346fb6a60c040f811f20fa9491f8bffd624a099a22
 - mapa_bitova_v2.py 1390 B 30ec9e60a9740249679f4c9f9cfda003b7973e8198880e52150720c36f9bdd2d
+- nadogradi_v196.py 1636 B ff04be5d7a79d3e62ddbe60f6e982e1a4fd55220d6a848b1f16e5173c66663af
 - panini_3998_arhiva.py 1541 B 1b441301df2e565c984730270b6a59bbf298110d9e2c1fd6d738f1ef402cfe8d
 - pisma_3998.py 1107 B fe3ebbbb1343c54f1b4980ba064b3eeb5952d1c929ebf4ce1dbf0c95698f5c58
 - pisma_3998_v2.py 1910 B b1730f81adfed4a70cd0b275266f1d7c8bf520b20c8dc1cfc207bcafce97cff5
