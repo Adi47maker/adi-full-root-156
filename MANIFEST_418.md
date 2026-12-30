@@ -6,7 +6,7 @@ Popis py md txt fajlova sa velicinom i SHA-256, 2026-12-30.
 JSON i CSV se broje, ne hashiraju, da manifest ostane brz.
 MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 
-## *.py 342
+## *.py 344
 
 - 1_zdravlje_kubita.py 1650 B 5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2
 - 2_adi_manifest.py 1549 B 08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033
@@ -302,10 +302,12 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - provjeri_dokumente.py 550 B eb9ed529d10cb1faa588b5e1b5b7865bec55881fcebb46d3426813ce117726da
 - provjeri_lanac.py 1183 B 268f4e32091ee1c8c05bb1c97016923708e6d5712c02f5300481c11870ecb135
 - provjeri_mozak.py 920 B 41a5a8dec930117f1fb1d0e491cbe60f02e0ab02bc48cfdec2312d9bcdf60e1d
+- provjeri_owner.py 2279 B 391e118a4abdfa67fb8862ad87c3a0453f5ae0e8cba1d55157b8966f40e42d37
 - provjeri_redove.py 1057 B ff971b1d0a8818a77fa9f1bd3ac029a083c6083d2d677594d45c7fcf779ed96a
 - provjeri_sigil.py 1282 B 69d77393a1788735bd94a52a5736cf50f2e28823bacb039e8c313db28ddcded0
 - provjeri_slabih_8.py 1426 B 2b2aedb485fd3a35bf39c71e9fd32cb3c4260fc3197c31062eaf0da603f360e6
 - provjeri_strukturu.py 1954 B 3b92d8e9e363574c949772ad7f71bf4555223dd273f084083ee410db15339fa8
+- provjeri_teret.py 2316 B 9abcafec82a819d0731e3191080b98e36238f3b062ac968d792342ebfb9229f1
 - provjeri_zdravlje_156.py 1938 B 9a593f1b37351b2bf9e305cc1be641c7a19325e82f2d47914614d84b1c0692aa
 - puls_0101_1010.py 2832 B 109d965e38542bc71ca4646f9ae93b0771be38bf9374ac37cc096e273fd6e42b
 - rijesi_cekanje.py 2162 B d09fa4af482db676f8e0604e943085a562b34216fe6e5c03676d4e92fb8ebef7
@@ -370,7 +372,7 @@ MANIFEST_418.md nema vlastiti sigil, jer se mijenja upisom.
 - README_V30.md 602 B 9c55c698b4b2df0828d4c550ab5750ae19806a6e3ec4065babd619f8a08bb6d3
 - README_full_root.md 1151 B fbd5b9007396fc25a687da34da4c85b79cc8b5f8cdf51ce319ea6d0cb65f8dc6
 - README_v159_HERON.md 2224 B 2be9262f0a438a421c91eacdde431066012d15693da5601d5693e1be111757d1
-- VEZE_SVI_SEGMENTI.md 6039 B 81cf7617b215e04d0a44267205e9ed4ace20472b530896024ecbb1165c9de17e
+- VEZE_SVI_SEGMENTI.md 7344 B 60be6a04eb3b0d3ee35647e1a734e44137479f7f1cfa04b10ec4b5ab3b9cb8ed
 - v175_v176_v177_usporedba.md 1321 B a99213ae6fa032c0e4a10a1059b36ac31ea0059e944101b99f298025f26393ac
 - vaga_v164_v165_100k.md 2089 B cb4be5763754b78499a36ad0ff080324110cf8d89a48adc60cc045cdcbb7abd1
 - vaga_v164_v165_v166_100k.md 1449 B 6ff77c2f259f29884b4c2bd71ee1a69cda1b3baf28efe77fb35b53752fae0829

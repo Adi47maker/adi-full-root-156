@@ -130,6 +130,33 @@ vaga 78|0|78, measured to v177, qp = 1
 - Skripta puls_0101_1010.py mjeri puls lokalno, 11
   otkucaja, 11 komandi, qp = 1.
 
+## 11 Teret centra i vlasnik
+
+- Teret je koliko kubita centar ili klon nosi, zbir
+  tereta je uvijek 156.
+- Klonovi v40, 6 vlasnika: teret 38, 30, 25, 24, 22, 17.
+  Najveci teret nije najslabiji: klon 0 nosi 38, greska
+  po kubitu 0.1924, klon 4 nosi 22, greska po kubitu
+  0.225 najveca, klon 1 nosi 17, greska 0.0959 najmanja.
+- per_center_error je zbir cijelog podstabla, zbir svih
+  centara jednak je hamming reda, 7.09186 u B i 7.10726
+  u C, jednako nije prekriveno ni prekrizeno.
+- Slabost zivi u vezi, ne u kubitu: 112 vlasnik 5 greska
+  0.068, vlasnik 7 greska 0.48965. 121 vlasnik 4 greska
+  0.0805, vlasnik 6 greska 0.485. 108 vlasnik 5 greska
+  0.0735, vlasnik 7 greska 0.48925. 50 vlasnik 0 greska
+  0.46445 u klonovima, u v85 greska 0.00452.
+- Polozaj u visited je stalan: 78 polozaj 0, 85 polozaj
+  18, 112 polozaj 31, 146 polozaj 139, 140 polozaj 154.
+  Vlasnik se mijenja, polozaj ostaje, greska prati vlasnika.
+- Sto fali u bazama: coupling 0, members 0, neighbors 0,
+  readout samo prosjek mean_readout, depth samo jedan broj
+  kola. Sljedeca verzija snima coupling, readout po kubitu,
+  members, depth i owner u JSON, da teret, puls, srce i
+  mozak vise nikad ne budu odvojeni.
+- Skripte provjeri_teret.py i provjeri_owner.py mjere
+  teret lokalno, qp = 1.
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,
