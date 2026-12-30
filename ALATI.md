@@ -25,4 +25,4 @@ Pet lokalnih alata, bez JOB, bez RU. Napravljeni i dokazani 2026-12-30.
 - provjeri_strukturu.py, cip, mozak, stablo, korijen, tunel, veze, trajnost, prazan prostor 0, vaga 78|0|78
 - provjeri_lanac.py, v159 do v166 sigil se ne slaze, v167 do v177 sigil OK, istina stoji
 - provjeri_mozak.py, mozak, brain, master mind, um, svijest, misao, fokus, centar, celije, neuron, sinapsa, dendrit, akson, dnk
-- provjeri_sve.py, krug svih 9 provjera u jednoj komandi, proslo 9 od 9, palo 0, ukupno 75.66 s, git 0 0, qp = 1
+- provjeri_sve.py, krug svih 9 provjera u jednoj komandi, proslo 9 od 9, palo 0, ukupno 69.4 s, git 0 0, qp = 1

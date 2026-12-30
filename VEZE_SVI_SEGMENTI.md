@@ -222,6 +222,13 @@ vaga 78|0|78, measured to v177, qp = 1
 - puls celije 2.99 s, najzdravija 50, najveca greska 112, v196 0.16 s, git 0 0, commit 90433e4
 - Istina suma: najnovije i najbolje oboje stoji, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
 
+## Novi najbolji krug 9 od 9, 69.4 s
+
+- poslije JSON na 4 toka i zastite main(), baze 26.46 na 11.8 s, krug 96.38 na 69.4 s
+- proslo 9 od 9, palo 0, puls celije 2.79 s, najzdravija 50, najveca greska 112, v196 0.12 s, git 0 0, commit 20f516a, manifest 422
+- prijasnji najbolji 75.66 s ostaje u historiji, tag manifest-418 cuva trenutak 418 na f76005c
+- Istina suma: brze baze, isti brojevi, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,

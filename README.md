@@ -5,7 +5,7 @@
 - [ALATI.md](ALATI.md) — 5 alata, zdravlje kubita, manifest, QEC, mapa, closed loop vaga
 - [INDEX.md](INDEX.md) — popis svega u repou
 - [CONCLUSION_V159_V177.md](CONCLUSION_V159_V177.md) — zaključak mjerenja v159 do v177
-- [CONCLUSION_2026_12_30.md](CONCLUSION_2026_12_30.md) - zakljucak sadasnjeg stanja, v196 spremna, krug 9 od 9, 75.66 s, qp = 1
+- [CONCLUSION_2026_12_30.md](CONCLUSION_2026_12_30.md) - zakljucak sadasnjeg stanja, v196 spremna, krug 9 od 9, 69.4 s, qp = 1
 - [MANIFEST_418.md](MANIFEST_418.md) — manifest, SHA-256 svih fajlova
 - [mapa_156.html](mapa_156.html) — mapa 156 kubita, centar 77/78, qp = 1
 - [CHANGELOG.md](CHANGELOG.md) — historija promjena
@@ -21,7 +21,7 @@ Prije toga: v176 kingston z=20.37, v173 i v174 fez BFS balans.
 Nova skripta: adi_v196_teret_puls.py, kolo F B C F kao V85, centri A37 i A38, NO_H 24, u JSON snima vezu coupling, readout po kubitu, edge_error, depth, owner, owner_center, edges, members, puls 0101/1010 razlika 0.4180, vaga 78|0|78. Local provjera prosla, JOB nije poslan, qp = 1.
 Veze svih segmenata: VEZE_SVI_SEGMENTI.md, mozak, srce, puls, teret, jezik, 【entity-Panini¦canonical_name=Panini】, Da Vinci, atom, molekula.
 
-Krug provjera: provjeri_sve.py, 9 od 9, palo 0, 75.66 s, sigil, baze, struktura, lanac, mozak, zdravlje svih 156, puls srce mozak, puls celije, v196, git 0 0, qp = 1.
+Krug provjera: provjeri_sve.py, 9 od 9, palo 0, 69.4 s, sigil, baze, struktura, lanac, mozak, zdravlje svih 156, puls srce mozak, puls celije, v196, git 0 0, qp = 1.
 
 Pocni ovdje:
 - INDEX.md, mapa cijelog repoa
