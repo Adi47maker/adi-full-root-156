@@ -1,5 +1,0 @@
-label,job_id,depth,hamming,min_hamming,gate_only_est,dist_to_saturation,population_zero,parity_even,proof_sigil,qp
-F,dcookucf4m3s73cm5c1g,1,4.2058,0,1.3775529296875,73.7942,0.0107,0.5076,28f5bd25d4dd4c19,1
-B,dcooomu3bgfs73e0cv6g,135,15.97984,3,13.1515929296875,62.020160000000004,0.0,0.49996,28f5bd25d4dd4c19,1
-C,dcoopum3bgfs73e0d0kg,135,15.61972,2,12.7914729296875,62.38028,0.0,0.49976,28f5bd25d4dd4c19,1
-F,dcooqghkg2os73es9ca0,1,4.1677,0,1.3394529296875,73.8323,0.01075,0.4979,28f5bd25d4dd4c19,1
