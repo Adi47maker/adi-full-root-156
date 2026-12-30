@@ -5,3 +5,5 @@ qiskit-ibm-runtime==0.52.1
 qiskit-mitigation==0.1.1
 qiskit-qasm3-import==0.6.0
 scipy==1.18.1
+matplotlib==3.11.2
+networkx==3.7
