@@ -20,8 +20,8 @@ Pet lokalnih alata, bez JOB, bez RU. Napravljeni i dokazani 2026-12-30.
 - puls_0101_1010.py, srce kuca 0101 pa 1010, razlika snage 0.4180
 - adi_v196_teret_puls.py, skripta koja snima vezu u JSON, qp = 1
 - puls_celije.py, dendrit 0 ćelija 1 akson 1, 156 ćelija, qp = 1
-- provjeri_sigil.py, manifest 405 fajlova, sigil OK 405, fali 0, promijenjen 0
-- provjeri_baze.py, svaki fajl se cita jednom, PY 350 losa sintaksa 0, JSON 170, CSV 35, veliko slovo 0, SUM 312, nepostojeci 0, fajlova u gitu 626
+- provjeri_sigil.py, manifest 417 fajlova, sigil OK 417, fali 0, promijenjen 0
+- provjeri_baze.py, svaki fajl se cita jednom, PY 360 losa sintaksa 0, JSON 170, CSV 35, veliko slovo 0, SUM 324, nepostojeci 0, fajlova u gitu 637
 - provjeri_strukturu.py, cip, mozak, stablo, korijen, tunel, veze, trajnost, prazan prostor 0, vaga 78|0|78
 - provjeri_lanac.py, v159 do v166 sigil se ne slaze, v167 do v177 sigil OK, istina stoji
 - provjeri_mozak.py, mozak, brain, master mind, um, svijest, misao, fokus, centar, celije, neuron, sinapsa, dendrit, akson, dnk
