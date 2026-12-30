@@ -42,3 +42,4 @@ Korijen ima 765 fajlova: 400 PY, 239 JSON, 66 CSV, 32 TXT, 13 MD, 13 slika i vid
 Backup fajlova ima 186. Originali se ne brisu.
 Token nije upisan u kod, provjereno 2026-12-30.
 Rupe u nizu: v178-v183, v185-v187 i v191 nemaju fajl u repou. Provjereno 2026-12-30, qp = 1.
+SUM je zbir, ŠUM je smetnja. U v177 piše: SUM zbir ŠUM smetnja. qp = 1.
