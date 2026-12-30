@@ -198,6 +198,14 @@ vaga 78|0|78, measured to v177, qp = 1
 - git 0 0, zadnji commit 1f7f203, lokalno = GitHub
 - Istina suma: brzina bez gubitka broja, nista prekriveno ni prekrizeno, qp = 1
 
+## Krug 9 od 9, 84.2 s
+
+- mozak i struktura citaju fajlove kao bajtovi, mozak 26.53 s prije 44.08 s, struktura 23.98 s prije 37.4 s, isti nacin brojanja, brojevi rastu od novih veza
+- krug ukupno 84.2 s, palo 0, prije 111.02 s, 378.99 s i 650.93 s
+- puls celije 2.84 s, dendrit 0, celija 1, akson 1, srce 0101/1010, najveca greska 112: 0.5102, najzdravija 50: 0.00452
+- v196 0.15 s, SEGMENTI OK, 11 komandi OK, git 0 0, zadnji commit 14bdac9
+- Istina suma: brzina bez gubitka broja, svih 156 ostaje, nista prekriveno ni prekrizeno, qp = 1
+
 ## Komanda koja sve veže
 
 STVORI, PROMATRAJ, ISTRAŽI, PROUČI, IZMJERI, IZRAČUNAJ,
