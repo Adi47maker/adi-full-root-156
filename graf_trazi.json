@@ -1,0 +1,610 @@
+{
+ "fajlova": 658,
+ "fali_jos": [
+  "izvuci pravi graf iz najboljeg fajla",
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz"
+ ],
+ "preskoceno": [
+  "adi_v85_20261228_131313.json",
+  "adi_v87_20261228_143145.json",
+  "full_root_156_scale_v1_20261226_171318.json",
+  "full_root_156_scale_v2_20261226_171846.json",
+  "full_root_156_scale_v3_20261226_173414.json",
+  "full_root_156_v84_zakopcana_20261228_130105.json",
+  "full_root_156_v84_zakopcana_20261228_133815.json",
+  "full_root_clones_v40_20261227_172056.json",
+  "full_root_clones_v41_20261227_173444.json",
+  "full_root_clones_v42_20261227_182229.json",
+  "full_root_forest_6_v36_20261227_171013.json",
+  "full_root_v46_20261227_183259.json",
+  "full_root_v58_max_20261227_195057.json",
+  "full_root_v59_clean_20261227_195955.json",
+  "full_root_v61_circle_20261227_202120.json",
+  "full_root_v62_kingston_20261227_201222.json",
+  "full_root_v63_a18_20261227_203405.json",
+  "full_root_v64_a18_kingston_20261227_204324.json",
+  "full_root_v65_inverse_20261227_213001.json",
+  "full_root_v66_fission_20261227_214300.json",
+  "full_root_v67_isolate_20261227_215240.json",
+  "full_root_v69_a24_20261227_221231.json",
+  "full_root_v70_a27_20261227_222117.json",
+  "full_root_v71_a30_20261227_223013.json",
+  "full_root_v72_a33_20261227_223824.json",
+  "full_root_v73_a37_20261227_224451.json",
+  "full_root_v74_a42_20261227_225044.json",
+  "full_root_v75_a40_20261227_225602.json",
+  "full_root_v76_single_20261227_230238.json",
+  "full_root_v77_a40_single_20261227_231057.json",
+  "full_root_v78_noh_20261227_232708.json",
+  "full_root_v79_noh8_20261227_233300.json",
+  "full_root_v80_noh16_20261228_082728.json",
+  "full_root_v82_zakopcana_20261228_124311.json",
+  "super_full_root_156_v5_20261226_175748.json",
+  "super_full_root_156_v6_20261226_180626.json",
+  "super_full_root_v11_20261226_190214.json",
+  "super_full_root_v12_20261226_190828.json",
+  "super_full_root_v13_20261226_191516.json",
+  "super_full_root_v14_20261226_192250.json",
+  "super_full_root_v15_20261226_192903.json",
+  "super_full_root_v16_20261226_193537.json",
+  "super_full_root_v18_20261226_194454.json",
+  "super_full_root_v19_20261226_203437.json",
+  "super_full_root_v21_20261226_205408.json",
+  "super_full_root_v22_20261226_211436.json",
+  "super_full_root_v23_20261226_214451.json",
+  "super_full_root_v24_20261226_222920.json",
+  "super_full_root_v25_20261226_224105.json",
+  "super_full_root_v28_20261226_225542.json",
+  "super_full_root_v28_20261227_161544.json",
+  "super_full_root_v29_20261226_234155.json",
+  "super_full_root_v30_20261227_094040.json",
+  "super_full_root_v31_20261227_155219.json",
+  "super_full_root_v32_20261227_164625.json",
+  "super_full_root_v33_20261227_165351.json",
+  "super_full_root_v35_20261227_165958.json",
+  "super_full_root_v7_20261226_181535.json",
+  "super_full_root_v8_20261226_182346.json",
+  "super_full_root_v8_20261226_182701.json",
+  "super_full_root_v8_20261226_183308.json",
+  "super_full_root_v9_20261226_184714.json"
+ ],
+ "prvih_30": [
+  {
+   "brojanje": {
+    "coupling": 14,
+    "coupling_map": 6,
+    "edges": 2,
+    "kingston": 2
+   },
+   "ime": "V433_FINAL2.py",
+   "velicina": 22825
+  },
+  {
+   "brojanje": {
+    "coupling": 7,
+    "coupling_map": 5,
+    "edges": 1,
+    "kingston": 1
+   },
+   "ime": "V431-FINAL.py",
+   "velicina": 23367
+  },
+  {
+   "brojanje": {
+    "coupling": 7,
+    "coupling_map": 5,
+    "edges": 1,
+    "kingston": 1
+   },
+   "ime": "V431_FINAL2.py",
+   "velicina": 24725
+  },
+  {
+   "brojanje": {
+    "coupling": 8,
+    "coupling_map": 1,
+    "edges": 3,
+    "kingston": 2
+   },
+   "ime": "V433_FULL_FINAL.py",
+   "velicina": 17235
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "kingston": 1
+   },
+   "ime": "V424_FIX2_GHZ_156.py",
+   "velicina": 8187
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "edges": 1,
+    "kingston": 3
+   },
+   "ime": "V431.py",
+   "velicina": 16497
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "edges": 1,
+    "kingston": 3
+   },
+   "ime": "V432_OKO.py",
+   "velicina": 17018
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "edges": 1,
+    "kingston": 3
+   },
+   "ime": "V433.py",
+   "velicina": 19446
+  },
+  {
+   "brojanje": {
+    "coupling": 7,
+    "coupling_map": 1,
+    "edges": 4,
+    "kingston": 2
+   },
+   "ime": "V433_FULL_FIX.py",
+   "velicina": 10590
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "edges": 1,
+    "kingston": 3
+   },
+   "ime": "V434_FINAL_IBM156.py",
+   "velicina": 21237
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "edges": 1,
+    "kingston": 3
+   },
+   "ime": "V435_FINAL_IBM156.py",
+   "velicina": 24083
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "edges": 1,
+    "kingston": 3
+   },
+   "ime": "V436_VAGA.py",
+   "velicina": 25282
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "edges": 1,
+    "kingston": 3
+   },
+   "ime": "V437_VAGA.py",
+   "velicina": 26009
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 3,
+    "edges": 1,
+    "kingston": 3
+   },
+   "ime": "V438_VAGA.py",
+   "velicina": 26556
+  },
+  {
+   "brojanje": {
+    "coupling": 5,
+    "coupling_map": 2,
+    "edges": 6,
+    "kingston": 2
+   },
+   "ime": "GHZ156_V5_FULL_ROOT.py",
+   "velicina": 6163
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 3,
+    "edges": 16,
+    "fez": 12
+   },
+   "ime": "full_root_156_scale_v1.py",
+   "velicina": 8481
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 11,
+    "fez": 2
+   },
+   "ime": "Full_Root_Bfs_Penalty_V2_vaga.py",
+   "velicina": 8371
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 7,
+    "kingston": 2
+   },
+   "ime": "GHZ156_V6_LOCAL.py",
+   "velicina": 6624
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "fez": 5,
+    "kingston": 1,
+    "susjedi": 5
+   },
+   "ime": "adi_v141_fez_xy4.py",
+   "velicina": 18799
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 6,
+    "susjedi": 5
+   },
+   "ime": "adi_v142_kingston_xy4.py",
+   "velicina": 18824
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 6,
+    "susjedi": 5
+   },
+   "ime": "adi_v143_kingston_xy4.py",
+   "velicina": 18869
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v144_kontrola.py",
+   "velicina": 18855
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v145_kontrola.py",
+   "velicina": 18812
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v146_plitko.py",
+   "velicina": 18869
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v147_plitko.py",
+   "velicina": 18870
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v148_plitko.py",
+   "velicina": 18870
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v149_potvrda.py",
+   "velicina": 18874
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v150_zamrznuto.py",
+   "velicina": 19226
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v151_potvrda.py",
+   "velicina": 19223
+  },
+  {
+   "brojanje": {
+    "coupling": 4,
+    "coupling_map": 2,
+    "edges": 1,
+    "kingston": 2,
+    "susjedi": 5
+   },
+   "ime": "adi_v152_bez32.py",
+   "velicina": 19678
+  }
+ ],
+ "qp": 1,
+ "sa_coupling_map": [
+  "V433_FINAL2.py",
+  "V431-FINAL.py",
+  "V431_FINAL2.py",
+  "V433_FULL_FINAL.py",
+  "V424_FIX2_GHZ_156.py",
+  "V431.py",
+  "V432_OKO.py",
+  "V433.py",
+  "V433_FULL_FIX.py",
+  "V434_FINAL_IBM156.py",
+  "V435_FINAL_IBM156.py",
+  "V436_VAGA.py",
+  "V437_VAGA.py",
+  "V438_VAGA.py",
+  "GHZ156_V5_FULL_ROOT.py",
+  "full_root_156_scale_v1.py",
+  "Full_Root_Bfs_Penalty_V2_vaga.py",
+  "GHZ156_V6_LOCAL.py",
+  "adi_v141_fez_xy4.py",
+  "adi_v142_kingston_xy4.py",
+  "adi_v143_kingston_xy4.py",
+  "adi_v144_kontrola.py",
+  "adi_v145_kontrola.py",
+  "adi_v146_plitko.py",
+  "adi_v147_plitko.py",
+  "adi_v148_plitko.py",
+  "adi_v149_potvrda.py",
+  "adi_v150_zamrznuto.py",
+  "adi_v151_potvrda.py",
+  "adi_v152_bez32.py",
+  "adi_v153_okreni32.py",
+  "adi_v154_okreni10.py",
+  "adi_v155_okreni10.py",
+  "adi_v156_potvrda.py",
+  "adi_v157_okreni14.py",
+  "adi_v159_heron.py",
+  "adi_v160_dijkstra_trajanje.py",
+  "adi_v161_bez_145_146.py",
+  "adi_v162_auto_filter.py",
+  "adi_v163_fez_auto_filter.py",
+  "adi_v164_svi_kubiti.py",
+  "adi_v165_fez_bfs_100k.py",
+  "adi_v166_kingston_depth.py",
+  "adi_v167_kingston_ablacija.py",
+  "adi_v168_kingston_ablacija.py",
+  "adi_v169_fez_bfs.py",
+  "adi_v170_fez_bfs_200k.py",
+  "adi_v171_fez_bfs_balans.py",
+  "adi_v172_fez_bfs_readout.py",
+  "adi_v173_fez_bfs_balans2.py",
+  "adi_v174_fez_bfs_ablacija.py",
+  "adi_v175_fez_bfs_balans3.py",
+  "adi_v176_kingston_povratak.py",
+  "adi_v177_kingston_balans.py",
+  "full_root_112_fez_bfs.py",
+  "full_root_bfs_penalty.py",
+  "full_root_bfs_penalty_v2.py",
+  "super_full_root_156_fez_bfs.py",
+  "super_full_root_156_fez_bfs_v2.py",
+  "super_full_root_156_fez_bfs_v3.py",
+  "Pokretanje-adi.py-skripte.py",
+  "V433_FULL_FIX10.py",
+  "V433_FULL_FIX11.py",
+  "V433_FULL_FIX12.py",
+  "V433_FULL_FIX13.py",
+  "V433_FULL_FIX14.py",
+  "V433_FULL_FIX15.py",
+  "V433_FULL_FIX2.py",
+  "V433_FULL_FIX3.py",
+  "V433_FULL_FIX4.py",
+  "V433_FULL_FIX5.py",
+  "V433_FULL_FIX6.py",
+  "V433_FULL_FIX7.py",
+  "V433_FULL_FIX8.py",
+  "V433_FULL_FIX9.py",
+  "V433_NADOGRADENO2_FULL.py",
+  "full_root_156_scale_v2.py",
+  "full_root_156_scale_v3.py",
+  "full_root_156_scale_v4.py",
+  "full_root_156_v2.py",
+  "full_root_bfs_penalty_v3.py",
+  "full_root_bfs_penalty_v4.py",
+  "super_full_root_156_v5.py",
+  "super_full_root_156_v6.py",
+  "super_full_root_v10.py",
+  "super_full_root_v11.py",
+  "super_full_root_v12.py",
+  "super_full_root_v13.py",
+  "super_full_root_v14.py",
+  "super_full_root_v7.py",
+  "super_full_root_v8.py",
+  "super_full_root_v9.py",
+  "Ae.py",
+  "Af.py",
+  "Ag.py",
+  "Ah.py",
+  "Aj.py",
+  "Al.py",
+  "An.py",
+  "Ao.py",
+  "Ap.py",
+  "Ar.py",
+  "GHZ155_FEZ.py",
+  "GHZ155_POREDJENJE.py",
+  "GHZ156_V2.py",
+  "GHZ156_V3_FULL_ROOT.py",
+  "GHZ156_V4_FULL_ROOT.py",
+  "PROVJERA_CIPOVA.py",
+  "V420_SVE_100.py",
+  "V426_156_PUNIH_100.py",
+  "adi_v100_xy4.py",
+  "adi_v125_segmenti.py",
+  "adi_v192.py",
+  "adi_v193.py",
+  "adi_v193_BACKUP.py",
+  "adi_v194.py",
+  "adi_v194_BACKUP.py",
+  "adi_v195_FULL_ROOT.py",
+  "adi_v196_teret_puls.py",
+  "full_root_156.py",
+  "full_root_156_v3.py",
+  "full_root_v10_kingston.py",
+  "full_root_v11_kingston.py",
+  "full_root_v12_start.py",
+  "full_root_v12_start_backup_20261225_112417.py",
+  "full_root_v13_kingston.py",
+  "full_root_v14_kingston.py",
+  "full_root_v20_fez_bfs.py",
+  "full_root_v20_fez_bfs_20000.py",
+  "full_root_v4_svi_cipovi.py",
+  "full_root_v5_kingston.py",
+  "full_root_v61_circle.py",
+  "full_root_v6_kingston.py",
+  "full_root_v7_kingston.py",
+  "full_root_v8_kingston.py",
+  "full_root_v9_kingston.py",
+  "Adi_V84.py",
+  "Adi_V85.py",
+  "Adi_V86.py",
+  "Adi_V87.py",
+  "full_root_clones_v40.py",
+  "full_root_clones_v41.py",
+  "full_root_clones_v42.py",
+  "full_root_forest_6_v36.py",
+  "full_root_nox_xy4_v39.py",
+  "full_root_v38.py",
+  "full_root_v46_complete.py",
+  "full_root_v48_pulse.py",
+  "full_root_v49_pulse.py",
+  "full_root_v50_pulse.py",
+  "full_root_v52_deep100.py",
+  "full_root_v56_depth156.py",
+  "full_root_v57_max.py",
+  "full_root_v58_max.py",
+  "full_root_v59_clean.py",
+  "full_root_v62_kingston.py",
+  "full_root_v63_a18.py",
+  "full_root_v64_a18_kingston.py",
+  "full_root_v65_inverse.py",
+  "full_root_v66_fission.py",
+  "full_root_v67_isolate.py",
+  "full_root_v69_a24.py",
+  "full_root_v70_a27.py",
+  "full_root_v71_a30.py",
+  "full_root_v72_a33.py",
+  "full_root_v73_a37.py",
+  "full_root_v74_a42.py",
+  "full_root_v75_a40.py",
+  "full_root_v76_single.py",
+  "full_root_v77_a40_single.py",
+  "full_root_v78_noh.py",
+  "full_root_v79_noh8.py",
+  "full_root_v80_noh16.py",
+  "full_root_v82_zakopcana.py",
+  "super_full_root_v15.py",
+  "super_full_root_v16.py",
+  "super_full_root_v17.py",
+  "super_full_root_v18.py",
+  "super_full_root_v19.py",
+  "super_full_root_v20.py",
+  "super_full_root_v21.py",
+  "super_full_root_v22.py",
+  "super_full_root_v23.py",
+  "super_full_root_v27.py",
+  "super_full_root_v28.py",
+  "super_full_root_v30.py",
+  "super_full_root_v31.py",
+  "super_full_root_v32.py",
+  "super_full_root_v33.py",
+  "super_full_root_v34.py",
+  "super_full_root_v35.py",
+  "super_full_root_v37.py",
+  "Ab.py",
+  "Ac.py",
+  "Adi_V93_Run.py",
+  "V433_NADOGRADENO2.py",
+  "adi_v101_opt1.py",
+  "adi_v103_zakopcano.py",
+  "adi_v107_jedno.py",
+  "adi_v109_dubina.py",
+  "adi_v110_vaga.py",
+  "adi_v112_korekcija.py",
+  "adi_v114_segmenti.py",
+  "adi_v115_ab.py",
+  "adi_v116_potvrda.py",
+  "adi_v121_superpozicija.py",
+  "adi_v96_odjek.py",
+  "adi_v97_h.py",
+  "adi_v98_h16.py",
+  "adi_v99_raspodjela.py",
+  "full_root_v13_recovery.py",
+  "korjen_mjerenje.py",
+  "lijek_131.py",
+  "lijek_prstenovi.py",
+  "stablo_balans_78.py",
+  "stablo_full_root.py",
+  "stablo_svjeze.py",
+  "vaga_dubina_bolesne.py"
+ ],
+ "sa_pogotkom": 380,
+ "sha256": "4f64db56d2b6ea04f16dba1082cb34d8af2b2e73c2ccdfcc724cd36f8d26f214"
+}
