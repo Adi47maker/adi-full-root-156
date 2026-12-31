@@ -1,0 +1,62 @@
+{
+ "amino_lista": [
+  "Ala",
+  "Arg",
+  "Asn",
+  "Asp",
+  "Cys",
+  "Gln",
+  "Glu",
+  "Gly",
+  "His",
+  "Ile",
+  "Leu",
+  "Lys",
+  "Met",
+  "Phe",
+  "Pro",
+  "Ser",
+  "Thr",
+  "Trp",
+  "Tyr",
+  "Val"
+ ],
+ "aminokiselina": 20,
+ "brojanje": {
+  "Ala": 4,
+  "Arg": 6,
+  "Asn": 2,
+  "Asp": 2,
+  "Cys": 2,
+  "Gln": 2,
+  "Glu": 2,
+  "Gly": 4,
+  "His": 2,
+  "Ile": 3,
+  "Leu": 6,
+  "Lys": 2,
+  "Met": 1,
+  "Phe": 2,
+  "Pro": 4,
+  "Ser": 6,
+  "Stop": 3,
+  "Thr": 4,
+  "Trp": 1,
+  "Tyr": 2,
+  "Val": 4
+ },
+ "fali_jos": [
+  "entropija i strelica vremena"
+ ],
+ "kodona": 64,
+ "primjer": "AUGGCUUUUGGCUAA",
+ "protein": [
+  "Met",
+  "Ala",
+  "Phe",
+  "Gly",
+  "Stop"
+ ],
+ "qp": 1,
+ "sha256": "a321ed0e50e8adfe25598c38fa1a0303ca6aceda48d00a588b25c79fd2523c06"
+}
