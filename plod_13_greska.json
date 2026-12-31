@@ -1,0 +1,85 @@
+{
+ "F": {
+  "cz_nadjeno": 158,
+  "cz_prezivljavanje": 0.0,
+  "cz_zbir": 4.8957911179280655,
+  "prezivljavanje": 0.023698560719124857,
+  "readout_zbir": 3.4210205078125
+ },
+ "bez_readout": [],
+ "bez_t1": [
+  146
+ ],
+ "bez_t2": [
+  146
+ ],
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "kubit 146 po mjerenju tog dana",
+  "svjeza kalibracija na dan slanja"
+ ],
+ "grane": [
+  {
+   "cz_nadjeno": 79,
+   "cz_prezivljavanje": 0.0,
+   "cz_zbir": 4.640698887589767,
+   "ime": "A",
+   "kubita": 80,
+   "najgori_readout": [
+    146,
+    107,
+    121,
+    113,
+    131,
+    112,
+    127,
+    116,
+    99,
+    83
+   ],
+   "prezivljavanje": 0.06307899145990353,
+   "readout_zbir": 2.45166015625
+  },
+  {
+   "cz_nadjeno": 75,
+   "cz_prezivljavanje": 0.7827231791760896,
+   "cz_zbir": 0.2443770096938653,
+   "ime": "B",
+   "kubita": 76,
+   "najgori_readout": [
+    8,
+    48,
+    12,
+    72,
+    54,
+    32,
+    58,
+    43,
+    11,
+    35
+   ],
+   "prezivljavanje": 0.37569656981895383,
+   "readout_zbir": 0.9693603515625
+  }
+ ],
+ "grlo": {
+  "kubiti": [
+   61,
+   62,
+   65,
+   77,
+   78,
+   89,
+   79,
+   93
+  ],
+  "prezivljavanje": 0.9310793646187226,
+  "readout_zbir": 0.071044921875
+ },
+ "maska_broj": 13,
+ "qp": 1,
+ "sha256": "fd8c0ccf222bae17047c536b8786fafe198deb31ca12050de6c45008282f8f87"
+}
