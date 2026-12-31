@@ -1,0 +1,116 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "grane": [
+  78,
+  72
+ ],
+ "iste_grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "jaki": [
+  154,
+  10
+ ],
+ "kola": [
+  {
+   "cz": 77,
+   "dobri": 20000,
+   "dubina": 114,
+   "grlo_cz_brojevi": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kolo": "A",
+   "nivo": 1,
+   "ocekivani_cz": 77,
+   "posteno": true,
+   "postotak_dobri": 100.0,
+   "prezivljavanje": 0.21689703214158745,
+   "razlicitih_izlaza": 2,
+   "shots": 20000,
+   "suma_ukupno": 1.5066094399723413,
+   "swap": 0
+  },
+  {
+   "cz": 71,
+   "dobri": 20000,
+   "dubina": 64,
+   "grlo_cz_brojevi": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kolo": "B",
+   "nivo": 1,
+   "ocekivani_cz": 71,
+   "posteno": true,
+   "postotak_dobri": 100.0,
+   "prezivljavanje": 0.31164917311773094,
+   "razlicitih_izlaza": 2,
+   "shots": 20000,
+   "suma_ukupno": 1.1559494234272822,
+   "swap": 0
+  },
+  {
+   "cz": 152,
+   "dobri": 20000,
+   "dubina": 114,
+   "grlo_cz_brojevi": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "kolo": "PUNO",
+   "nivo": 1,
+   "ocekivani_cz": 152,
+   "posteno": true,
+   "postotak_dobri": 100.0,
+   "prezivljavanje": 0.06691353523323042,
+   "razlicitih_izlaza": 4,
+   "shots": 20000,
+   "suma_ukupno": 2.6726890042171605,
+   "swap": 0
+  }
+ ],
+ "kubita": 150,
+ "master3_izbaceni": [
+  107,
+  112,
+  113,
+  120,
+  121,
+  146
+ ],
+ "plod": 14,
+ "qp": 1,
+ "sha256": "6c1063e6e012a1f9669531fc0b45c10594e1cfe15e0b55a678732cf513f60081",
+ "sve_posteno": true,
+ "vaga_jedan": 75,
+ "vaga_nula": 75
+}
