@@ -1,5 +1,5 @@
 # stablo_full_root.py qp=1
-# korjen noge, deblo trup, grane ruke, plodovi mjerenja
+# korjen noge 78 po mjerenju, deblo trup, grane ruke, plodovi mjerenja
 # hologram: svjetlo u sredini, slojevi oko svjetla po dubini
 # mapa od backend servisa, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
 import json
@@ -7,7 +7,7 @@ from collections import defaultdict, deque
 
 SEED = 418
 CIP = "ibm_kingston"
-KORJEN = 134
+KORJEN = 78
 
 def main():
     print("STABLO FULL ROOT HOLOGRAM qp=1 seed", SEED)
@@ -43,7 +43,6 @@ def main():
     print("grana stabla", len(grane))
     sami = [k for k in range(backend.num_qubits) if k not in roditelj]
     print("stoje sami", len(sami), sami)
-    # djeca i listovi, ruke i plodovi
     djeca = defaultdict(list)
     for dijete, rod in roditelj.items():
         if rod is not None:
@@ -51,7 +50,7 @@ def main():
     listovi = [k for k in roditelj if not djeca[k]]
     print("listovi plodovi", len(listovi), sorted(listovi))
     print("najveca dubina", max(dubina.values()))
-    # hologram slojevi oko svjetla
+    print("prosjecna dubina", round(sum(dubina.values()) / len(dubina), 2))
     print("HOLOGRAM slojevi oko svjetla, korjen u sredini")
     for d in range(max(dubina.values()) + 1):
         sloj = sorted([k for k in dubina if dubina[k] == d],
@@ -62,7 +61,6 @@ def main():
               "jakih", len(jaki_sloj), "slabih", len(slabi_sloj))
         print("  jaki ", jaki_sloj)
         print("  slabi", slabi_sloj)
-    # bolesne grane u stablu
     zdrave = [(a, b) for a, b in grane if a in jaki and b in jaki]
     polu = [(a, b) for a, b in grane if (a in jaki) != (b in jaki)]
     bolesne = [(a, b) for a, b in grane if a not in jaki and b not in jaki]
@@ -71,7 +69,6 @@ def main():
     print("BOLESNE GRANE lijek prvo ovdje")
     for a, b in bolesne:
         print("grana", a, b, "dubina", dubina[b])
-    # svaki slabi ima roditelja hranitelja u stablu
     slabi = [k for k in roditelj if k not in jaki]
     print("slabi uvezani", len(slabi), "svaki ima roditelja u stablu")
     print("korjen noge, deblo trup centri, grane ruke, plodovi mjerenja")
