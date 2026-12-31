@@ -1,0 +1,166 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "iste_grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "kazna": 10,
+ "korijeni": [
+  128,
+  28
+ ],
+ "master3_izbaceni": [
+  107,
+  112,
+  113,
+  120,
+  121,
+  146
+ ],
+ "mjerenja": [
+  {
+   "cijelo": true,
+   "cz": 152,
+   "dubina": 66,
+   "ime": "SA8485",
+   "kazna": 10,
+   "korijeni": [
+    128,
+    28
+   ],
+   "lokalni_dobri": 20000,
+   "najgore_cz_veze": [
+    [
+     84,
+     85,
+     1,
+     0.056796718582294514
+    ],
+    [
+     86,
+     87,
+     1,
+     0.0381656768012745
+    ],
+    [
+     119,
+     133,
+     1,
+     0.028411056473611862
+    ],
+    [
+     131,
+     138,
+     1,
+     0.01679623312453668
+    ],
+    [
+     131,
+     132,
+     1,
+     0.013653754498105991
+    ]
+   ],
+   "najveci_skok": [
+    15,
+    11
+   ],
+   "prezivljavanje": 0.06254078141713759,
+   "shots": 20000,
+   "suma_cz": 0.5668699337469398,
+   "suma_readout": 2.171630859375,
+   "suma_ukupno": 2.73850079312194,
+   "velicine": [
+    78,
+    72
+   ],
+   "zabranjena_u_kolu": null
+  },
+  {
+   "cijelo": true,
+   "cz": 152,
+   "dubina": 69,
+   "ime": "BEZ8485",
+   "kazna": 10,
+   "korijeni": [
+    128,
+    28
+   ],
+   "lokalni_dobri": 20000,
+   "najgore_cz_veze": [
+    [
+     85,
+     86,
+     1,
+     0.03858197024295998
+    ],
+    [
+     86,
+     87,
+     1,
+     0.0381656768012745
+    ],
+    [
+     119,
+     133,
+     1,
+     0.028411056473611862
+    ],
+    [
+     131,
+     138,
+     1,
+     0.01679623312453668
+    ],
+    [
+     131,
+     132,
+     1,
+     0.013653754498105991
+    ]
+   ],
+   "najveci_skok": [
+    16,
+    11
+   ],
+   "prezivljavanje": 0.0636947540629593,
+   "shots": 20000,
+   "suma_cz": 0.54949742898295,
+   "suma_readout": 2.171630859375,
+   "suma_ukupno": 2.72112828835795,
+   "velicine": [
+    78,
+    72
+   ],
+   "zabranjena_u_kolu": 0
+  }
+ ],
+ "plod": 14,
+ "qp": 1,
+ "sha256": "bf22c452a5a3b5034b5d088c74cc3edcb64ee6eb6dc07392af3a7e73468513ed",
+ "zabranjena_veza": [
+  84,
+  85
+ ]
+}
