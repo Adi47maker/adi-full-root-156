@@ -1,0 +1,707 @@
+{
+ "brojanje": {
+  "cvrsto": 105,
+  "gas": 11,
+  "tecnost": 2
+ },
+ "elementi": [
+  {
+   "broj": 1,
+   "simbol": "H",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 2,
+   "simbol": "He",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 3,
+   "simbol": "Li",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 4,
+   "simbol": "Be",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 5,
+   "simbol": "B",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 6,
+   "simbol": "C",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 7,
+   "simbol": "N",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 8,
+   "simbol": "O",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 9,
+   "simbol": "F",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 10,
+   "simbol": "Ne",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 11,
+   "simbol": "Na",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 12,
+   "simbol": "Mg",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 13,
+   "simbol": "Al",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 14,
+   "simbol": "Si",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 15,
+   "simbol": "P",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 16,
+   "simbol": "S",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 17,
+   "simbol": "Cl",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 18,
+   "simbol": "Ar",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 19,
+   "simbol": "K",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 20,
+   "simbol": "Ca",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 21,
+   "simbol": "Sc",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 22,
+   "simbol": "Ti",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 23,
+   "simbol": "V",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 24,
+   "simbol": "Cr",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 25,
+   "simbol": "Mn",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 26,
+   "simbol": "Fe",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 27,
+   "simbol": "Co",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 28,
+   "simbol": "Ni",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 29,
+   "simbol": "Cu",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 30,
+   "simbol": "Zn",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 31,
+   "simbol": "Ga",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 32,
+   "simbol": "Ge",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 33,
+   "simbol": "As",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 34,
+   "simbol": "Se",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 35,
+   "simbol": "Br",
+   "stanje_25C": "tecnost"
+  },
+  {
+   "broj": 36,
+   "simbol": "Kr",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 37,
+   "simbol": "Rb",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 38,
+   "simbol": "Sr",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 39,
+   "simbol": "Y",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 40,
+   "simbol": "Zr",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 41,
+   "simbol": "Nb",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 42,
+   "simbol": "Mo",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 43,
+   "simbol": "Tc",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 44,
+   "simbol": "Ru",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 45,
+   "simbol": "Rh",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 46,
+   "simbol": "Pd",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 47,
+   "simbol": "Ag",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 48,
+   "simbol": "Cd",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 49,
+   "simbol": "In",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 50,
+   "simbol": "Sn",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 51,
+   "simbol": "Sb",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 52,
+   "simbol": "Te",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 53,
+   "simbol": "I",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 54,
+   "simbol": "Xe",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 55,
+   "simbol": "Cs",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 56,
+   "simbol": "Ba",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 57,
+   "simbol": "La",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 58,
+   "simbol": "Ce",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 59,
+   "simbol": "Pr",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 60,
+   "simbol": "Nd",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 61,
+   "simbol": "Pm",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 62,
+   "simbol": "Sm",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 63,
+   "simbol": "Eu",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 64,
+   "simbol": "Gd",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 65,
+   "simbol": "Tb",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 66,
+   "simbol": "Dy",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 67,
+   "simbol": "Ho",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 68,
+   "simbol": "Er",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 69,
+   "simbol": "Tm",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 70,
+   "simbol": "Yb",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 71,
+   "simbol": "Lu",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 72,
+   "simbol": "Hf",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 73,
+   "simbol": "Ta",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 74,
+   "simbol": "W",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 75,
+   "simbol": "Re",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 76,
+   "simbol": "Os",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 77,
+   "simbol": "Ir",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 78,
+   "simbol": "Pt",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 79,
+   "simbol": "Au",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 80,
+   "simbol": "Hg",
+   "stanje_25C": "tecnost"
+  },
+  {
+   "broj": 81,
+   "simbol": "Tl",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 82,
+   "simbol": "Pb",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 83,
+   "simbol": "Bi",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 84,
+   "simbol": "Po",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 85,
+   "simbol": "At",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 86,
+   "simbol": "Rn",
+   "stanje_25C": "gas"
+  },
+  {
+   "broj": 87,
+   "simbol": "Fr",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 88,
+   "simbol": "Ra",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 89,
+   "simbol": "Ac",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 90,
+   "simbol": "Th",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 91,
+   "simbol": "Pa",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 92,
+   "simbol": "U",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 93,
+   "simbol": "Np",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 94,
+   "simbol": "Pu",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 95,
+   "simbol": "Am",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 96,
+   "simbol": "Cm",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 97,
+   "simbol": "Bk",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 98,
+   "simbol": "Cf",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 99,
+   "simbol": "Es",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 100,
+   "simbol": "Fm",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 101,
+   "simbol": "Md",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 102,
+   "simbol": "No",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 103,
+   "simbol": "Lr",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 104,
+   "simbol": "Rf",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 105,
+   "simbol": "Db",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 106,
+   "simbol": "Sg",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 107,
+   "simbol": "Bh",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 108,
+   "simbol": "Hs",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 109,
+   "simbol": "Mt",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 110,
+   "simbol": "Ds",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 111,
+   "simbol": "Rg",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 112,
+   "simbol": "Cn",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 113,
+   "simbol": "Nh",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 114,
+   "simbol": "Fl",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 115,
+   "simbol": "Mc",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 116,
+   "simbol": "Lv",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 117,
+   "simbol": "Ts",
+   "stanje_25C": "cvrsto"
+  },
+  {
+   "broj": 118,
+   "simbol": "Og",
+   "stanje_25C": "cvrsto"
+  }
+ ],
+ "fali_jos": [
+  "DNK kod i proteini",
+  "entropija i strelica vremena"
+ ],
+ "qp": 1,
+ "sha256": "7c5efb9625409555c3f2e1620c83bcf794714d1e38a36ce336012f075f29af93",
+ "tacke": [
+  {
+   "kljucanje_c": -268.9,
+   "simbol": "He",
+   "topljenje_c": -272.2
+  },
+  {
+   "kljucanje_c": -252.9,
+   "simbol": "H",
+   "topljenje_c": -259.2
+  },
+  {
+   "kljucanje_c": -195.8,
+   "simbol": "N",
+   "topljenje_c": -210.0
+  },
+  {
+   "kljucanje_c": -183.0,
+   "simbol": "O",
+   "topljenje_c": -218.8
+  },
+  {
+   "kljucanje_c": 356.7,
+   "simbol": "Hg",
+   "topljenje_c": -38.83
+  },
+  {
+   "kljucanje_c": 58.8,
+   "simbol": "Br",
+   "topljenje_c": -7.2
+  },
+  {
+   "kljucanje_c": 671,
+   "simbol": "Cs",
+   "topljenje_c": 28.4
+  },
+  {
+   "kljucanje_c": 2204,
+   "simbol": "Ga",
+   "topljenje_c": 29.8
+  },
+  {
+   "kljucanje_c": 883,
+   "simbol": "Na",
+   "topljenje_c": 97.8
+  },
+  {
+   "kljucanje_c": 444.6,
+   "simbol": "S",
+   "topljenje_c": 115.2
+  },
+  {
+   "kljucanje_c": 184.3,
+   "simbol": "I",
+   "topljenje_c": 113.7
+  },
+  {
+   "kljucanje_c": 1749,
+   "simbol": "Pb",
+   "topljenje_c": 327.5
+  },
+  {
+   "kljucanje_c": 2519,
+   "simbol": "Al",
+   "topljenje_c": 660.3
+  },
+  {
+   "kljucanje_c": 2162,
+   "simbol": "Ag",
+   "topljenje_c": 961.8
+  },
+  {
+   "kljucanje_c": 2856,
+   "simbol": "Au",
+   "topljenje_c": 1064.2
+  },
+  {
+   "kljucanje_c": 2562,
+   "simbol": "Cu",
+   "topljenje_c": 1084.6
+  },
+  {
+   "kljucanje_c": 2861,
+   "simbol": "Fe",
+   "topljenje_c": 1538
+  },
+  {
+   "kljucanje_c": 3265,
+   "simbol": "Si",
+   "topljenje_c": 1414
+  },
+  {
+   "kljucanje_c": 5555,
+   "simbol": "W",
+   "topljenje_c": 3422
+  },
+  {
+   "kljucanje_c": 4027,
+   "simbol": "C",
+   "topljenje_c": 3550
+  }
+ ]
+}
