@@ -1,0 +1,2130 @@
+{
+ "fali_jos": [
+  "readout lista 156",
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz"
+ ],
+ "kandidati": [],
+ "liste_156": [],
+ "qp": 1,
+ "sha256": "8f29e6ba02d9ee59affb08715ec9e9277755636d29e59d004756e64ecbd00c70",
+ "zapisi": [
+  {
+   "kljuceva": 7,
+   "kljucevi": [
+    "cip",
+    "cz_greska",
+    "kalibracija_vrijeme",
+    "kubiti",
+    "qp",
+    "seed",
+    "sha256"
+   ],
+   "putanja": "",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 176,
+   "kljucevi": [
+    "0-1",
+    "1-2",
+    "10-11",
+    "100-101",
+    "101-102",
+    "101-116",
+    "102-103",
+    "103-104",
+    "104-105",
+    "105-106",
+    "105-117",
+    "106-107",
+    "107-108",
+    "108-109",
+    "109-110",
+    "109-118",
+    "11-12",
+    "11-18",
+    "110-111",
+    "111-112",
+    "112-113",
+    "113-114",
+    "113-119",
+    "114-115",
+    "116-121",
+    "117-125",
+    "118-129",
+    "119-133",
+    "12-13",
+    "120-121"
+   ],
+   "putanja": "/cz_greska",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 156,
+   "kljucevi": [
+    "0",
+    "1",
+    "10",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "11",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "12",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124"
+   ],
+   "putanja": "/kubiti",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/0",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/1",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/10",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/100",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/101",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/102",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/103",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/104",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/105",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/106",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/107",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/108",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/109",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/11",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/110",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/111",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/112",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/113",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/114",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/115",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/116",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/117",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/118",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/119",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/12",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/120",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/121",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/122",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/123",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/124",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/125",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/126",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/127",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/128",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/129",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/13",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/130",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/131",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/132",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/133",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/134",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/135",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/136",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/137",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/138",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/139",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/14",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/140",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/141",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/142",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/143",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/144",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/145",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/146",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/147",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/148",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/149",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/15",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/150",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/151",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/152",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/153",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/154",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/155",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/16",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/17",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/18",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/19",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/2",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/20",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/21",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/22",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/23",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/24",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/25",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/26",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/27",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/28",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/29",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/3",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/30",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/31",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/32",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/33",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/34",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/35",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/36",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/37",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/38",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/39",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/4",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/40",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/41",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/42",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/43",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/44",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/45",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/46",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/47",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/48",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/49",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/5",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/50",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/51",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/52",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/53",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/54",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/55",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/56",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/57",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/58",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/59",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/6",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/60",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/61",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/62",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/63",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/64",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/65",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/66",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/67",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/68",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/69",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/7",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/70",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/71",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/72",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/73",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/74",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/75",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/76",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/77",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/78",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/79",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/8",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/80",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/81",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/82",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/83",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/84",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/85",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/86",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/87",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/88",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/89",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/9",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/90",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/91",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/92",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/93",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/94",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/95",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/96",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/97",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/98",
+   "tip": "dict"
+  },
+  {
+   "kljuceva": 6,
+   "kljucevi": [
+    "frekvencija",
+    "prob_meas0_prep1",
+    "prob_meas1_prep0",
+    "readout",
+    "t1",
+    "t2"
+   ],
+   "putanja": "/kubiti/99",
+   "tip": "dict"
+  }
+ ]
+}
