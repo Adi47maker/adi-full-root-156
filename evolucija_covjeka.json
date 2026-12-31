@@ -1,0 +1,90 @@
+{
+ "fali_jos": [
+  "stanja svih 118",
+  "relativnost E mc2 gama racun",
+  "kvantno racunanje kubit kapije",
+  "DNK kod i proteini"
+ ],
+ "linija": [
+  {
+   "ime": "zajednicki predak covjek cimpanza",
+   "miliona_godina_unazad": 6.5,
+   "mozak_cm3": 350,
+   "opis": "linije se dijele, cimpanza nije predak nego rodjak"
+  },
+  {
+   "ime": "Sahelanthropus",
+   "miliona_godina_unazad": 7.0,
+   "mozak_cm3": 360,
+   "opis": "mozda uspravan hod, lobanja pokazuje"
+  },
+  {
+   "ime": "Ardipithecus",
+   "miliona_godina_unazad": 4.4,
+   "mozak_cm3": 325,
+   "opis": "hoda i penje se, suma"
+  },
+  {
+   "ime": "Australopithecus afarensis Lucy",
+   "miliona_godina_unazad": 3.2,
+   "mozak_cm3": 450,
+   "opis": "hod na dvije noge, mozak jos mali"
+  },
+  {
+   "ime": "Australopithecus africanus",
+   "miliona_godina_unazad": 2.8,
+   "mozak_cm3": 460,
+   "opis": "juzna Afrika"
+  },
+  {
+   "ime": "Homo habilis",
+   "miliona_godina_unazad": 2.3,
+   "mozak_cm3": 650,
+   "opis": "kameni alat Oldowan"
+  },
+  {
+   "ime": "Homo erectus",
+   "miliona_godina_unazad": 1.9,
+   "mozak_cm3": 950,
+   "opis": "izlazi iz Afrike, vatra kasnije, tijelo kao nase"
+  },
+  {
+   "ime": "Homo heidelbergensis",
+   "miliona_godina_unazad": 0.7,
+   "mozak_cm3": 1250,
+   "opis": "zajednicki predak sapiens neandertalac okvirno"
+  },
+  {
+   "ime": "neandertalac",
+   "miliona_godina_unazad": 0.4,
+   "mozak_cm3": 1450,
+   "opis": "Evropa Azija, alat, ukop, izumire prije 40000"
+  },
+  {
+   "ime": "Homo sapiens",
+   "miliona_godina_unazad": 0.3,
+   "mozak_cm3": 1350,
+   "opis": "Afrika, jezik, simboli, umjetnost"
+  },
+  {
+   "ime": "izlazak iz Afrike",
+   "miliona_godina_unazad": 0.06,
+   "mozak_cm3": 1350,
+   "opis": "siri se svijetom, mijesa sa neandertalcem malo"
+  },
+  {
+   "ime": "poljoprivreda",
+   "miliona_godina_unazad": 0.012,
+   "mozak_cm3": 1350,
+   "opis": "sela gradovi pismo kasnije"
+  },
+  {
+   "ime": "danas",
+   "miliona_godina_unazad": 0.0,
+   "mozak_cm3": 1350,
+   "opis": "8 milijardi, alat do kvantnog racunara"
+  }
+ ],
+ "qp": 1,
+ "sha256": "ccaf5fa69b16edef3e79c70e7383f39f42d054c837da0c93cba532dbf1e6bb46"
+}
