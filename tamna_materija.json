@@ -1,0 +1,59 @@
+{
+ "fali_jos": [
+  "stanja svih 118",
+  "skala mase i energije",
+  "skala temperature",
+  "veliki prasak vremenska linija"
+ ],
+ "kandidati": [
+  {
+   "ime": "WIMP",
+   "opis": "teska cestica slaba interakcija, trazi se pod zemljom"
+  },
+  {
+   "ime": "aksion",
+   "opis": "vrlo lagana cestica, trazi se magnetima"
+  },
+  {
+   "ime": "sterilni neutrino",
+   "opis": "neutrino koji ne osjeca slabu silu"
+  },
+  {
+   "ime": "primordijalne crne rupe",
+   "opis": "crne rupe iz ranog svemira"
+  }
+ ],
+ "ne_znamo": [
+  "koja cestica je tamna materija, nije nadjena",
+  "sta je tamna energija, konstanta ili polje",
+  "zasto tamna energija bas ovolika",
+  "ima li tamna materija interakciju osim gravitacije"
+ ],
+ "qp": 1,
+ "sastav": [
+  {
+   "ime": "obicna materija atomi",
+   "opis": "zvijezde planete gas prasina mi",
+   "posto": 4.9
+  },
+  {
+   "ime": "tamna materija",
+   "opis": "gravitacija drzi galaksije, ne svijetli",
+   "posto": 26.8
+  },
+  {
+   "ime": "tamna energija",
+   "opis": "ubrzava sirenje svemira",
+   "posto": 68.3
+  }
+ ],
+ "sha256": "0b2819e401e12090b76b9f4a9e8b7c9815e62c6146a7d4b6b95ad05bea2fb808",
+ "zbir_posto": 100.0,
+ "znamo": [
+  "galaksije se vrte prebrzo za vidljivu masu",
+  "gravitacijska leca savija svjetlost vise nego vidljiva masa",
+  "kosmicka pozadina mjeri sastav svemira",
+  "sirenje svemira se ubrzava, supernova mjerenja",
+  "sudar jata galaksija odvaja gas od gravitacije"
+ ]
+}
