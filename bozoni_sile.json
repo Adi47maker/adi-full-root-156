@@ -1,0 +1,84 @@
+{
+ "bozoni": {
+  "Higgs": {
+   "domet": "raspada odmah",
+   "masa_mev": 125250,
+   "naboj": 0,
+   "sila": "masa",
+   "uloga": "polje daje masu cestica"
+  },
+  "W minus": {
+   "domet": "oko 0.001 fm",
+   "masa_mev": 80377,
+   "naboj": -1,
+   "sila": "slaba",
+   "uloga": "beta raspad suprotno"
+  },
+  "W plus": {
+   "domet": "oko 0.001 fm",
+   "masa_mev": 80377,
+   "naboj": 1,
+   "sila": "slaba",
+   "uloga": "beta raspad, d postaje u"
+  },
+  "Z": {
+   "domet": "oko 0.001 fm",
+   "masa_mev": 91188,
+   "naboj": 0,
+   "sila": "slaba",
+   "uloga": "slaba bez promjene naboja"
+  },
+  "foton": {
+   "domet": "beskonacan",
+   "masa_mev": 0,
+   "naboj": 0,
+   "sila": "elektromagnetna",
+   "uloga": "svjetlost, veze elektrona i jezgra, hemija"
+  },
+  "gluon": {
+   "domet": "oko 1 fm u jezgru",
+   "masa_mev": 0,
+   "naboj": 0,
+   "sila": "jaka",
+   "uloga": "drzi kvarkove, 8 vrsta, boja naboj"
+  },
+  "graviton pretpostavljen": {
+   "domet": "beskonacan",
+   "masa_mev": 0,
+   "naboj": 0,
+   "sila": "gravitacija",
+   "uloga": "nije nadjen, opsta relativnost opisuje"
+  }
+ },
+ "fali_jos": [
+  "stanja svih 118",
+  "lanci raspada U-238 do Pb-206",
+  "masa defekt E mc2 racun",
+  "standardni model cijela tabela"
+ ],
+ "qp": 1,
+ "sha256": "6e45be91e6c51bde1590c61a3347e690928c3ae09bbc7819a2698581160051b4",
+ "sile": [
+  {
+   "ime": "jaka",
+   "jacina": 1.0,
+   "uloga": "drzi jezgro protiv odbijanja protona"
+  },
+  {
+   "ime": "elektromagnetna",
+   "jacina": 0.0072992700729927005,
+   "uloga": "atomi, molekule, svjetlost"
+  },
+  {
+   "ime": "slaba",
+   "jacina": 1e-06,
+   "uloga": "raspad, Sunce gori polako"
+  },
+  {
+   "ime": "gravitacija",
+   "jacina": 1e-38,
+   "uloga": "planete, zvijezde, galaksije"
+  }
+ ],
+ "udio_kvarkova_proton_posto": 0.96
+}
