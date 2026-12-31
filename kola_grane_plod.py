@@ -1,5 +1,5 @@
 # kola_grane_plod.py qp=1
-# FULL ROOT DEBLO GRANE KOLA PLOD JAK KUBIT SVAKOM KOLU
+# FULL ROOT DEBLO GRANE KOLA PLOD JAK KUBIT READOUT KUBITI
 # KVANTNA SUPERPOZICIJA KUBIT 0101 1010
 import json
 import hashlib
@@ -9,40 +9,6 @@ from collections import deque
 N = 156
 CENTAR = 78
 KUBIT_PAZI = 146
-
-def nadji_liste(objekat, putanja, nadjeno):
-    if isinstance(objekat, dict):
-        for kljuc, vrijednost in objekat.items():
-            nadji_liste(vrijednost,
-                        putanja + "/" + str(kljuc), nadjeno)
-    elif isinstance(objekat, list):
-        if len(objekat) in (N, 176):
-            sve_brojevi = True
-            for v in objekat:
-                if not isinstance(v, (int, float)):
-                    sve_brojevi = False
-            if sve_brojevi:
-                nadjeno.append((putanja, list(objekat)))
-        sve_rjecnici = len(objekat) > 0
-        for v in objekat:
-            if not isinstance(v, dict):
-                sve_rjecnici = False
-        if sve_rjecnici and len(objekat) >= 100:
-            for kljuc in objekat[0].keys():
-                ime = str(kljuc).lower()
-                if "readout" in ime or "error" in ime:
-                    vrijednosti = []
-                    for v in objekat:
-                        if kljuc in v:
-                            vrijednosti.append(v[kljuc])
-                    if len(vrijednosti) >= 100:
-                        nadjeno.append(
-                            (putanja + "/" + str(kljuc),
-                             vrijednosti))
-        for i in range(len(objekat)):
-            nadji_liste(objekat[i],
-                        putanja + "[" + str(i) + "]",
-                        nadjeno)
 
 def veze_bez_grla(edges, iste):
     iste_skup = set()
@@ -110,9 +76,9 @@ def udaljenost_od_grla(veze_sve, grlo_kubiti):
     return daljina
 
 def main():
-    print("FULL ROOT DEBLO GRANE KOLA PLOD JAK KUBIT SVAKOM KOLU")
+    print("FULL ROOT DEBLO GRANE KOLA PLOD JAK KUBIT READOUT KUBITI")
     print("KVANTNA SUPERPOZICIJA KUBIT 0101 1010")
-    print("KOLA GRANE PLOD NADOGRADJENA qp=1")
+    print("KOLA GRANE PLOD READOUT qp=1")
     pocetak_vrijeme = time.time()
     with open("graf_uzivo.json", encoding="utf-8") as f:
         zapis_graf = json.load(f)
@@ -130,51 +96,54 @@ def main():
     stepen = {}
     for i in range(N):
         stepen[i] = len(veze_sve[i])
-    with open("maska_master_172.json", encoding="utf-8") as f:
-        master = json.load(f)
-    maske = master["maske"]
-    print("maski na vrhu iz mastera", len(maske))
     with open("kalibracija_svjeza.json", encoding="utf-8") as f:
         kalibracija = json.load(f)
-    if isinstance(kalibracija, dict):
-        print("kalibracija kljucevi vrha",
-              sorted(kalibracija.keys()))
-    else:
-        print("kalibracija tip", type(kalibracija).__name__,
-              "duzina", len(kalibracija))
-    nadjeno = []
-    nadji_liste(kalibracija, "", nadjeno)
-    print("SEGMENT KORJEN nadjeno lista brojeva", len(nadjeno))
-    readout = None
-    for putanja, vrijednosti in nadjeno:
-        print("lista putanja", putanja,
-              "duzina", len(vrijednosti),
-              "prvih 5", vrijednosti[:5])
-        if readout is None and len(vrijednosti) == N:
-            if "readout" in putanja.lower():
-                readout = vrijednosti
-                print("SEGMENT KORJEN izabrana readout lista",
-                      putanja)
-    if readout is None:
-        for putanja, vrijednosti in nadjeno:
-            if len(vrijednosti) == N:
-                readout = vrijednosti
-                print("SEGMENT KORJEN readout uzet po duzini 156",
-                      putanja)
-                break
-    if readout is None:
-        print("SEGMENT KORJEN readout lista od 156 nije nadjena")
-        print("jak kubit se bira po stepenu i daljini od grla")
-    else:
-        poredak = sorted(range(N), key=lambda v: readout[v])
+    print("kalibracija kljucevi vrha",
+          sorted([str(k) for k in kalibracija.keys()]))
+    kubiti = kalibracija["kubiti"]
+    print("SEGMENT KORJEN kubita u kalibraciji", len(kubiti))
+    readout = {}
+    t1 = {}
+    t2 = {}
+    for kljuc, vrijednost in kubiti.items():
+        v = int(kljuc)
+        if "readout" in vrijednost:
+            readout[v] = vrijednost["readout"]
+        if "t1" in vrijednost:
+            t1[v] = vrijednost["t1"]
+        if "t2" in vrijednost:
+            t2[v] = vrijednost["t2"]
+    print("SEGMENT KORJEN readout izvadjeno", len(readout))
+    fale = []
+    for v in range(N):
+        if v not in readout:
+            fale.append(v)
+    print("SEGMENT KORJEN kubiti bez readout", len(fale), fale)
+    if readout:
+        poredak = sorted(readout.keys(),
+                         key=lambda v: readout[v])
         print("SEGMENT KORJEN najjaci po readout 10",
               poredak[:10])
         print("SEGMENT KORJEN njihove readout greske",
               [readout[v] for v in poredak[:10]])
+        print("SEGMENT KORJEN najslabiji po readout 10",
+              poredak[-10:])
+        print("SEGMENT KORJEN njihove readout greske",
+              [readout[v] for v in poredak[-10:]])
+    if CENTAR in readout:
         print("SEGMENT DEBLO readout centra", CENTAR,
               readout[CENTAR])
+    else:
+        print("SEGMENT DEBLO centar bez readout", CENTAR)
+    if KUBIT_PAZI in readout:
         print("SEGMENT KORJEN readout kubita 146",
               readout[KUBIT_PAZI])
+    else:
+        print("SEGMENT KORJEN kubit 146 bez readout")
+    with open("maska_master_172.json", encoding="utf-8") as f:
+        master = json.load(f)
+    maske = master["maske"]
+    print("maski na vrhu iz mastera", len(maske))
     zapisi = []
     for zapis_maske in maske:
         broj = zapis_maske["broj"]
@@ -189,46 +158,53 @@ def main():
         grane = grane_od_veza(veze)
         kola = []
         zbir_jakih = 0
+        jakih_sa_readout = 0
         for redni in range(len(grane)):
             grana = grane[redni]
             kandidati = []
             for v in grana:
-                if v not in grlo_skup:
+                if v not in grlo_skup and v in readout:
                     kandidati.append(v)
             if not kandidati:
-                kandidati = list(grana)
-            def snaga(v):
-                if readout is not None:
+                for v in grana:
+                    if v in readout:
+                        kandidati.append(v)
+            if kandidati:
+                def snaga(v):
                     vrijednost = readout[v]
-                else:
-                    vrijednost = 0
-                vrijednost = vrijednost + 0.001 * (3 - stepen[v])
-                vrijednost = vrijednost - 0.0005 * daljina_grlo[v]
-                return vrijednost
-            jak = min(kandidati, key=snaga)
-            if readout is not None:
+                    vrijednost = vrijednost + 0.001 * (3 - stepen[v])
+                    vrijednost = vrijednost - 0.0005 * daljina_grlo[v]
+                    return vrijednost
+                jak = min(kandidati, key=snaga)
                 zbir_jakih = zbir_jakih + readout[jak]
+                jakih_sa_readout = jakih_sa_readout + 1
+            else:
+                jak = grana[0]
             red_komandi = bfs_red(veze, jak, set(grana))
             kola.append({"kolo": redni,
                          "velicina_grane": len(grana),
                          "jak_kubit": jak,
-                         "readout_jakog": readout[jak] if readout else None,
+                         "readout_jakog": readout.get(jak),
+                         "t1_jakog": t1.get(jak),
+                         "t2_jakog": t2.get(jak),
                          "stepen_jakog": stepen[jak],
                          "daljina_jakog_od_grla": daljina_grlo[jak],
                          "dira_centar": CENTAR in grana,
                          "red_komandi_prvih_10": red_komandi[:10],
                          "red_komandi_duzina": len(red_komandi)})
-        if readout is not None:
-            grlo_zbir = 0
-            for v in grlo_kubiti:
+        grlo_zbir = 0
+        grlo_sa_readout = 0
+        for v in grlo_kubiti:
+            if v in readout:
                 grlo_zbir = grlo_zbir + readout[v]
-            grlo_najgori = max(grlo_kubiti,
-                               key=lambda v: readout[v])
-            plod_zbir = grlo_zbir + zbir_jakih
-        else:
-            grlo_zbir = None
-            grlo_najgori = None
-            plod_zbir = None
+                grlo_sa_readout = grlo_sa_readout + 1
+        grlo_najgori = None
+        najgora_vrijednost = -1
+        for v in grlo_kubiti:
+            if v in readout and readout[v] > najgora_vrijednost:
+                najgora_vrijednost = readout[v]
+                grlo_najgori = v
+        plod_zbir = grlo_zbir + zbir_jakih
         zapis = {"broj": broj,
                  "iste_veze": iste,
                  "broj_grana": len(grane),
@@ -236,8 +212,10 @@ def main():
                  "kola": kola,
                  "grlo_kubiti": grlo_kubiti,
                  "grlo_readout_zbir": grlo_zbir,
+                 "grlo_sa_readout": grlo_sa_readout,
                  "grlo_najgori_kubit": grlo_najgori,
                  "zbir_jakih_readout": zbir_jakih,
+                 "jakih_sa_readout": jakih_sa_readout,
                  "plod_zbir": plod_zbir}
         zapisi.append(zapis)
         print("SEGMENT GRANE maska", broj,
@@ -245,13 +223,15 @@ def main():
               "velicine", zapis["velicine_grana"])
         print("SEGMENT KOLA maska", broj,
               "jaki kubiti", [k["jak_kubit"] for k in kola],
+              "readout jakih",
+              [k["readout_jakog"] for k in kola],
               "grlo_zbir", grlo_zbir,
+              "grlo_sa_readout", grlo_sa_readout, "od 8",
               "plod_zbir", plod_zbir,
               "grlo_najgori", grlo_najgori)
-    if readout is not None:
-        rang = sorted(zapisi, key=lambda z: z["plod_zbir"])
-    else:
-        rang = zapisi
+    rang = sorted(zapisi,
+                  key=lambda z: (-z["grlo_sa_readout"],
+                                 z["plod_zbir"]))
     for mjesto in range(len(rang)):
         z = rang[mjesto]
         print("SEGMENT PLOD rang", mjesto + 1,
@@ -259,6 +239,7 @@ def main():
               "grana", z["broj_grana"],
               "plod_zbir", z["plod_zbir"],
               "grlo_zbir", z["grlo_readout_zbir"],
+              "grlo_sa_readout", z["grlo_sa_readout"],
               "iste", z["iste_veze"])
     najbolja = rang[0]
     print("SEGMENT PLOD NAJJACI PLOD maska", najbolja["broj"])
@@ -268,6 +249,8 @@ def main():
               "velicina", kolo["velicina_grane"],
               "jak kubit", kolo["jak_kubit"],
               "readout", kolo["readout_jakog"],
+              "t1", kolo["t1_jakog"],
+              "t2", kolo["t2_jakog"],
               "stepen", kolo["stepen_jakog"],
               "daljina od grla", kolo["daljina_jakog_od_grla"],
               "dira centar", kolo["dira_centar"],
@@ -276,7 +259,8 @@ def main():
     print("ukupno sekundi",
           round(time.time() - pocetak_vrijeme, 1))
     zapis = {"qp": 1,
-             "readout_nadjen": readout is not None,
+             "readout_izvadjeno": len(readout),
+             "kubiti_bez_readout": fale,
              "maske_grane_kola": zapisi,
              "rang_brojevi": [z["broj"] for z in rang],
              "najjaci_plod_maska": najbolja["broj"],
