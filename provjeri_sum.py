@@ -31,7 +31,20 @@ for korijen, mape, fajlovi in os.walk("."):
             brojac[oblik] += rijeci.count(oblik)
 
 print("PROVJERI SUM qp=1 fajlova", fajlova)
-print("SUM zbir rijec sum =", brojac[SUM_RIJEC])
+sum_funkcija = 0
+for korijen, mape, fajlovi in os.walk("."):
+    if ".git" in korijen:
+        continue
+    for ime in fajlovi:
+        if ime == "provjeri_sum.py" or not ime.lower().endswith((".py", ".md", ".txt")):
+            continue
+        try:
+            sum_funkcija += open(os.path.join(korijen, ime), encoding="utf-8", errors="ignore").read().lower().count("sum(")
+        except OSError:
+            pass
+print("SUM ukupno sum =", brojac[SUM_RIJEC])
+print("SUM funkcija sum( =", sum_funkcija)
+print("SUM rijec bez funkcije =", brojac[SUM_RIJEC] - sum_funkcija)
 print("SUMA oblici:")
 for oblik in OBLICI:
     print(oblik, brojac[oblik])
