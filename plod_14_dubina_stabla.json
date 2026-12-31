@@ -1,0 +1,149 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "grane": [
+  {
+   "centar_top5": [
+    {
+     "bit": 0,
+     "kubit": 127,
+     "najveca_udaljenost": 15,
+     "readout": 0.0611572265625,
+     "suma_udaljenosti": 612,
+     "susjeda": 3
+    },
+    {
+     "bit": 1,
+     "kubit": 128,
+     "najveca_udaljenost": 15,
+     "readout": 0.0040283203125,
+     "suma_udaljenosti": 646,
+     "susjeda": 2
+    },
+    {
+     "bit": 1,
+     "kubit": 126,
+     "najveca_udaljenost": 16,
+     "readout": 0.0045166015625,
+     "suma_udaljenosti": 612,
+     "susjeda": 2
+    },
+    {
+     "bit": 1,
+     "kubit": 137,
+     "najveca_udaljenost": 16,
+     "readout": 0.009765625,
+     "suma_udaljenosti": 654,
+     "susjeda": 2
+    },
+    {
+     "bit": 0,
+     "kubit": 129,
+     "najveca_udaljenost": 16,
+     "readout": 0.00830078125,
+     "suma_udaljenosti": 680,
+     "susjeda": 3
+    }
+   ],
+   "grana": 0,
+   "jak": {
+    "bit": 1,
+    "kubit": 154,
+    "najveca_udaljenost": 24,
+    "readout": 0.002685546875,
+    "suma_udaljenosti": 1090,
+    "susjeda": 2
+   },
+   "velicina": 78
+  },
+  {
+   "centar_top5": [
+    {
+     "bit": 1,
+     "kubit": 29,
+     "najveca_udaljenost": 11,
+     "readout": 0.00927734375,
+     "suma_udaljenosti": 431,
+     "susjeda": 3
+    },
+    {
+     "bit": 0,
+     "kubit": 28,
+     "najveca_udaljenost": 11,
+     "readout": 0.0078125,
+     "suma_udaljenosti": 443,
+     "susjeda": 2
+    },
+    {
+     "bit": 0,
+     "kubit": 38,
+     "najveca_udaljenost": 12,
+     "readout": 0.00537109375,
+     "suma_udaljenosti": 437,
+     "susjeda": 2
+    },
+    {
+     "bit": 1,
+     "kubit": 27,
+     "najveca_udaljenost": 12,
+     "readout": 0.02001953125,
+     "suma_udaljenosti": 453,
+     "susjeda": 3
+    },
+    {
+     "bit": 0,
+     "kubit": 48,
+     "najveca_udaljenost": 12,
+     "readout": 0.04638671875,
+     "suma_udaljenosti": 453,
+     "susjeda": 2
+    }
+   ],
+   "grana": 1,
+   "jak": {
+    "bit": 0,
+    "kubit": 10,
+    "najveca_udaljenost": 14,
+    "readout": 0.003173828125,
+    "suma_udaljenosti": 571,
+    "susjeda": 2
+   },
+   "velicina": 72
+  }
+ ],
+ "iste_grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "master3_izbaceni": [
+  107,
+  112,
+  113,
+  120,
+  121,
+  146
+ ],
+ "plod": 14,
+ "qp": 1,
+ "sha256": "4fab97e25ea51566d549a74800f950ff81565615854e247cfb18e5a36936bc7c"
+}
