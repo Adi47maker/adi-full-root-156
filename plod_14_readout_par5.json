@@ -1,0 +1,80 @@
+{
+ "cijelih_parova": 0,
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "iste_grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "kazna": 10,
+ "korijeni": [
+  128,
+  28
+ ],
+ "master8_izbaceni": [
+  11,
+  12,
+  48,
+  72,
+  100,
+  106,
+  107,
+  112,
+  113,
+  116,
+  120,
+  121,
+  131,
+  146
+ ],
+ "plod": 14,
+ "qp": 1,
+ "sha256": "c300c2a69c37e49f1cfe455292322989acfb4f7b6b8751b255ea0d77cfc4c82e",
+ "top5": [],
+ "zabranjene": [
+  [
+   84,
+   85
+  ],
+  [
+   85,
+   86
+  ],
+  [
+   131,
+   138
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   18
+  ]
+ ]
+}
