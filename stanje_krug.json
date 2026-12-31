@@ -1,0 +1,35 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk za pravi backup",
+  "RU dolazak 180 mjesecno",
+  "A B dokaz na hardveru",
+  "P Pi odvojeno prije F",
+  "qubit 146 odluka po mjerenju tog dana"
+ ],
+ "ne_radi_se": [
+  "ne salje se posao dok korisnik ne kaze salji",
+  "ne trosi se RU unaprijed",
+  "ne diraju se stari fajlovi",
+  "ne preimenuju se fajlovi naknadno",
+  "qp nikad veliko, uvijek malo qp"
+ ],
+ "otvoreno": [
+  "USB ili drugi disk za pravi backup",
+  "RU dolazak 180 mjesecno",
+  "A B dokaz na hardveru",
+  "P Pi odvojeno prije F",
+  "qubit 146 odluka po mjerenju tog dana"
+ ],
+ "qp": 1,
+ "sha256": "dc0d696b166c4a0cdf5b1cca1ad49ba6e93ed643f1f1c1929a7d7d6737d105af",
+ "zatvoreno": [
+  "segmenti lokalno zavrseni, fali jos prazna lista",
+  "lanac 15 clanova False 0",
+  "pecat 645 fajlova vanjski sha256",
+  "plan RU A B zapisan, bez slanja",
+  "backup provjera, samo C disk imenovan",
+  "backup ZIP 37 fajlova, 88380 bajta",
+  "ZIP procitan nazad, sha isti True",
+  "git zakljucano, provjera 0 0"
+ ]
+}
