@@ -1,0 +1,191 @@
+{
+ "fali_jos": [
+  "stanja svih 118",
+  "zivot zvijezde od oblaka do ostatka",
+  "zivot Zemlje geoloska skala",
+  "skala brzine"
+ ],
+ "gustine_kg_m3": [
+  {
+   "ime": "svemir prosjecna kriticna",
+   "log10": -26.07058107428571,
+   "vrijednost": 8.5e-27
+  },
+  {
+   "ime": "medjuzvjezdani gas",
+   "log10": -21.0,
+   "vrijednost": 1e-21
+  },
+  {
+   "ime": "zrak",
+   "log10": 0.0881360887005513,
+   "vrijednost": 1.225
+  },
+  {
+   "ime": "led",
+   "log10": 2.962369335670021,
+   "vrijednost": 917
+  },
+  {
+   "ime": "tijelo covjeka okvirno",
+   "log10": 2.9934362304976116,
+   "vrijednost": 985
+  },
+  {
+   "ime": "voda",
+   "log10": 3.0,
+   "vrijednost": 1000
+  },
+  {
+   "ime": "Sunce prosjecna",
+   "log10": 3.1486026548060932,
+   "vrijednost": 1408
+  },
+  {
+   "ime": "aluminij",
+   "log10": 3.4313637641589874,
+   "vrijednost": 2700
+  },
+  {
+   "ime": "Zemlja prosjecna",
+   "log10": 3.741466761769755,
+   "vrijednost": 5514
+  },
+  {
+   "ime": "zeljezo",
+   "log10": 3.8961954104542107,
+   "vrijednost": 7874
+  },
+  {
+   "ime": "olovo",
+   "log10": 4.054613054556888,
+   "vrijednost": 11340
+  },
+  {
+   "ime": "Zemlja centar",
+   "log10": 4.113943352306837,
+   "vrijednost": 13000
+  },
+  {
+   "ime": "zlato",
+   "log10": 4.285557309007774,
+   "vrijednost": 19300
+  },
+  {
+   "ime": "osmij najgusci element",
+   "log10": 4.353916230920363,
+   "vrijednost": 22590
+  },
+  {
+   "ime": "Sunce centar",
+   "log10": 5.176091259055681,
+   "vrijednost": 150000
+  },
+  {
+   "ime": "bijeli patuljak",
+   "log10": 9.0,
+   "vrijednost": 1000000000.0
+  },
+  {
+   "ime": "jezgro atoma",
+   "log10": 17.361727836017593,
+   "vrijednost": 2.3e+17
+  },
+  {
+   "ime": "neutronska zvijezda",
+   "log10": 17.602059991327963,
+   "vrijednost": 4e+17
+  },
+  {
+   "ime": "Planckova gustina",
+   "log10": 96.71222866961953,
+   "vrijednost": 5.155e+96
+  }
+ ],
+ "pritisci_pa": [
+  {
+   "ime": "medjuzvjezdani gas okvirno",
+   "log10": -15.0,
+   "vrijednost": 1e-15
+  },
+  {
+   "ime": "najbolji vakuum laboratorija",
+   "log10": -10.0,
+   "vrijednost": 1e-10
+  },
+  {
+   "ime": "Mjesec povrsina okvirno",
+   "log10": -9.522878745280337,
+   "vrijednost": 3e-10
+  },
+  {
+   "ime": "Mars atmosfera",
+   "log10": 2.7781512503836434,
+   "vrijednost": 600
+  },
+  {
+   "ime": "krvni pritisak visak okvirno",
+   "log10": 4.204119982655925,
+   "vrijednost": 16000
+  },
+  {
+   "ime": "voda 10 metara dubine visak",
+   "log10": 4.991669007379948,
+   "vrijednost": 98100
+  },
+  {
+   "ime": "zrak na moru 1 atmosfera",
+   "log10": 5.005716612413731,
+   "vrijednost": 101325
+  },
+  {
+   "ime": "guma auta",
+   "log10": 5.342422680822207,
+   "vrijednost": 220000
+  },
+  {
+   "ime": "hidraulicna presa okvirno",
+   "log10": 8.0,
+   "vrijednost": 100000000.0
+  },
+  {
+   "ime": "Marijanska brazda dno",
+   "log10": 8.035829825252828,
+   "vrijednost": 108600000.0
+  },
+  {
+   "ime": "dijamant nakovanj laboratorija",
+   "log10": 11.477121254719663,
+   "vrijednost": 300000000000.0
+  },
+  {
+   "ime": "Zemlja centar",
+   "log10": 11.556302500767288,
+   "vrijednost": 360000000000.0
+  },
+  {
+   "ime": "Sunce centar",
+   "log10": 16.423245873936807,
+   "vrijednost": 2.65e+16
+  },
+  {
+   "ime": "bijeli patuljak centar okvirno",
+   "log10": 22.0,
+   "vrijednost": 1e+22
+  },
+  {
+   "ime": "neutronska zvijezda centar okvirno",
+   "log10": 34.0,
+   "vrijednost": 1e+34
+  },
+  {
+   "ime": "Planckov pritisak",
+   "log10": 113.66587073666413,
+   "vrijednost": 4.63309e+113
+  }
+ ],
+ "qp": 1,
+ "raspon_gustine_redova": 122.78280974390525,
+ "raspon_pritiska_redova": 128.66587073666415,
+ "sha256": "ab7b2d4febf86e54cd886889cdee972eb5ddea5b6b23a317a9b8f1d6f4982c21"
+}
