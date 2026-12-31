@@ -1,0 +1,152 @@
+{
+ "bozona": 5,
+ "cestice": [
+  {
+   "generacija": 1,
+   "ime": "u up",
+   "masa_mev": 2.2,
+   "naboj": "2/3",
+   "spin": "1/2",
+   "vrsta": "kvark"
+  },
+  {
+   "generacija": 1,
+   "ime": "d down",
+   "masa_mev": 4.7,
+   "naboj": "-1/3",
+   "spin": "1/2",
+   "vrsta": "kvark"
+  },
+  {
+   "generacija": 2,
+   "ime": "c charm",
+   "masa_mev": 1270,
+   "naboj": "2/3",
+   "spin": "1/2",
+   "vrsta": "kvark"
+  },
+  {
+   "generacija": 2,
+   "ime": "s strange",
+   "masa_mev": 93,
+   "naboj": "-1/3",
+   "spin": "1/2",
+   "vrsta": "kvark"
+  },
+  {
+   "generacija": 3,
+   "ime": "t top",
+   "masa_mev": 172760,
+   "naboj": "2/3",
+   "spin": "1/2",
+   "vrsta": "kvark"
+  },
+  {
+   "generacija": 3,
+   "ime": "b bottom",
+   "masa_mev": 4180,
+   "naboj": "-1/3",
+   "spin": "1/2",
+   "vrsta": "kvark"
+  },
+  {
+   "generacija": 1,
+   "ime": "elektron",
+   "masa_mev": 0.511,
+   "naboj": "-1",
+   "spin": "1/2",
+   "vrsta": "lepton"
+  },
+  {
+   "generacija": 1,
+   "ime": "elektronski neutrino",
+   "masa_mev": 0.0,
+   "naboj": "0",
+   "spin": "1/2",
+   "vrsta": "lepton"
+  },
+  {
+   "generacija": 2,
+   "ime": "mion",
+   "masa_mev": 105.66,
+   "naboj": "-1",
+   "spin": "1/2",
+   "vrsta": "lepton"
+  },
+  {
+   "generacija": 2,
+   "ime": "mionski neutrino",
+   "masa_mev": 0.0,
+   "naboj": "0",
+   "spin": "1/2",
+   "vrsta": "lepton"
+  },
+  {
+   "generacija": 3,
+   "ime": "tau",
+   "masa_mev": 1776.86,
+   "naboj": "-1",
+   "spin": "1/2",
+   "vrsta": "lepton"
+  },
+  {
+   "generacija": 3,
+   "ime": "tau neutrino",
+   "masa_mev": 0.0,
+   "naboj": "0",
+   "spin": "1/2",
+   "vrsta": "lepton"
+  },
+  {
+   "generacija": 0,
+   "ime": "gluon",
+   "masa_mev": 0,
+   "naboj": "0",
+   "spin": "1",
+   "vrsta": "bozon"
+  },
+  {
+   "generacija": 0,
+   "ime": "foton",
+   "masa_mev": 0,
+   "naboj": "0",
+   "spin": "1",
+   "vrsta": "bozon"
+  },
+  {
+   "generacija": 0,
+   "ime": "Z",
+   "masa_mev": 91188,
+   "naboj": "0",
+   "spin": "1",
+   "vrsta": "bozon"
+  },
+  {
+   "generacija": 0,
+   "ime": "W",
+   "masa_mev": 80377,
+   "naboj": "1",
+   "spin": "1",
+   "vrsta": "bozon"
+  },
+  {
+   "generacija": 0,
+   "ime": "Higgs",
+   "masa_mev": 125250,
+   "naboj": "0",
+   "spin": "0",
+   "vrsta": "bozon"
+  }
+ ],
+ "fali_jos": [
+  "stanja svih 118",
+  "skala vremena od Plancka do svemira",
+  "skala duzine od Plancka do svemira",
+  "tamna materija i tamna energija"
+ ],
+ "kvarkova": 6,
+ "leptona": 6,
+ "qp": 1,
+ "sha256": "99dacb1aec731e16c020199a5a086b8b56c20b1d9fc29f50949c6d340de4cd06",
+ "ukupno": 17
+}
