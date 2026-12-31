@@ -1,0 +1,25 @@
+{
+ "bit_a": 1,
+ "bit_b": 0,
+ "cip": "ibm_kingston",
+ "djeca": [],
+ "kalibracija_vrijeme": "2026-12-31 09:22:34+01:00",
+ "kubit": 131,
+ "prob_meas0_prep1": 0.096435546875,
+ "prob_meas1_prep0": 0.12158203125,
+ "qp": 1,
+ "readout": 0.1090087890625,
+ "roditelj": 132,
+ "seed": 418,
+ "sha256": "eff07954b6cb16b39092a4495d67f284eb34636eeea105b6a5476a97e38298a1",
+ "sloj": 13,
+ "stablo_korjen": 90,
+ "stanje": "NIJE_DOKAZANO",
+ "susjedi": [
+  130,
+  132,
+  138
+ ],
+ "t1": 57.58168385075991,
+ "t2": 38.445089768211616
+}

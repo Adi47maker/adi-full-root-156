@@ -1,0 +1,62 @@
+{
+ "formula": "2 + 0.00035 * executions po poslu",
+ "granica_executions": 10000000,
+ "kola": 4,
+ "qp": 1,
+ "ru_godina": 2160,
+ "ru_mjesec": 180,
+ "scenariji": [
+  {
+   "executions": 40000,
+   "mjeseci_zajedno": 1,
+   "odvojeno_ru": 22.0,
+   "shots": 10000,
+   "zajedno_ru": 16.0
+  },
+  {
+   "executions": 80000,
+   "mjeseci_zajedno": 1,
+   "odvojeno_ru": 36.0,
+   "shots": 20000,
+   "zajedno_ru": 30.0
+  },
+  {
+   "executions": 200000,
+   "mjeseci_zajedno": 1,
+   "odvojeno_ru": 78.0,
+   "shots": 50000,
+   "zajedno_ru": 72.0
+  },
+  {
+   "executions": 400000,
+   "mjeseci_zajedno": 1,
+   "odvojeno_ru": 148.0,
+   "shots": 100000,
+   "zajedno_ru": 142.0
+  },
+  {
+   "executions": 800000,
+   "mjeseci_zajedno": 2,
+   "odvojeno_ru": 288.0,
+   "shots": 200000,
+   "zajedno_ru": 282.0
+  },
+  {
+   "executions": 1600000,
+   "mjeseci_zajedno": 4,
+   "odvojeno_ru": 568.0,
+   "shots": 400000,
+   "zajedno_ru": 562.0
+  },
+  {
+   "executions": 3200000,
+   "mjeseci_zajedno": 7,
+   "odvojeno_ru": 1128.0,
+   "shots": 800000,
+   "zajedno_ru": 1122.0
+  }
+ ],
+ "seed": 418,
+ "sha256": "0a40626e7b923ee4820ebff1ebd168a3b63db9a40636b8771c369c3016e0f8b0",
+ "stanje": "PROCJENA_NIJE_DOKAZANO"
+}
