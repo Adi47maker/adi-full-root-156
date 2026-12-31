@@ -1,0 +1,173 @@
+{
+ "dogadjaji": [
+  {
+   "ime": "Planckovo vrijeme",
+   "log10": -43.26831077051236,
+   "opis": "gravitacija i kvanti zajedno, ne znamo prije",
+   "sekunde": 5.391247e-44,
+   "temperatura_k": 1.416784e+32,
+   "udio_posto": 1.2391260489092634e-59
+  },
+  {
+   "ime": "inflacija pocetak",
+   "log10": -36.0,
+   "opis": "svemir se siri brze od svjetlosti",
+   "sekunde": 1e-36,
+   "temperatura_k": 1e+28,
+   "udio_posto": 2.2984034100260355e-52
+  },
+  {
+   "ime": "inflacija kraj",
+   "log10": -32.0,
+   "opis": "energija prelazi u cestice",
+   "sekunde": 1e-32,
+   "temperatura_k": 1e+27,
+   "udio_posto": 2.2984034100260355e-48
+  },
+  {
+   "ime": "kvark gluon plazma",
+   "log10": -12.0,
+   "opis": "kvarkovi slobodni, elektroslaba sila se dijeli",
+   "sekunde": 1e-12,
+   "temperatura_k": 1000000000000000.0,
+   "udio_posto": 2.2984034100260354e-28
+  },
+  {
+   "ime": "protoni i neutroni",
+   "log10": -6.0,
+   "opis": "kvarkovi se zatvaraju u protone i neutrone",
+   "sekunde": 1e-06,
+   "temperatura_k": 10000000000000.0,
+   "udio_posto": 2.2984034100260353e-22
+  },
+  {
+   "ime": "neutrini se odvajaju",
+   "log10": 0.0,
+   "opis": "slaba sila prestaje drzati neutrine",
+   "sekunde": 1,
+   "temperatura_k": 10000000000.0,
+   "udio_posto": 2.2984034100260355e-16
+  },
+  {
+   "ime": "elektroni i pozitroni anihiliraju",
+   "log10": 1.0,
+   "opis": "ostaje visak elektrona, materija pobjedjuje",
+   "sekunde": 10,
+   "temperatura_k": 5000000000.0,
+   "udio_posto": 2.2984034100260354e-15
+  },
+  {
+   "ime": "prva jezgra H He Li",
+   "log10": 2.255272505103306,
+   "opis": "nukleosinteza, 75 posto H 25 posto He masa",
+   "sekunde": 180,
+   "temperatura_k": 1000000000.0,
+   "udio_posto": 4.137126138046864e-14
+  },
+  {
+   "ime": "atomi nastaju CMB",
+   "log10": 13.078887563702038,
+   "opis": "elektroni se vezu, svjetlost slobodna",
+   "sekunde": 11991888000000.0,
+   "temperatura_k": 3000,
+   "udio_posto": 0.002756219627185029
+  },
+  {
+   "ime": "tamno doba",
+   "log10": 14.499103967085228,
+   "opis": "nema zvijezda, samo gas hladi se",
+   "sekunde": 315576000000000.0,
+   "temperatura_k": 60,
+   "udio_posto": 0.07253209545223761
+  },
+  {
+   "ime": "prve zvijezde",
+   "log10": 15.800133962749209,
+   "opis": "velike zvijezde, prvi tezi elementi",
+   "sekunde": 6311520000000000.0,
+   "temperatura_k": 20,
+   "udio_posto": 1.4506419090447522
+  },
+  {
+   "ime": "prve galaksije",
+   "log10": 16.10116395841319,
+   "opis": "galaksije se spajaju i rastu",
+   "sekunde": 1.262304e+16,
+   "temperatura_k": 15,
+   "udio_posto": 2.9012838180895044
+  },
+  {
+   "ime": "Mlijecni put disk",
+   "log10": 17.40219395407717,
+   "opis": "nasa galaksija dobija oblik",
+   "sekunde": 2.524608e+17,
+   "temperatura_k": 5,
+   "udio_posto": 58.02567636179009
+  },
+  {
+   "ime": "Sunce i Zemlja",
+   "log10": 17.46430566811114,
+   "opis": "prije 4.6 milijardi godina",
+   "sekunde": 2.91276648e+17,
+   "temperatura_k": 3,
+   "udio_posto": 66.94712410241533
+  },
+  {
+   "ime": "zivot na Zemlji",
+   "log10": 17.494739161682777,
+   "opis": "prije oko 3.8 milijardi godina",
+   "sekunde": 3.1242024e+17,
+   "temperatura_k": 3,
+   "udio_posto": 71.80677449771524
+  },
+  {
+   "ime": "kisik u atmosferi",
+   "log10": 17.5560088184217,
+   "opis": "prije 2.4 milijarde godina, fotosinteza",
+   "sekunde": 3.5975664e+17,
+   "temperatura_k": 3,
+   "udio_posto": 82.68658881555088
+  },
+  {
+   "ime": "slozeni zivot",
+   "log10": 17.619677898291076,
+   "opis": "prije 541 milion godina, kambrij",
+   "sekunde": 4.1656032e+17,
+   "temperatura_k": 2.8,
+   "udio_posto": 95.74236599695365
+  },
+  {
+   "ime": "dinosaurusi izumiru",
+   "log10": 17.636489731419196,
+   "opis": "prije 66 miliona godina, asteroid",
+   "sekunde": 4.330018296e+17,
+   "temperatura_k": 2.73,
+   "udio_posto": 99.52128817001523
+  },
+  {
+   "ime": "covjek Homo sapiens",
+   "log10": 17.638564292485196,
+   "opis": "prije 300000 godina",
+   "sekunde": 4.3507516392e+17,
+   "temperatura_k": 2.725,
+   "udio_posto": 99.99782403713643
+  },
+  {
+   "ime": "danas",
+   "log10": 17.63857374267466,
+   "opis": "13.787 milijardi godina, tamna energija ubrzava",
+   "sekunde": 4.350846312e+17,
+   "temperatura_k": 2.725,
+   "udio_posto": 100.0
+  }
+ ],
+ "fali_jos": [
+  "stanja svih 118",
+  "skala pritiska i gustine",
+  "zivot zvijezde od oblaka do ostatka",
+  "zivot Zemlje geoloska skala"
+ ],
+ "qp": 1,
+ "sha256": "240082e754c0f2a3900e13d3de8a3231b0ebd14cee39d7463318747d888fd509",
+ "starost_sekunde": 4.350846312e+17
+}
