@@ -1,0 +1,27 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz"
+ ],
+ "qp": 1,
+ "rezultati": [
+  {
+   "dokaz_169_ne_postoji": false,
+   "ime": "ibm_kingston",
+   "najveci_front": 4,
+   "najveci_opseg": 5,
+   "postoji_169": true,
+   "veza": 176
+  },
+  {
+   "dokaz_169_ne_postoji": false,
+   "ime": "ibm_fez",
+   "najveci_front": 4,
+   "najveci_opseg": 5,
+   "postoji_169": true,
+   "veza": 176
+  }
+ ],
+ "sha256": "9e6acc203fc77b520f9e66e60470c92992ef0b1e5d54c880b980cbd81645046b"
+}
