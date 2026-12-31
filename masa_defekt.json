@@ -1,0 +1,70 @@
+{
+ "c": 299792458,
+ "fali_jos": [
+  "stanja svih 118",
+  "lanci raspada U-238 do Pb-206",
+  "standardni model cijela tabela",
+  "skala vremena od Plancka do svemira"
+ ],
+ "gram_dzul": 89875517873681.77,
+ "jezgra": {
+  "C-12": {
+   "defekt_kg": 1.6429321825717067e-28,
+   "defekt_mev": 92.16173648206077,
+   "defekt_u": 0.0989396886599998,
+   "dijelovi_u": 12.09893968866,
+   "energija_dzul": 1.476593807399704e-11,
+   "neutroni": 6,
+   "po_nukleonu_mev": 7.680144706838398,
+   "protoni": 6,
+   "stvarna_u": 12.0
+  },
+  "Fe-56": {
+   "defekt_kg": 8.775317702759515e-28,
+   "defekt_mev": 492.25922180314166,
+   "defekt_u": 0.5284619843800016,
+   "dijelovi_u": 56.46339831438,
+   "energija_dzul": 7.886862230415988e-11,
+   "neutroni": 30,
+   "po_nukleonu_mev": 8.790343246484673,
+   "protoni": 26,
+   "stvarna_u": 55.93493633
+  },
+  "He-4": {
+   "defekt_kg": 5.0441600902571267e-29,
+   "defekt_mev": 28.295662958158363,
+   "defekt_u": 0.03037664209000024,
+   "dijelovi_u": 4.0329798962200005,
+   "energija_dzul": 4.5334650034961665e-12,
+   "neutroni": 2,
+   "po_nukleonu_mev": 7.073915739539591,
+   "protoni": 2,
+   "stvarna_u": 4.00260325413
+  },
+  "U-238": {
+   "defekt_kg": 3.2118020817759792e-27,
+   "defekt_mev": 1801.6888355661185,
+   "defekt_u": 1.9341924236400132,
+   "dijelovi_u": 239.98498068364,
+   "energija_dzul": 2.886623754073853e-10,
+   "neutroni": 146,
+   "po_nukleonu_mev": 7.570121157840834,
+   "protoni": 92,
+   "stvarna_u": 238.05078826
+  }
+ },
+ "mase_u": {
+  "C-12 atom": 12.0,
+  "Fe-56 atom": 55.93493633,
+  "H-1 atom": 1.00782503223,
+  "He-4 atom": 4.00260325413,
+  "U-238 atom": 238.05078826,
+  "elektron": 0.000548579909,
+  "neutron": 1.00866491588,
+  "proton": 1.00727646688
+ },
+ "qp": 1,
+ "sha256": "71f4d0e701efb3c71194bf0ffa398562997257b0b86409579b80c6331a4e7d3d",
+ "u_kg": 1.6605390666e-27,
+ "u_mev": 931.49410242
+}
