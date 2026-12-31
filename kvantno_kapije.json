@@ -1,0 +1,158 @@
+{
+ "CZ_plus_plus": [
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.4999999999999999,
+   "oznaka": "00",
+   "vjerovatnoca": 0.2499999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.4999999999999999,
+   "oznaka": "01",
+   "vjerovatnoca": 0.2499999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.4999999999999999,
+   "oznaka": "10",
+   "vjerovatnoca": 0.2499999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": -0.4999999999999999,
+   "oznaka": "11",
+   "vjerovatnoca": 0.2499999999999999
+  }
+ ],
+ "HH_nazad": [
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.9999999999999998,
+   "oznaka": "0",
+   "vjerovatnoca": 0.9999999999999996
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.0,
+   "oznaka": "1",
+   "vjerovatnoca": 0.0
+  }
+ ],
+ "H_na_0": [
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.7071067811865475,
+   "oznaka": "0",
+   "vjerovatnoca": 0.4999999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.7071067811865475,
+   "oznaka": "1",
+   "vjerovatnoca": 0.4999999999999999
+  }
+ ],
+ "H_na_1": [
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.7071067811865475,
+   "oznaka": "0",
+   "vjerovatnoca": 0.4999999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": -0.7071067811865475,
+   "oznaka": "1",
+   "vjerovatnoca": 0.4999999999999999
+  }
+ ],
+ "X_na_0": [
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.0,
+   "oznaka": "0",
+   "vjerovatnoca": 0.0
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 1.0,
+   "oznaka": "1",
+   "vjerovatnoca": 1.0
+  }
+ ],
+ "Z_na_plus": [
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.7071067811865475,
+   "oznaka": "0",
+   "vjerovatnoca": 0.4999999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": -0.7071067811865475,
+   "oznaka": "1",
+   "vjerovatnoca": 0.4999999999999999
+  }
+ ],
+ "bell_00_11": [
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.7071067811865475,
+   "oznaka": "00",
+   "vjerovatnoca": 0.4999999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.0,
+   "oznaka": "01",
+   "vjerovatnoca": 0.0
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.0,
+   "oznaka": "10",
+   "vjerovatnoca": 0.0
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.7071067811865475,
+   "oznaka": "11",
+   "vjerovatnoca": 0.4999999999999999
+  }
+ ],
+ "fali_jos": [
+  "stanja svih 118",
+  "DNK kod i proteini",
+  "entropija i strelica vremena"
+ ],
+ "qp": 1,
+ "sha256": "b8dcd8ab063dd7a28d391197b41ca389ff259bd54d69741aada72af90cf0525e",
+ "stanja_156_log10": 46.96067932358107,
+ "stanje_01_10": [
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.0,
+   "oznaka": "00",
+   "vjerovatnoca": 0.0
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.7071067811865475,
+   "oznaka": "01",
+   "vjerovatnoca": 0.4999999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.7071067811865475,
+   "oznaka": "10",
+   "vjerovatnoca": 0.4999999999999999
+  },
+  {
+   "amplituda_imag": 0.0,
+   "amplituda_real": 0.0,
+   "oznaka": "11",
+   "vjerovatnoca": 0.0
+  }
+ ]
+}
