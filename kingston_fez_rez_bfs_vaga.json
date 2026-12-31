@@ -1,0 +1,1818 @@
+{
+ "bfs": {
+  "ibm_fez": {
+   "najdalja_udaljenost": 16,
+   "najdalji_kubiti": [
+    0,
+    140
+   ],
+   "parnost": [
+    92,
+    64
+   ],
+   "raspodjela_stepena": {
+    "1": 8,
+    "2": 100,
+    "3": 48
+   },
+   "red_prvih_20": [
+    78,
+    69,
+    89,
+    68,
+    70,
+    88,
+    90,
+    67,
+    71,
+    87,
+    91,
+    57,
+    66,
+    58,
+    72,
+    86,
+    97,
+    92,
+    98,
+    47
+   ],
+   "red_zadnjih_20": [
+    12,
+    14,
+    120,
+    142,
+    144,
+    146,
+    148,
+    150,
+    152,
+    154,
+    1,
+    5,
+    9,
+    13,
+    141,
+    145,
+    149,
+    153,
+    0,
+    140
+   ],
+   "susjedi_centra": [
+    69,
+    89
+   ]
+  },
+  "ibm_kingston": {
+   "najdalja_udaljenost": 16,
+   "najdalji_kubiti": [
+    0,
+    140
+   ],
+   "parnost": [
+    92,
+    64
+   ],
+   "raspodjela_stepena": {
+    "1": 8,
+    "2": 100,
+    "3": 48
+   },
+   "red_prvih_20": [
+    78,
+    69,
+    89,
+    68,
+    70,
+    88,
+    90,
+    67,
+    71,
+    87,
+    91,
+    57,
+    66,
+    58,
+    72,
+    86,
+    97,
+    92,
+    98,
+    47
+   ],
+   "red_zadnjih_20": [
+    12,
+    14,
+    120,
+    142,
+    144,
+    146,
+    148,
+    150,
+    152,
+    154,
+    1,
+    5,
+    9,
+    13,
+    141,
+    145,
+    149,
+    153,
+    0,
+    140
+   ],
+   "susjedi_centra": [
+    69,
+    89
+   ]
+  }
+ },
+ "cipovi": [
+  "ibm_kingston",
+  "ibm_fez"
+ ],
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "kubit 146 po mjerenju tog dana",
+  "svjeza kalibracija na dan slanja"
+ ],
+ "grafovi_isti": true,
+ "maske": [
+  {
+   "broj": 0,
+   "grane_fez": [
+    84,
+    72
+   ],
+   "grane_kingston": [
+    84,
+    72
+   ],
+   "iste_fez": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     83,
+     96
+    ],
+    [
+     85,
+     86
+    ]
+   ],
+   "iste_kingston": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     83,
+     96
+    ],
+    [
+     85,
+     86
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 1,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "iste_kingston": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 2,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     77,
+     85
+    ]
+   ],
+   "iste_kingston": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     77,
+     85
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 3,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 4,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 5,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     79,
+     93
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     79,
+     93
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 6,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 7,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     82,
+     83
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     82,
+     83
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 8,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     61,
+     76
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     76
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 9,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     61,
+     76
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     76
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 10,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     61,
+     76
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     76
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 11,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     61,
+     62
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     62
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 12,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     61,
+     62
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     62
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 13,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     61,
+     62
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     62
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 14,
+   "grane_fez": [
+    84,
+    72
+   ],
+   "grane_kingston": [
+    84,
+    72
+   ],
+   "iste_fez": [
+    [
+     56,
+     63
+    ],
+    [
+     65,
+     66
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     56,
+     63
+    ],
+    [
+     65,
+     66
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 15,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     62,
+     63
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     62,
+     63
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 16,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     62,
+     63
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     62,
+     63
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 17,
+   "grane_fez": [
+    84,
+    72
+   ],
+   "grane_kingston": [
+    84,
+    72
+   ],
+   "iste_fez": [
+    [
+     56,
+     63
+    ],
+    [
+     65,
+     66
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     56,
+     63
+    ],
+    [
+     65,
+     66
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 18,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     61,
+     62
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     62
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 19,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     61,
+     62
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     62
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 20,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     61,
+     62
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     62
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 21,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     61,
+     76
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     76
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 22,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     61,
+     76
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     76
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 23,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     61,
+     76
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "iste_kingston": [
+    [
+     61,
+     76
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 24,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     82,
+     83
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     82,
+     83
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 25,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 26,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     79,
+     93
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     79,
+     93
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 27,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 28,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "iste_kingston": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 29,
+   "grane_fez": [
+    78,
+    78
+   ],
+   "grane_kingston": [
+    78,
+    78
+   ],
+   "iste_fez": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     77,
+     85
+    ]
+   ],
+   "iste_kingston": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     77,
+     85
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 30,
+   "grane_fez": [
+    80,
+    76
+   ],
+   "grane_kingston": [
+    80,
+    76
+   ],
+   "iste_fez": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "iste_kingston": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  },
+  {
+   "broj": 31,
+   "grane_fez": [
+    84,
+    72
+   ],
+   "grane_kingston": [
+    84,
+    72
+   ],
+   "iste_fez": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     83,
+     96
+    ],
+    [
+     85,
+     86
+    ]
+   ],
+   "iste_kingston": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     83,
+     96
+    ],
+    [
+     85,
+     86
+    ]
+   ],
+   "jedan": 78,
+   "nula": 78,
+   "razlicite_fez": 172,
+   "razlicite_kingston": 172,
+   "vaga_ok": true
+  }
+ ],
+ "qp": 1,
+ "samo_drugi": [],
+ "samo_prvi": [],
+ "sha256": "f643bd07553cb709d22ffc360df0b06a8e077e2dfbef0c29b879db06e5af832f",
+ "sve_172_oba_cipa": true,
+ "sve_vaga_78_78": true,
+ "zajednickih_veza": 176
+}
