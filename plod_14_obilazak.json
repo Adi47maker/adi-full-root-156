@@ -1,0 +1,285 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "kubit 146 po mjerenju tog dana",
+  "svjeza kalibracija na dan slanja"
+ ],
+ "najbolji_slucaj": "zabranjene obje",
+ "najgore_veze": [
+  [
+   121,
+   120
+  ],
+  [
+   111,
+   112
+  ]
+ ],
+ "plod": 14,
+ "qp": 1,
+ "sha256": "32cdef38791aa994f5da689edf7aedec66d32d0a3b21ca3d2357d80291ec3dbf",
+ "slucajevi": [
+  {
+   "cz_log_ukupno_bez146": 0.7781039731344215,
+   "grane": [
+    {
+     "cz_log": 0.5406504510137883,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       0.13296169418310397,
+       121,
+       120
+      ],
+      [
+       0.10715013673824059,
+       111,
+       112
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ]
+     ],
+     "velicina": 83
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    }
+   ],
+   "ime": "bez zabrane",
+   "razlika_prema_osnovnom": 0.0,
+   "zabranjene": []
+  },
+  {
+   "cz_log_ukupno_bez146": 0.6354318519832376,
+   "grane": [
+    {
+     "cz_log": 0.3979783298626044,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       0.10715013673824059,
+       111,
+       112
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ],
+      [
+       0.028411056473611862,
+       133,
+       119
+      ]
+     ],
+     "velicina": 82
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    },
+    {
+     "cz_log": 0.0,
+     "grana": 2,
+     "jak_kubit": 120,
+     "koraka_najvise": 0,
+     "najgore_veze": [],
+     "velicina": 1
+    }
+   ],
+   "ime": "zabranjena 121-120",
+   "razlika_prema_osnovnom": -0.14267212115118388,
+   "zabranjene": [
+    [
+     121,
+     120
+    ]
+   ]
+  },
+  {
+   "cz_log_ukupno_bez146": 0.6647671346473518,
+   "grane": [
+    {
+     "cz_log": 0.4273136125267186,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       1,
+       113,
+       112
+      ],
+      [
+       0.13296169418310397,
+       121,
+       120
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ]
+     ],
+     "velicina": 83
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    }
+   ],
+   "ime": "zabranjena 111-112",
+   "razlika_prema_osnovnom": -0.11333683848706966,
+   "zabranjene": [
+    [
+     111,
+     112
+    ]
+   ]
+  },
+  {
+   "cz_log_ukupno_bez146": 0.5220950134961679,
+   "grane": [
+    {
+     "cz_log": 0.28464149137553474,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       1,
+       113,
+       112
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ],
+      [
+       0.028411056473611862,
+       133,
+       119
+      ]
+     ],
+     "velicina": 82
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    },
+    {
+     "cz_log": 0.0,
+     "grana": 2,
+     "jak_kubit": 120,
+     "koraka_najvise": 0,
+     "najgore_veze": [],
+     "velicina": 1
+    }
+   ],
+   "ime": "zabranjene obje",
+   "razlika_prema_osnovnom": -0.25600895963825354,
+   "zabranjene": [
+    [
+     121,
+     120
+    ],
+    [
+     111,
+     112
+    ]
+   ]
+  }
+ ]
+}
