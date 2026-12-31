@@ -1,0 +1,158 @@
+{
+ "duzine": [
+  {
+   "ime": "Planckova duzina",
+   "log10": -34.79149011858855,
+   "metri": 1.616255e-35
+  },
+  {
+   "ime": "proton precnik",
+   "log10": -14.774690718274137,
+   "metri": 1.68e-15
+  },
+  {
+   "ime": "jezgro Fe-56 precnik okvirno",
+   "log10": -14.045757490560675,
+   "metri": 9e-15
+  },
+  {
+   "ime": "atom vodika precnik",
+   "log10": -9.97469413473523,
+   "metri": 1.06e-10
+  },
+  {
+   "ime": "DNK sirina",
+   "log10": -8.698970004336019,
+   "metri": 2e-09
+  },
+  {
+   "ime": "virus okvirno",
+   "log10": -7.0,
+   "metri": 1e-07
+  },
+  {
+   "ime": "bakterija",
+   "log10": -5.698970004336019,
+   "metri": 2e-06
+  },
+  {
+   "ime": "celija ljudska",
+   "log10": -4.698970004336019,
+   "metri": 2e-05
+  },
+  {
+   "ime": "dlaka debljina",
+   "log10": -4.154901959985743,
+   "metri": 7e-05
+  },
+  {
+   "ime": "mrav",
+   "log10": -2.3010299956639813,
+   "metri": 0.005
+  },
+  {
+   "ime": "covjek visina",
+   "log10": 0.24303804868629444,
+   "metri": 1.75
+  },
+  {
+   "ime": "drvo",
+   "log10": 1.3010299956639813,
+   "metri": 20
+  },
+  {
+   "ime": "zgrada 30 spratova",
+   "log10": 2.0,
+   "metri": 100
+  },
+  {
+   "ime": "planina Everest visina",
+   "log10": 3.9468941951023266,
+   "metri": 8849
+  },
+  {
+   "ime": "grad Sarajevo sirina okvirno",
+   "log10": 4.176091259055681,
+   "metri": 15000
+  },
+  {
+   "ime": "Zemlja precnik",
+   "log10": 7.1052376007460225,
+   "metri": 12742000
+  },
+  {
+   "ime": "Zemlja Mjesec udaljenost",
+   "log10": 8.584783378996507,
+   "metri": 384400000
+  },
+  {
+   "ime": "Sunce precnik",
+   "log10": 9.143857575593957,
+   "metri": 1392700000.0
+  },
+  {
+   "ime": "astronomska jedinica Zemlja Sunce",
+   "log10": 11.17492541204568,
+   "metri": 149597870700.0
+  },
+  {
+   "ime": "Jupiter orbita precnik okvirno",
+   "log10": 12.193124598354462,
+   "metri": 1560000000000.0
+  },
+  {
+   "ime": "Suncev sistem do Neptuna precnik",
+   "log10": 12.954242509439325,
+   "metri": 9000000000000.0
+  },
+  {
+   "ime": "svjetlosna godina",
+   "log10": 15.975924670013155,
+   "metri": 9460730472580800.0
+  },
+  {
+   "ime": "parsek",
+   "log10": 16.489350545222138,
+   "metri": 3.08567758149137e+16
+  },
+  {
+   "ime": "najbliza zvijezda Proxima",
+   "log10": 16.60395579843394,
+   "metri": 4.017499195181437e+16
+  },
+  {
+   "ime": "Mlijecni put precnik",
+   "log10": 20.975924670013157,
+   "metri": 9.4607304725808e+20
+  },
+  {
+   "ime": "Andromeda udaljenost",
+   "log10": 22.380245137234887,
+   "metri": 2.400187320893749e+22
+  },
+  {
+   "ime": "Lokalna grupa precnik",
+   "log10": 22.975924670013157,
+   "metri": 9.4607304725808e+22
+  },
+  {
+   "ime": "Virgo superjato precnik",
+   "log10": 24.01731735517138,
+   "metri": 1.040680351983888e+24
+  },
+  {
+   "ime": "vidljivi svemir precnik",
+   "log10": 26.94440761856709,
+   "metri": 8.798479339500144e+26
+  }
+ ],
+ "fali_jos": [
+  "stanja svih 118",
+  "tamna materija i tamna energija",
+  "skala mase i energije",
+  "skala temperature"
+ ],
+ "qp": 1,
+ "raspon_redova": 61.73589773715564,
+ "sha256": "61eb20000b20f45a4acdd1c25bc3b007eb8ff89514e331593317d5d9f897a14c"
+}
