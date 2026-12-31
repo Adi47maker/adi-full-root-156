@@ -1,0 +1,53 @@
+{
+ "cip": "ibm_kingston",
+ "grana": 155,
+ "kolo_A": {
+  "cz": 155,
+  "dubina_transpile": 56,
+  "ime": "A bez zastite",
+  "swap": 0,
+  "twirling_seed": 418,
+  "xx_zastita": false
+ },
+ "kolo_B": {
+  "cijena_lijeka_dubina": 9,
+  "cz": 155,
+  "dubina_transpile": 65,
+  "ime": "B XX zastita",
+  "swap": 0,
+  "twirling_seed": 418,
+  "xx_dodato_x": 254,
+  "xx_zastita": true
+ },
+ "korjen": 78,
+ "mjerenje": {
+  "F": "(P + Pi) / 2, iznad 0.5 DOKAZANO, 0.5 i ispod NIJE_DOKAZANO",
+  "P": "populacija Z baza, uzorak 0101 i 1010 kroz ukupno",
+  "Pi": "paritet faza X baza, parno minus neparno kroz ukupno",
+  "prag_korak_dalje": 0.7
+ },
+ "pravila": [
+  "jedna promjena odjednom, A/B",
+  "seed 418 fiksan, korjen 78 po mjerenju",
+  "bez JOB bez RU dok Adi ne kaze",
+  "originali se ne brisu, lokalno prije IBM",
+  "SUM zbir naspram SUMA sustanje, kvacica se ne brise",
+  "korjen noge, deblo trup, grane ruke, plodovi mjerenja",
+  "losi plodovi opadnu, iz njih novi korjen, dijete se cuva"
+ ],
+ "qp": 1,
+ "redoslijed": [
+  "1 lokalna provjera oba kola, swap 0, dubina zapisana",
+  "2 poslati kolo A, zapisati Job ID",
+  "3 cekati rezultat A, P Pi F odvojeno, JSON CSV SHA-256",
+  "4 poslati kolo B, zapisati Job ID",
+  "5 cekati rezultat B, P Pi F odvojeno, JSON CSV SHA-256",
+  "6 porediti A naspram B, jedna promjena, XX zastita",
+  "7 istina se kaze kako jeste, NIJE_DOKAZANO posteno"
+ ],
+ "seed": 418,
+ "sha256": "3edc6a6ed2aacacf8ecfd70b867d059ce76fde7f1acc7496694a3c3f1286797e",
+ "shots": 20000,
+ "stablo_sha256": "465fe29388f7874d673b1b3524c64a5bb06fe8476a7189af356e0668769b60a0",
+ "vaga": "0101/1010 78 nula 78 jedinica"
+}
