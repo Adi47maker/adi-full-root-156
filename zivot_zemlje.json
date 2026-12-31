@@ -1,0 +1,133 @@
+{
+ "dogadjaji": [
+  {
+   "ime": "Zemlja nastaje",
+   "milijarde_godina_unazad": 4.54,
+   "opis": "disk oko Sunca, sudari grade planetu",
+   "udio_posto": 0.0
+  },
+  {
+   "ime": "Mjesec nastaje",
+   "milijarde_godina_unazad": 4.51,
+   "opis": "udar tijela velicine Marsa",
+   "udio_posto": 0.6607929515418557
+  },
+  {
+   "ime": "oceani",
+   "milijarde_godina_unazad": 4.4,
+   "opis": "voda tecna, kora se hladi",
+   "udio_posto": 3.0837004405286272
+  },
+  {
+   "ime": "zivot prvi tragovi",
+   "milijarde_godina_unazad": 3.8,
+   "opis": "hemija postaje celija",
+   "udio_posto": 16.299559471365644
+  },
+  {
+   "ime": "fotosinteza",
+   "milijarde_godina_unazad": 3.4,
+   "opis": "bakterije koriste svjetlost",
+   "udio_posto": 25.11013215859031
+  },
+  {
+   "ime": "kisik u atmosferi",
+   "milijarde_godina_unazad": 2.4,
+   "opis": "velika oksidacija, otrov za tada zivot",
+   "udio_posto": 47.136563876651984
+  },
+  {
+   "ime": "eukarioti celija sa jezgrom",
+   "milijarde_godina_unazad": 2.1,
+   "opis": "mitohondrija ulazi u celiju",
+   "udio_posto": 53.74449339207048
+  },
+  {
+   "ime": "vise celija",
+   "milijarde_godina_unazad": 1.5,
+   "opis": "celije zajedno, podjela rada",
+   "udio_posto": 66.96035242290749
+  },
+  {
+   "ime": "slozeni zivot kambrij",
+   "milijarde_godina_unazad": 0.541,
+   "opis": "oci noge ljusture brzo",
+   "udio_posto": 88.08370044052863
+  },
+  {
+   "ime": "ribe",
+   "milijarde_godina_unazad": 0.53,
+   "opis": "kicma pocinje",
+   "udio_posto": 88.32599118942731
+  },
+  {
+   "ime": "biljke na kopnu",
+   "milijarde_godina_unazad": 0.47,
+   "opis": "zeleno kopno",
+   "udio_posto": 89.64757709251103
+  },
+  {
+   "ime": "zivotinje na kopnu",
+   "milijarde_godina_unazad": 0.375,
+   "opis": "ribe izlaze, udovi",
+   "udio_posto": 91.74008810572687
+  },
+  {
+   "ime": "suma i ugalj",
+   "milijarde_godina_unazad": 0.359,
+   "opis": "drvece, kisik visok",
+   "udio_posto": 92.09251101321586
+  },
+  {
+   "ime": "dinosaurusi pocetak",
+   "milijarde_godina_unazad": 0.24,
+   "opis": "poslije velikog izumiranja",
+   "udio_posto": 94.7136563876652
+  },
+  {
+   "ime": "sisari pocetak",
+   "milijarde_godina_unazad": 0.225,
+   "opis": "mali, nocni, dlaka",
+   "udio_posto": 95.04405286343614
+  },
+  {
+   "ime": "cvjetnice",
+   "milijarde_godina_unazad": 0.13,
+   "opis": "cvijet i plod, pcele",
+   "udio_posto": 97.13656387665198
+  },
+  {
+   "ime": "dinosaurusi izumiru",
+   "milijarde_godina_unazad": 0.066,
+   "opis": "asteroid, sisari se sire",
+   "udio_posto": 98.54625550660793
+  },
+  {
+   "ime": "covjek Homo sapiens",
+   "milijarde_godina_unazad": 0.0003,
+   "opis": "300000 godina",
+   "udio_posto": 99.99339207048457
+  },
+  {
+   "ime": "poljoprivreda",
+   "milijarde_godina_unazad": 1.2e-05,
+   "opis": "12000 godina, sela gradovi",
+   "udio_posto": 99.99973568281939
+  },
+  {
+   "ime": "danas",
+   "milijarde_godina_unazad": 0.0,
+   "opis": "mi",
+   "udio_posto": 100.0
+  }
+ ],
+ "fali_jos": [
+  "stanja svih 118",
+  "skala brzine",
+  "crne rupe horizont i Hawking",
+  "evolucija covjeka linija"
+ ],
+ "qp": 1,
+ "sha256": "332d5bdd1f87812d23b5318b4bf02dcfd6b96942c1a44df362b811ed2e9164cf",
+ "starost_zemlje_milijarde": 4.54
+}
