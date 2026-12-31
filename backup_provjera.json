@@ -1,0 +1,23 @@
+{
+ "diskovi": [
+  {
+   "disk": "C:\\",
+   "slobodno_gb": 77.93154525756836,
+   "ukupno_gb": 148.40058517456055
+  }
+ ],
+ "fali_jos": [
+  "druga kopija na drugom disku",
+  "RU dolazak",
+  "A B dokaz"
+ ],
+ "folder": "C:\\ADI_418\\0\\110100010\\adi-full-root-156",
+ "json": 214,
+ "nadjeno": [
+  "C:\\ADI_418\\0\\110100010",
+  "C:\\ADI_418"
+ ],
+ "py": 435,
+ "qp": 1,
+ "sha256": "335ff13e0a9d03f26f979f96c72aefc91b903666b2cd9143eba704357719b18d"
+}
