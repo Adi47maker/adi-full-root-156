@@ -1,0 +1,66 @@
+{
+ "fali_jos": [
+  "RU dolazak",
+  "A B dokaz"
+ ],
+ "koraci": [
+  {
+   "ime": "1 cekanje",
+   "opis": "RU dolazi, posao ceka, nista se ne trosi"
+  },
+  {
+   "ime": "2 jutro slanja",
+   "opis": "svjeza kalibracija taj dan, ne stara"
+  },
+  {
+   "ime": "3 stablo",
+   "opis": "stablo graditi po kalibraciji tog dana"
+  },
+  {
+   "ime": "4 provjera stabla",
+   "opis": "78 78 vaga, zakopcana, bez praznog tunela"
+  },
+  {
+   "ime": "5 A B odvojeno",
+   "opis": "A i B posebni poslovi, isti uslovi"
+  },
+  {
+   "ime": "6 P Pi odvojeno",
+   "opis": "P i Pi posebno, prije F"
+  },
+  {
+   "ime": "7 F tek poslije",
+   "opis": "F samo kad A B i P Pi prodju"
+  },
+  {
+   "ime": "8 zapis",
+   "opis": "Job ID, backend, shots, sha256, json csv"
+  },
+  {
+   "ime": "9 git",
+   "opis": "rezultat zakljucati, provjera 0 0"
+  }
+ ],
+ "pravila": [
+  "ne slati posao dok korisnik ne kaze salji",
+  "ne trositi RU na probu bez plana",
+  "kalibracija mora biti svjeza to jutro",
+  "mrtva grana se imenuje, ne krije se",
+  "qubit 146 provjeriti taj dan, odluka po mjerenju",
+  "shots dizati stepenito, ne skakati bez dokaza",
+  "svaki Job ID zapisati odmah",
+  "qp uvijek malo qp, qp = 1",
+  "110100010 = 418"
+ ],
+ "qp": 1,
+ "ru_godina_2027": 2160,
+ "ru_mjesec": 180,
+ "sha256": "0c25d323c522851c77d2226dff9afb306c52160bdb0d4262ec90bdd9a9b1fa8e",
+ "shots_stepenice": [
+  20000,
+  200000,
+  800000,
+  10000000
+ ],
+ "stanje": "ceka RU, bez slanja"
+}
