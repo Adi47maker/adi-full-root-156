@@ -1,0 +1,410 @@
+{
+ "fali_jos": [
+  "odluka graf uzivo ili zapisan",
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz"
+ ],
+ "qp": 1,
+ "rezultati": [
+  {
+   "ime": "adi_v142_kingston_xy4.py",
+   "linija": 293,
+   "parova": 8,
+   "pogodci": [
+    {
+     "linija": 9,
+     "tekst": "CIP = \"ibm_kingston\""
+    },
+    {
+     "linija": 59,
+     "tekst": "(\"PRETRAŽI\",\"SVE\",\"coupling_map cz readout\",\"156 kubita\"),(\"PRONAĐI\",\"CENTAR\",\"najjači centar slabi kubiti\",\"bez praznine\"),"
+    },
+    {
+     "linija": 69,
+     "tekst": "(\"SAČUVAJ\",\"SIGIL\",\"backup SHA-256\",\"bez gubitka\"),(\"IZVJESTI\",\"ČISTO\",\"rezultat bez lažne tvrdnje\",\"NIJE_DOKAZANO ako F<0.5\"),(\"UČVRSTI\",\"ČELIČNO\",\"jaki kubiti..."
+    },
+    {
+     "linija": 75,
+     "tekst": "backend = QiskitRuntimeService().backend(CIP)"
+    },
+    {
+     "linija": 76,
+     "tekst": "print(f\"[2] PROMATRAJ {CIP} kubita {backend.num_qubits}\")"
+    },
+    {
+     "linija": 77,
+     "tekst": "susjedi = {q: set() for q in range(156)}"
+    },
+    {
+     "linija": 78,
+     "tekst": "for a, b in backend.coupling_map.get_edges():"
+    },
+    {
+     "linija": 80,
+     "tekst": "susjedi[a].add(b); susjedi[b].add(a)"
+    },
+    {
+     "linija": 81,
+     "tekst": "svojstva = backend.properties()"
+    },
+    {
+     "linija": 88,
+     "tekst": "centri, grane_stare = stvori_mapu(susjedi, greska)"
+    },
+    {
+     "linija": 102,
+     "tekst": "for b in susjedi[a]:"
+    },
+    {
+     "linija": 126,
+     "tekst": "if CIP != \"ibm_kingston\": _slabi = sorted(range(156), key=lambda q: -greska[q])[:10]"
+    },
+    {
+     "linija": 137,
+     "tekst": "prevedeno = transpile(kolo, backend=backend, optimization_level=2, seed_transpiler=SJEME)"
+    },
+    {
+     "linija": 143,
+     "tekst": "sampler = SamplerV2(mode=backend)"
+    },
+    {
+     "linija": 147,
+     "tekst": "sampler.options.dynamical_decoupling.enable = True"
+    },
+    {
+     "linija": 148,
+     "tekst": "sampler.options.dynamical_decoupling.sequence_type = \"XY4\""
+    },
+    {
+     "linija": 153,
+     "tekst": "_kal_prevedeno = transpile(_kal, backend=backend, optimization_level=2, seed_transpiler=SJEME)"
+    },
+    {
+     "linija": 158,
+     "tekst": "_kal2_prevedeno = transpile(_kal2, backend=backend, optimization_level=2, seed_transpiler=SJEME)"
+    },
+    {
+     "linija": 160,
+     "tekst": "_prevedeno1010 = transpile(_kolo1010, backend=backend, optimization_level=2, seed_transpiler=SJEME)"
+    },
+    {
+     "linija": 259,
+     "tekst": "izvjesti_utf8(\"adi_v142_kingston_xy4.json\", {"
+    },
+    {
+     "linija": 260,
+     "tekst": "\"projekat\": \"FULL_ROOT_156_KINGSTON_XY4\", \"cip\": CIP, \"job_id\": posao.job_id(),"
+    },
+    {
+     "linija": 271,
+     "tekst": "print(\"[11] IZVJESTI adi_v142_kingston_xy4.json sačuvan\")"
+    },
+    {
+     "linija": 273,
+     "tekst": "_sha=_hl.sha256(open(\"adi_v142_kingston_xy4.json\",\"rb\").read()).hexdigest()"
+    }
+   ],
+   "prvih_10": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     21
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "ime": "adi_v141_fez_xy4.py",
+   "linija": 293,
+   "parova": 8,
+   "pogodci": [
+    {
+     "linija": 9,
+     "tekst": "CIP = \"ibm_fez\""
+    },
+    {
+     "linija": 59,
+     "tekst": "(\"PRETRAŽI\",\"SVE\",\"coupling_map cz readout\",\"156 kubita\"),(\"PRONAĐI\",\"CENTAR\",\"najjači centar slabi kubiti\",\"bez praznine\"),"
+    },
+    {
+     "linija": 69,
+     "tekst": "(\"SAČUVAJ\",\"SIGIL\",\"backup SHA-256\",\"bez gubitka\"),(\"IZVJESTI\",\"ČISTO\",\"rezultat bez lažne tvrdnje\",\"NIJE_DOKAZANO ako F<0.5\"),(\"UČVRSTI\",\"ČELIČNO\",\"jaki kubiti..."
+    },
+    {
+     "linija": 75,
+     "tekst": "backend = QiskitRuntimeService().backend(CIP)"
+    },
+    {
+     "linija": 76,
+     "tekst": "print(f\"[2] PROMATRAJ {CIP} kubita {backend.num_qubits}\")"
+    },
+    {
+     "linija": 77,
+     "tekst": "susjedi = {q: set() for q in range(156)}"
+    },
+    {
+     "linija": 78,
+     "tekst": "for a, b in backend.coupling_map.get_edges():"
+    },
+    {
+     "linija": 80,
+     "tekst": "susjedi[a].add(b); susjedi[b].add(a)"
+    },
+    {
+     "linija": 81,
+     "tekst": "svojstva = backend.properties()"
+    },
+    {
+     "linija": 88,
+     "tekst": "centri, grane_stare = stvori_mapu(susjedi, greska)"
+    },
+    {
+     "linija": 102,
+     "tekst": "for b in susjedi[a]:"
+    },
+    {
+     "linija": 126,
+     "tekst": "if CIP != \"ibm_kingston\": _slabi = sorted(range(156), key=lambda q: -greska[q])[:10]"
+    },
+    {
+     "linija": 137,
+     "tekst": "prevedeno = transpile(kolo, backend=backend, optimization_level=2, seed_transpiler=SJEME)"
+    },
+    {
+     "linija": 143,
+     "tekst": "sampler = SamplerV2(mode=backend)"
+    },
+    {
+     "linija": 147,
+     "tekst": "sampler.options.dynamical_decoupling.enable = True"
+    },
+    {
+     "linija": 148,
+     "tekst": "sampler.options.dynamical_decoupling.sequence_type = \"XY4\""
+    },
+    {
+     "linija": 153,
+     "tekst": "_kal_prevedeno = transpile(_kal, backend=backend, optimization_level=2, seed_transpiler=SJEME)"
+    },
+    {
+     "linija": 158,
+     "tekst": "_kal2_prevedeno = transpile(_kal2, backend=backend, optimization_level=2, seed_transpiler=SJEME)"
+    },
+    {
+     "linija": 160,
+     "tekst": "_prevedeno1010 = transpile(_kolo1010, backend=backend, optimization_level=2, seed_transpiler=SJEME)"
+    },
+    {
+     "linija": 259,
+     "tekst": "izvjesti_utf8(\"adi_v141_fez_xy4.json\", {"
+    },
+    {
+     "linija": 260,
+     "tekst": "\"projekat\": \"FULL_ROOT_156_FEZ_XY4\", \"cip\": CIP, \"job_id\": posao.job_id(),"
+    },
+    {
+     "linija": 271,
+     "tekst": "print(\"[11] IZVJESTI adi_v141_fez_xy4.json sačuvan\")"
+    },
+    {
+     "linija": 273,
+     "tekst": "_sha=_hl.sha256(open(\"adi_v141_fez_xy4.json\",\"rb\").read()).hexdigest()"
+    }
+   ],
+   "prvih_10": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     21
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "ime": "V433_FINAL2.py",
+   "linija": 382,
+   "parova": 0,
+   "pogodci": [
+    {
+     "linija": 4,
+     "tekst": "# BLOKATOR 2 - COUPLING_MAP = 0: backend.configuration().coupling_map je zastarjelo / krhko = 0 - sada backend.coupling_map.get_edges() kao u V431_FINAL2 = 1"
+    },
+    {
+     "linija": 15,
+     "tekst": "# - backend.num_qubits except je gutao gresku = 0 - vanjski izvor bio opcionalan = 0"
+    },
+    {
+     "linija": 24,
+     "tekst": "# 1b. backend.num_qubits except SADA STOP, NE FALLBACK = 1"
+    },
+    {
+     "linija": 39,
+     "tekst": "# FINAL ZATVARANJE = 1 - qp_znak alias maknut = 1 - qp_FORM = 0.1 koristi tacku = 1 - FALLBACK_CENTER maknut = 1 - centar samo iz coupling mape, inace STOP = 1"
+    },
+    {
+     "linija": 53,
+     "tekst": "BACKEND_NAME = \"ibm_kingston\""
+    },
+    {
+     "linija": 119,
+     "tekst": "print(\"2b. FALLBACK MAKNUT = 1 - nema N//2 kao zamjene za centar bliskosti = 1 - centar mora doci iz coupling mape, inace STOP = 1\")"
+    },
+    {
+     "linija": 139,
+     "tekst": "print(\"FALLBACK MAKNUT = 1 - centar samo iz coupling mape = 1\")"
+    },
+    {
+     "linija": 163,
+     "tekst": "def izracunaj_centar(backend):"
+    },
+    {
+     "linija": 164,
+     "tekst": "# BFS STABLO IZ V431_FINAL2 = 1 - tezinski graf iz backend.target, ne neutezeni graf iz configuration = 1"
+    },
+    {
+     "linija": 172,
+     "tekst": "num_q = backend.num_qubits"
+    },
+    {
+     "linija": 173,
+     "tekst": "target = backend.target"
+    },
+    {
+     "linija": 174,
+     "tekst": "coupling = backend.coupling_map"
+    },
+    {
+     "linija": 176,
+     "tekst": "print(f\"STOP - VANJSKI IZVOR MORA POSTOJATI - backend.num_qubits/target/coupling_map: {e} - 1\")"
+    },
+    {
+     "linija": 178,
+     "tekst": "zaustavi_ako(num_q != N_QUBITS, f\"START 0: backend ima {num_q} kubita, N_QUBITS je {N_QUBITS} = 0\")"
+    },
+    {
+     "linija": 180,
+     "tekst": "for edge in coupling.get_edges():"
+    },
+    {
+     "linija": 231,
+     "tekst": "print(f\"STOP - CENTAR / BFS STABLO SE NE MOZE IZRACUNATI IZ TARGETA + COUPLING_MAP: {e} - 1\")"
+    },
+    {
+     "linija": 238,
+     "tekst": "backend = service.backend(BACKEND_NAME)"
+    },
+    {
+     "linija": 239,
+     "tekst": "print(f\"Backend: {backend.name}\")"
+    },
+    {
+     "linija": 240,
+     "tekst": "zaustavi_ako(backend.name != BACKEND_NAME, \"MORA BITI ibm_kingston\")"
+    },
+    {
+     "linija": 241,
+     "tekst": "zaustavi_ako(\"sim\" in backend.name.lower(), \"REAL HARDWARE ONLY\")"
+    },
+    {
+     "linija": 243,
+     "tekst": "backend_n = int(backend.num_qubits)"
+    },
+    {
+     "linija": 245,
+     "tekst": "print(f\"STOP - VANJSKI IZVOR MORA POSTOJATI - backend.num_qubits nije citljiv: {e} - 1\")"
+    },
+    {
+     "linija": 247,
+     "tekst": "print(f\"VANJSKI IZVOR = 1 - backend.num_qubits = {backend_n} - N_QUBITS = {N_QUBITS} = 1\")"
+    },
+    {
+     "linija": 248,
+     "tekst": "zaustavi_ako(backend_n != N_QUBITS, f\"START 0: backend ima {backend_n} kubita, N_QUBITS je {N_QUBITS} - N se ne potvrdjuje sam sobom = 0\")"
+    },
+    {
+     "linija": 249,
+     "tekst": "print(\"1i. N_QUBITS dokazan prema backendu = 1 - ne prema samom sebi = 1 - except sada STOP, ne FALLBACK = 1\")"
+    },
+    {
+     "linija": 250,
+     "tekst": "BEST_CENTER, BFS_RED, CONNECTED, CENT, ENTANGLEMENT_PAIRS, QUBIT_LEVELS, MAX_RAZINA = izracunaj_centar(backend)"
+    },
+    {
+     "linija": 261,
+     "tekst": "zaustavi_ako(not CONNECTED, \"FALI: coupling mapa nije povezana\")"
+    },
+    {
+     "linija": 303,
+     "tekst": "pm = generate_preset_pass_manager(backend=backend, optimization_level=3)"
+    },
+    {
+     "linija": 307,
+     "tekst": "from qiskit.transpiler.passes import ALAPSchedulePass, PadDynamicalDecoupling"
+    },
+    {
+     "linija": 310,
+     "tekst": "sched = PassManager([ALAPSchedulePass(backend.instruction_schedule_map()), PadDynamicalDecoupling(backend.instruction_schedule_map(), [XGate(), YGate(), XGate()..."
+    },
+    {
+     "linija": 318,
+     "tekst": "sampler = SamplerV2(mode=backend)"
+    }
+   ],
+   "prvih_10": []
+  }
+ ],
+ "sha256": "d829d25f1c4e2ffac6e08cc2a62edefaee65ac25cde7fe50752981b9eca2b451"
+}
