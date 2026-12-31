@@ -1,0 +1,1255 @@
+{
+ "bez_qp": [
+  "adi_auto_mem.json",
+  "adi_filozofija_mem.json",
+  "adi_filozofija_panini_mem.json",
+  "adi_filozofija_svi_mem.json",
+  "adi_final_405_mem.json",
+  "adi_final_mem.json",
+  "adi_full_root_mem.json",
+  "adi_jezgro_mem.json",
+  "adi_krug_mem.json",
+  "adi_popravak_mem.json",
+  "adi_pravi_ljudi_mem.json",
+  "adi_promatra_mem.json",
+  "adi_superpozicija_mem.json",
+  "adi_v420_mem.json",
+  "adi_veza_mem.json"
+ ],
+ "bez_sha": [
+  "adi_auto_mem.json",
+  "adi_filozofija_mem.json",
+  "adi_filozofija_panini_mem.json",
+  "adi_filozofija_svi_mem.json",
+  "adi_final_405_mem.json",
+  "adi_final_mem.json",
+  "adi_full_root_mem.json",
+  "adi_jezgro_mem.json",
+  "adi_krug_mem.json",
+  "adi_popravak_mem.json",
+  "adi_pravi_ljudi_mem.json",
+  "adi_promatra_mem.json",
+  "adi_superpozicija_mem.json",
+  "adi_v100_xy4.json",
+  "adi_v101_opt1.json",
+  "adi_v103_zakopcano.json",
+  "adi_v107_jedno.json",
+  "adi_v109_dubina.json",
+  "adi_v110_vaga.json",
+  "adi_v112_korekcija.json",
+  "adi_v114_segmenti.json",
+  "adi_v115_ab.json",
+  "adi_v116_potvrda.json",
+  "adi_v121_superpozicija.json",
+  "adi_v141_fez_xy4.json",
+  "adi_v142_kingston_xy4.json",
+  "adi_v143_kingston_xy4.json",
+  "adi_v144_kontrola.json",
+  "adi_v145_kontrola.json",
+  "adi_v146_plitko.json",
+  "adi_v147_plitko.json",
+  "adi_v148_plitko.json",
+  "adi_v149_potvrda.json",
+  "adi_v150_zamrznuto.json",
+  "adi_v151_potvrda.json",
+  "adi_v152_bez32.json",
+  "adi_v153_okreni32.json",
+  "adi_v154_okreni10.json",
+  "adi_v155_okreni10.json",
+  "adi_v155_okreni10_backup.json",
+  "adi_v156_potvrda.json",
+  "adi_v157_okreni14.json",
+  "adi_v159_heron.json",
+  "adi_v159_manifest.json",
+  "adi_v160_dijkstra_trajanje.json",
+  "adi_v160_manifest.json",
+  "adi_v161_bez_145_146.json",
+  "adi_v161_manifest.json",
+  "adi_v162_auto_filter.json",
+  "adi_v162_manifest.json",
+  "adi_v163_fez_auto_filter.json",
+  "adi_v163_manifest.json",
+  "adi_v164_manifest.json",
+  "adi_v164_svi_kubiti.json",
+  "adi_v165_fez_bfs_100k.json",
+  "adi_v165_manifest.json",
+  "adi_v166_kingston_depth.json",
+  "adi_v166_manifest.json",
+  "adi_v167_kingston_ablacija.json",
+  "adi_v167_manifest.json",
+  "adi_v168_kingston_ablacija.json",
+  "adi_v168_manifest.json",
+  "adi_v169_fez_bfs.json",
+  "adi_v169_manifest.json",
+  "adi_v170_fez_bfs_200k.json",
+  "adi_v170_manifest.json",
+  "adi_v171_fez_bfs_balans.json",
+  "adi_v171_manifest.json",
+  "adi_v172_fez_bfs_readout.json",
+  "adi_v172_manifest.json",
+  "adi_v173_fez_bfs_balans2.json",
+  "adi_v173_manifest.json",
+  "adi_v174_fez_bfs_ablacija.json",
+  "adi_v174_manifest.json",
+  "adi_v175_fez_bfs_balans3.json",
+  "adi_v175_manifest.json",
+  "adi_v176_kingston_povratak.json",
+  "adi_v176_manifest.json",
+  "adi_v177_kingston_balans.json",
+  "adi_v177_manifest.json",
+  "adi_v420_mem.json",
+  "adi_v85_20261228_131313.json",
+  "adi_v87_20261228_143145.json",
+  "adi_v92_sve.json",
+  "adi_v93_run.json",
+  "adi_v96_odjek.json",
+  "adi_v97_h.json",
+  "adi_v98_h16.json",
+  "adi_v99_raspodjela.json",
+  "adi_veza_mem.json",
+  "full_root_112_fez_bfs_20261226T101003Z.json",
+  "full_root_112_fez_bfs_20261226T101744Z.json",
+  "full_root_112_fez_bfs_20261226T102431Z.json",
+  "full_root_156_v84_zakopcana_20261228_130105.json",
+  "full_root_156_v84_zakopcana_20261228_133815.json",
+  "full_root_clones_v40_20261227_172056.json",
+  "full_root_clones_v41_20261227_173444.json",
+  "full_root_clones_v42_20261227_182229.json",
+  "full_root_forest_6_v36_20261227_171013.json",
+  "full_root_local_20261226_231524.json",
+  "full_root_lokalni_20261226_221242.json",
+  "full_root_v20_fez_bfs_20000_20261226T095036Z.json",
+  "full_root_v20_fez_bfs_20261226T091551Z.json",
+  "full_root_v46_20261227_183259.json",
+  "full_root_v48_pulse_20261227_185031.json",
+  "full_root_v50_pulse_20261227_190103.json",
+  "full_root_v53_xbasis_20261227_191809.json",
+  "full_root_v55_clean_20261227_192536.json",
+  "full_root_v58_max_20261227_195057.json",
+  "full_root_v59_clean_20261227_195955.json",
+  "full_root_v61_circle_20261227_202120.json",
+  "full_root_v62_kingston_20261227_201222.json",
+  "full_root_v63_a18_20261227_203405.json",
+  "full_root_v64_a18_kingston_20261227_204324.json",
+  "full_root_v65_inverse_20261227_213001.json",
+  "full_root_v66_fission_20261227_214300.json",
+  "full_root_v67_isolate_20261227_215240.json",
+  "full_root_v69_a24_20261227_221231.json",
+  "full_root_v70_a27_20261227_222117.json",
+  "full_root_v71_a30_20261227_223013.json",
+  "full_root_v72_a33_20261227_223824.json",
+  "full_root_v73_a37_20261227_224451.json",
+  "full_root_v74_a42_20261227_225044.json",
+  "full_root_v75_a40_20261227_225602.json",
+  "full_root_v76_single_20261227_230238.json",
+  "full_root_v77_a40_single_20261227_231057.json",
+  "full_root_v78_noh_20261227_232708.json",
+  "full_root_v79_noh8_20261227_233300.json",
+  "full_root_v80_noh16_20261228_082728.json",
+  "full_root_v82_zakopcana_20261228_124311.json",
+  "rezultat_dcp82mu3bgfs73e14ho0.json",
+  "super_full_root_156_fez_bfs_20261226T095938Z.json",
+  "super_full_root_156_fez_bfs_v3_20261226T100425Z.json",
+  "super_full_root_v22_20261226_211436.json",
+  "super_full_root_v23_20261226_214451.json",
+  "super_full_root_v24_20261226_222920.json",
+  "super_full_root_v25_20261226_224105.json",
+  "super_full_root_v28_20261226_225542.json",
+  "super_full_root_v28_20261227_161544.json",
+  "super_full_root_v29_20261226_234155.json",
+  "super_full_root_v30_20261227_094040.json",
+  "super_full_root_v31_20261227_155219.json",
+  "super_full_root_v32_20261227_164625.json",
+  "super_full_root_v33_20261227_165351.json",
+  "super_full_root_v35_20261227_165958.json",
+  "trampolina_418_ibm_fez.json",
+  "trampolina_418_ibm_kingston.json"
+ ],
+ "fali_jos": [],
+ "json_fajlova": 211,
+ "losi": [
+  "FULL_ROOT_MASTER_ARHIVA_20261226_194635.json",
+  "full_root_144_fez_bfs_penalty_v2_20261226_162638.json",
+  "full_root_144_fez_bfs_penalty_v3_20261226_163953.json",
+  "full_root_144_fez_bfs_penalty_v4_20261226_164517.json",
+  "full_root_156_scale_v1_20261226_171318.json",
+  "full_root_156_scale_v2_20261226_171846.json",
+  "full_root_156_scale_v3_20261226_173414.json",
+  "super_full_root_156_v5_20261226_175748.json",
+  "super_full_root_156_v6_20261226_180626.json",
+  "super_full_root_v11_20261226_190214.json",
+  "super_full_root_v12_20261226_190828.json",
+  "super_full_root_v13_20261226_191516.json",
+  "super_full_root_v14_20261226_192250.json",
+  "super_full_root_v15_20261226_192903.json",
+  "super_full_root_v16_20261226_193537.json",
+  "super_full_root_v18_20261226_194454.json",
+  "super_full_root_v19_20261226_203437.json",
+  "super_full_root_v21_20261226_205408.json",
+  "super_full_root_v7_20261226_181535.json",
+  "super_full_root_v8_20261226_182346.json",
+  "super_full_root_v8_20261226_182701.json",
+  "super_full_root_v8_20261226_183308.json",
+  "super_full_root_v9_20261226_184714.json"
+ ],
+ "qp": 1,
+ "rezultati": [
+  {
+   "ime": "FULL_ROOT_MASTER_ARHIVA_20261226_194635.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "adi_auto_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_filozofija_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_filozofija_panini_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_filozofija_svi_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_final_405_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_final_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_full_root_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_hw_v4_418.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "adi_jezgro_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_krug_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_popravak_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_pravi_ljudi_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_promatra_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_superpozicija_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v100_xy4.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v101_opt1.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v103_zakopcano.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v107_jedno.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v109_dubina.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v110_vaga.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v112_korekcija.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v114_segmenti.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v115_ab.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v116_potvrda.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v121_superpozicija.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v141_fez_xy4.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v142_kingston_xy4.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v143_kingston_xy4.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v144_kontrola.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v145_kontrola.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v146_plitko.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v147_plitko.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v148_plitko.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v149_potvrda.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v150_zamrznuto.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v151_potvrda.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v152_bez32.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v153_okreni32.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v154_okreni10.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v155_okreni10.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v155_okreni10_backup.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v156_potvrda.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v157_okreni14.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v159_heron.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v159_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v160_dijkstra_trajanje.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v160_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v161_bez_145_146.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v161_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v162_auto_filter.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v162_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v163_fez_auto_filter.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v163_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v164_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v164_svi_kubiti.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v165_fez_bfs_100k.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v165_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v166_kingston_depth.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v166_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v167_kingston_ablacija.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v167_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v168_kingston_ablacija.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v168_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v169_fez_bfs.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v169_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v170_fez_bfs_200k.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v170_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v171_fez_bfs_balans.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v171_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v172_fez_bfs_readout.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v172_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v173_fez_bfs_balans2.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v173_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v174_fez_bfs_ablacija.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v174_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v175_fez_bfs_balans3.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v175_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v176_kingston_povratak.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v176_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v177_kingston_balans.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v177_manifest.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v420_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v85_20261228_131313.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v87_20261228_143145.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v92_sve.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v93_run.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v96_odjek.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v97_h.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v98_h16.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_v99_raspodjela.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "adi_veza_mem.json",
+   "qp": "nema",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "aditiv_dodaj.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "biologija_dnk.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "bozoni_sile.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "cijena_ru.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "crne_rupe.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "dnk_kod.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "energija_veze.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "entropija.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "evolucija_covjeka.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "full_root_112_fez_bfs_20261226T101003Z.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_112_fez_bfs_20261226T101744Z.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_112_fez_bfs_20261226T102431Z.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_144_fez_bfs_penalty_v2_20261226_162638.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "full_root_144_fez_bfs_penalty_v3_20261226_163953.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "full_root_144_fez_bfs_penalty_v4_20261226_164517.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "full_root_156_scale_v1_20261226_171318.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "full_root_156_scale_v2_20261226_171846.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "full_root_156_scale_v3_20261226_173414.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "full_root_156_v84_zakopcana_20261228_130105.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_156_v84_zakopcana_20261228_133815.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_clones_v40_20261227_172056.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_clones_v41_20261227_173444.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_clones_v42_20261227_182229.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_forest_6_v36_20261227_171013.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_local_20261226_231524.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_lokalni_20261226_221242.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v20_fez_bfs_20000_20261226T095036Z.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v20_fez_bfs_20261226T091551Z.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v46_20261227_183259.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v48_pulse_20261227_185031.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v50_pulse_20261227_190103.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v53_xbasis_20261227_191809.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v55_clean_20261227_192536.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v58_max_20261227_195057.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v59_clean_20261227_195955.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v61_circle_20261227_202120.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v62_kingston_20261227_201222.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v63_a18_20261227_203405.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v64_a18_kingston_20261227_204324.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v65_inverse_20261227_213001.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v66_fission_20261227_214300.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v67_isolate_20261227_215240.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v69_a24_20261227_221231.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v70_a27_20261227_222117.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v71_a30_20261227_223013.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v72_a33_20261227_223824.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v73_a37_20261227_224451.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v74_a42_20261227_225044.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v75_a40_20261227_225602.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v76_single_20261227_230238.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v77_a40_single_20261227_231057.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v78_noh_20261227_232708.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v79_noh8_20261227_233300.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v80_noh16_20261228_082728.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "full_root_v82_zakopcana_20261228_124311.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "izotopi_raspad.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "kalibracija_svjeza.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "kola_balans_78.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "kola_balans_list.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "kola_svjeza.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "kvantno_kapije.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "kvarkovi_antimaterija.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "lanac_raspada.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "lanci_235_232.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "lijek_131.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "ljuske_orbitale.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "masa_defekt.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "molekula_lijek.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "oksidacija_veze.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "periodni_sistem.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "plan_ab.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "relativnost_gama.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "rezultat_dcp82mu3bgfs73e14ho0.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "skala_brzine.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "skala_duzine.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "skala_mase_energije.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "skala_pritiska_gustine.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "skala_temperature.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "skala_vremena.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "stablo_78.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "stablo_svjeze.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "standardni_model.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "stanja_118.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "super_full_root_156_fez_bfs_20261226T095938Z.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_156_fez_bfs_v3_20261226T100425Z.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_156_v5_20261226_175748.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_156_v6_20261226_180626.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v11_20261226_190214.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v12_20261226_190828.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v13_20261226_191516.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v14_20261226_192250.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v15_20261226_192903.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v16_20261226_193537.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v18_20261226_194454.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v19_20261226_203437.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v21_20261226_205408.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v22_20261226_211436.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v23_20261226_214451.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v24_20261226_222920.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v25_20261226_224105.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v28_20261226_225542.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v28_20261227_161544.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v29_20261226_234155.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v30_20261227_094040.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v31_20261227_155219.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v32_20261227_164625.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v33_20261227_165351.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v35_20261227_165958.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "super_full_root_v7_20261226_181535.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v8_20261226_182346.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v8_20261226_182701.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v8_20261226_183308.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "super_full_root_v9_20261226_184714.json",
+   "qp": "1",
+   "sha": "sha256 NE VALJA"
+  },
+  {
+   "ime": "tamna_materija.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "trampolina_418_ibm_fez.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "trampolina_418_ibm_kingston.json",
+   "qp": "1",
+   "sha": "nema sha256"
+  },
+  {
+   "ime": "veliki_prasak.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "zivot_zemlje.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  },
+  {
+   "ime": "zivot_zvijezde.json",
+   "qp": "1",
+   "sha": "sha256 OK"
+  }
+ ],
+ "sha256": "dade62737498126bfdf7598aff85f1b7c173e56a9f9c04f6568f9144c91c8cb1",
+ "sha256_ok": 41
+}

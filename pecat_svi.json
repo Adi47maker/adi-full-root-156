@@ -1,0 +1,3907 @@
+{
+ "brojanje": {
+  "adi": 3,
+  "adi_v": 150,
+  "full_root": 122,
+  "mem": 15,
+  "segment": 290,
+  "super_full_root": 65
+ },
+ "fajlova": 645,
+ "fajlovi": [
+  {
+   "ime": "1_zdravlje_kubita.py",
+   "sha256_fajla": "5b258f9fc9f3559c919237a31c821ccc96e632c8399eabc66007d9f82a967ab2",
+   "velicina": 1650,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "2_adi_manifest.py",
+   "sha256_fajla": "08fb050ed3cdad6785671effa7485b2375c39060acea2ed486e53677cde24033",
+   "velicina": 1549,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "3_qec_repetition_3q.py",
+   "sha256_fajla": "60316b2f8978f7fc95f6517528abb93cd800ded3f214b2128dbec7ed810be700",
+   "velicina": 861,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "4_mapa_156_html.py",
+   "sha256_fajla": "98f9bf4632d88e4f3adb79e5fa653ac9aa5ee12323991b30794bd46d482115d7",
+   "velicina": 1621,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "5_closed_loop_vaga.py",
+   "sha256_fajla": "e9d79763c841c748687b9de1ea21a0385f1c7673914042865c8ce34fa0aa9603",
+   "velicina": 981,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ALGORITAM_ADI_qp_FACEBOOK.py",
+   "sha256_fajla": "252e6f6a01f90613d8adc7ab0a1606197c30611f24660791f90cba0f0bc3789e",
+   "velicina": 3243,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ALGORITAM_ADI_qp_FINAL.py",
+   "sha256_fajla": "b6b5defbf1bd085f2595f11b18aaa58f718a770f134583a17a529e120397e27e",
+   "velicina": 3119,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ALGORITAM_ADI_qp_INSTAGRAM.py",
+   "sha256_fajla": "80b0ec0247bcd5750db677d88007918fcf3e234e0ab820ea3ee65d13f7ada8c1",
+   "velicina": 3343,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ALGORITAM_ADI_qp_SUOCI.py",
+   "sha256_fajla": "d0e3f0f9cfa03003c329d2a734eb583175b269430cbb3de5022a90c7b6d98458",
+   "velicina": 6788,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ALGORITAM_ADI_qp_THREADS.py",
+   "sha256_fajla": "ca3d2856c15945743d0ff1d6291f99fd071aa0b8472cc68532a3f7c37d9c2196",
+   "velicina": 3176,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ALGORITAM_ADI_qp_X.py",
+   "sha256_fajla": "d70d62fbe00bdf82cd5387cd3196fbeff31c430429e2714ee24066d0ffa38e4c",
+   "velicina": 3312,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Aa.py",
+   "sha256_fajla": "c5b6d6a9168b2863da36008647a7fe7ac64e57a1c65e19967ed427b68a5ab23c",
+   "velicina": 944,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ab.py",
+   "sha256_fajla": "07c59602a62f76de9feeef4379ea4174f08661048ad9d74cfa14ebed74aabcfe",
+   "velicina": 14939,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ac.py",
+   "sha256_fajla": "b31664b4b79ba0c5eea03270f48bdb7eaed4bf82d600ff8bec0c4326d01b11ca",
+   "velicina": 14904,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Adi_V84.py",
+   "sha256_fajla": "5454de14d3ef38f4d1ff4bbcdd6a36c2adffebb50d208221b1a287f01c25f4b9",
+   "velicina": 10791,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Adi_V85.py",
+   "sha256_fajla": "1b1b90bebe2bd55185962a7989b6715a7be47044b393e5862c006342b3e8f6de",
+   "velicina": 10498,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Adi_V86.py",
+   "sha256_fajla": "9e02d68605e0d1d8d399efddf96cc8211ce16a334587d49d838553a311910b55",
+   "velicina": 11088,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Adi_V87.py",
+   "sha256_fajla": "1b71c56d3a5a80b7cf8827a2ccdc147229bcb349aab350ce40afe4fb40984c31",
+   "velicina": 11048,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Adi_V93_Run.py",
+   "sha256_fajla": "43462ce9cb638b3ecd6751462c584cf751207b39d54d6e4eaa28ee5ff3fbe879",
+   "velicina": 4041,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Adi_V95_Rezultat.py",
+   "sha256_fajla": "270c510125c591bed7fc5101a66c202fe61df896f2af1e9b33ab283563f1ebc0",
+   "velicina": 3169,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ae.py",
+   "sha256_fajla": "18b6f49c4762141404f5805fe4330f51bdea75a7fd51cf0b0d82cb76cca50a5e",
+   "velicina": 16851,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Af.py",
+   "sha256_fajla": "94323e79d6f032af65c9504c58bd2c66cddf07d6cc03dd91caddb7cd497b4177",
+   "velicina": 17561,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ag.py",
+   "sha256_fajla": "976edeeb52594447d14b77e541a7a36bb562e05a860964caafcfe9cdbef6ebbb",
+   "velicina": 17762,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ah.py",
+   "sha256_fajla": "3ec43f18a6195dc01f8278853264821568596edd5442c95dd0de0c8f86765613",
+   "velicina": 16063,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Aj.py",
+   "sha256_fajla": "c07b336536282229b9c8e76cdc4191d0f62b0d2a77356cd2e27de00143eb9ebd",
+   "velicina": 16705,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Al.py",
+   "sha256_fajla": "eb277d0f77e69f78a6ba865f6f3859dcee6ed98503b190092fdfd4b8c154aab3",
+   "velicina": 17203,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "An.py",
+   "sha256_fajla": "11063e30e17e6c5105beb6dd04bfdb4ed23328a85833cad58f234ff81526b4ef",
+   "velicina": 17870,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ao.py",
+   "sha256_fajla": "6bdd1dd9e88fabba0fcdcdebf2d5256890cf2698f6743a24c02fcba091b685e4",
+   "velicina": 18155,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ap.py",
+   "sha256_fajla": "c56ffe968f235453aa91cdcf2b35289613d57f924adfd1c5513e9df6baecdeaf",
+   "velicina": 18395,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ar.py",
+   "sha256_fajla": "7f4582d8e9aa31ee6804137023a8e931faeead9ec4b27d94145ac2ff52cdcb75",
+   "velicina": 18650,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Bb.py",
+   "sha256_fajla": "d7410beade3340ca231137d520d704715f4e75815d05836cd1b3a250df9cf1d9",
+   "velicina": 1078,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Cc.py",
+   "sha256_fajla": "29682f05139a05528eedadd621ee62e0f432283a823edc02c9910e4683319ffb",
+   "velicina": 1406,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Dd.py",
+   "sha256_fajla": "75489064d258dbebc41e8cfb3fdbd0cf64b30aa8debc11d5da68a1b4a719d1a8",
+   "velicina": 1732,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ee.py",
+   "sha256_fajla": "371a3c030df1b6a4a116f4048cb775c460c9ca6aac2ff0be36218ba1a4283b14",
+   "velicina": 1154,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "FULL_ROOT_MASTER_ARHIVA_20261226_194635.json",
+   "sha256_fajla": "18bffc34c729cc46db1d9d1208789b77c120d9c154339f6ec75ce04ccd4a0ad8",
+   "velicina": 8858,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Ff.py",
+   "sha256_fajla": "70cde4c86282152c97508054a4d30f78baffadadd21259e2d6a693f61fa1df24",
+   "velicina": 936,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Full_Root_Bfs_Penalty_V2_vaga.py",
+   "sha256_fajla": "f34502ce8d829ed256eb61c80180cdacf814fd675fdea35945b48d5aa5f29530",
+   "velicina": 8371,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "GHZ155_FEZ.py",
+   "sha256_fajla": "9c0e51140a7b9e6240cc7b36949e8aaec24182571cded722fa45b5c14250608a",
+   "velicina": 5529,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "GHZ155_POREDJENJE.py",
+   "sha256_fajla": "288028a6a11ba277c99f7853803c292efcfe1bbc7e9289364f9d299cab484064",
+   "velicina": 2684,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "GHZ156.py",
+   "sha256_fajla": "c4c93e4f1132e0bc45f804ef7a736f8acc7d86de972e1112febafc35d95fc91f",
+   "velicina": 2532,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "GHZ156_V2.py",
+   "sha256_fajla": "2fd71cc7e7385dc5ac77af880df294e9f069f26d50d6619ea2578e2673f7b11c",
+   "velicina": 3122,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "GHZ156_V3_FULL_ROOT.py",
+   "sha256_fajla": "18709b204ba3aba53121978c9a3c040f2f87356853a1d94a294f528ffe881378",
+   "velicina": 2423,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "GHZ156_V4_FULL_ROOT.py",
+   "sha256_fajla": "d3bc84e65172a1e920d8bd3c54a3d112a80464be679c91d86d987fb6216c5264",
+   "velicina": 2600,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "GHZ156_V5_FULL_ROOT.py",
+   "sha256_fajla": "8ee9733f98940afd65182d62f49a75ab8c8f84f9f20dd7e78a5cdbb8a2130661",
+   "velicina": 6163,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "GHZ156_V6_LOCAL.py",
+   "sha256_fajla": "3265eb9c8cc84f0543cd5daade1e5f6a1cb4130362c02160bba2c53d59fc84a8",
+   "velicina": 6624,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "H.py",
+   "sha256_fajla": "7ced660f845e62ce7f0d625a233e3a24e5074b4ef3110a83c6c69b30508977ab",
+   "velicina": 285,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "I.py",
+   "sha256_fajla": "6be0044312776538f4edbbd22a949fe0e8844667ec2904f05750a18bab5433c4",
+   "velicina": 344,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "JA_JESAM_KOMANDA.py",
+   "sha256_fajla": "f91c1265d040dca1d8af045bd0b84e9e91ab9a95f911168ec824232b8939df38",
+   "velicina": 1327,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "L.py",
+   "sha256_fajla": "11337c84b0781edd358120fa2eff0dfb33326b0b2410b1b2dd546666c40ae4f5",
+   "velicina": 1325,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "M.py",
+   "sha256_fajla": "1b6961d80c1d4dd241c46fe53d817330112104d9ff37860bc40b002e8a691d5b",
+   "velicina": 1479,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "MASTER.py",
+   "sha256_fajla": "5e485be1ae425bb111830109cb09b62dea1b7e682fb392fb9ed83a520cbb3392",
+   "velicina": 3052,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "MASTER_V3.py",
+   "sha256_fajla": "a35f6833fa92f9651ddfa2669758e3d2d56c89ac5ac5d3d54caa9b6c48279c53",
+   "velicina": 3527,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "MASTER_V4.py",
+   "sha256_fajla": "10d8e06dba70fe8c60e78f70d489ce985b9f48ea2fe22732ed2e5e2bde78a956",
+   "velicina": 4471,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "NAOPAKO.py",
+   "sha256_fajla": "d4ba8a71deda9d148f0902b00f12f7779992894502cdd68a2457b908a777d345",
+   "velicina": 1608,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "NAOPAKO_V3.py",
+   "sha256_fajla": "2e9e8e7151823a84256b76813b42f1be78c939149f64c64727cbbe486f6a8f35",
+   "velicina": 442,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "PROOF_V438.py",
+   "sha256_fajla": "48231cd05f59064ef8f11e220a8a0bb9708a8f42ff7e0889c4df3a0ddbbc0796",
+   "velicina": 2487,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "PROVJERA_CIPOVA.py",
+   "sha256_fajla": "517abf75ec8db1ccb22cb991ac32ce7be1b668e02b2ad579cae31c4a73dc0f7c",
+   "velicina": 1581,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "Pokretanje-adi.py-skripte.py",
+   "sha256_fajla": "4a28c0ef4c5a5465eda37adda04e2e5305f3204d3e5ffb7645dbd32364acc2e0",
+   "velicina": 7632,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "S.py",
+   "sha256_fajla": "5fb52c05c0c097b33682cd7ae20a36bf9477a30149417da0554cc4da85efd7a1",
+   "velicina": 1953,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "T.py",
+   "sha256_fajla": "9eac6c7131f2e871885b419797d13a593d9543ba4d74f3bb3251cacae35fbb86",
+   "velicina": 2830,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V408_JA_JESAM_FILOZOFIJA.py",
+   "sha256_fajla": "03aec98f2d9b825d4c1ac2280c683e54e19b467bdad627a9ce06519174046a54",
+   "velicina": 4349,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V409_JA_JESAM_FILOZOFIJA_SVI.py",
+   "sha256_fajla": "f64ea6b1ed5eb7d493d6984de628e5020129e2c65483a7ba30cae6b1f93e7e0e",
+   "velicina": 8619,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V412_JEZGRO_FULL_ROOT_01_10.py",
+   "sha256_fajla": "756d8bdac2afe249e9d7d157650b6c2f9fd585c661ea93fc2f94cc53ea50ed12",
+   "velicina": 2766,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V414_FAST_OFFLINE_TEST_FULL_ROOT_01_10.py",
+   "sha256_fajla": "c7b67d557a215109e5a9727d1097b35b7aacb0ec181a5a67dd1d9fed4d24b4bd",
+   "velicina": 3594,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V420_SVE_100.py",
+   "sha256_fajla": "17de502431367fa2136647b1693f0c2abf057198b7aa2a79370aa340d72c7d56",
+   "velicina": 15622,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V421_JA_JESAM_Iqpsissimus.py",
+   "sha256_fajla": "1336574bd39c34f92206e0d23052c207b2e9889c5ca4a1f6aae50db2a078e489",
+   "velicina": 1064,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V422_FULL_ROOT_SVE_SEGMENTI.py",
+   "sha256_fajla": "8a550f1904dc723453a46787ba8b6e114ba312ebebfe6b065727ebfcbc89f6ed",
+   "velicina": 1350,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V423_JUNG_Iqpsissimus.py",
+   "sha256_fajla": "24a60f77ca725cf4dafca36b4eacbc9834c5bee53f8123b775cc22f903706f01",
+   "velicina": 1297,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V424_FIX2_GHZ_156.py",
+   "sha256_fajla": "c642dfefe61d12d226a9fe1d2ea66362533e4c478aa45ab488114f863f542df3",
+   "velicina": 8187,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V424_GHZ_156_KOMPLET_FIX.py",
+   "sha256_fajla": "98e878605fae1eafe5656ea0c9bbfd2bc8ce54b1b265d70617c33871bbf59403",
+   "velicina": 8906,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V425_LAGANO_146.py",
+   "sha256_fajla": "d018bf7ad1e9c9521fcd03fc1f6f92b172b74d97c249653719c7b9653e14a4b8",
+   "velicina": 3153,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V426_156_PUNIH_100.py",
+   "sha256_fajla": "72f2cb39ba6bc98cca97cdcd5405cb4e64232365c935c3df3bb2f1b1541b7a95",
+   "velicina": 9493,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V427_IBM_156_100.py",
+   "sha256_fajla": "7d78e33d292c7110e5270c24f66cc27990dba00ab579d54f0695d80369a0045f",
+   "velicina": 9908,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V428_IBM_156_100_FIX.py",
+   "sha256_fajla": "58995c5a9ab2a55849210a312bcd58f15b53420d72cfb0c934540900846ae08e",
+   "velicina": 11175,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V429_FULL_ROOT_100.py",
+   "sha256_fajla": "81a828ba1a1539506d3089e996b98cfdc56703cef57d15f8f3f4793d129e7f3c",
+   "velicina": 13119,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V430_FULL_ROOT_100_FIX_CHANNEL.py",
+   "sha256_fajla": "947d9fb987e2d30053c5967b8246b7d143265032fa09839b488b63be17ba87c2",
+   "velicina": 13146,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V431-FINAL.py",
+   "sha256_fajla": "d6ae1540b38153b7e8a4c88c324a0529f9a8daf38a48098f9e0ff611908cc202",
+   "velicina": 23367,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V431.py",
+   "sha256_fajla": "ed4fc2aa14373cf23a7974fda7364f353fa7b8e0d8e5e2d6c7ceaae2a1e89f94",
+   "velicina": 16497,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V431_FINAL2.py",
+   "sha256_fajla": "40c8afac84b243e4c5414a98cdc6489d86e503418554fe827b15454209d4f0cf",
+   "velicina": 24725,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V432_OKO.py",
+   "sha256_fajla": "6a0e938a3107eab1fe77cbce151fa8d14d6fbd0038fd82bdc56a772f17fde629",
+   "velicina": 17018,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433.py",
+   "sha256_fajla": "6cc98f8f8cf70f10db755162ebd7569ff0f778ebf7f73eb2e17f1132578ddd27",
+   "velicina": 19446,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FINAL2.py",
+   "sha256_fajla": "745536ce2020f5ba80056fd43f29d741e524a1e47965a03a00a34d8e3d7de805",
+   "velicina": 22825,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FINAL.py",
+   "sha256_fajla": "17edafd7959df17e9f2ca988dfc14ec0540fa4c33f9d8e79c52094e561c2068d",
+   "velicina": 17235,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX.py",
+   "sha256_fajla": "f0482767c4c51d49c3dd9e0f4f8b649f5ed459558432e0ad69763425ec5e0ca8",
+   "velicina": 10590,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX10.py",
+   "sha256_fajla": "21d6c324bbe5251c0e5b762d09ca907d3cc7f7e23587e92430d192468e2e56c7",
+   "velicina": 12177,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX11.py",
+   "sha256_fajla": "393220736239fe3cbba37a8f28645d828d04e9e5c943964fcbfed6454f1293ff",
+   "velicina": 12545,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX12.py",
+   "sha256_fajla": "e3da61f92590111ac34642993480c4dd0b417d02601b54a6f4f5a3a29ff297b4",
+   "velicina": 14224,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX13.py",
+   "sha256_fajla": "5fdc90c131f7c365b962a13e7967307f6a3c87ad29a371324c35fd73ab1df98f",
+   "velicina": 13757,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX14.py",
+   "sha256_fajla": "0f68ea1f77958d4986c23cd7c2c1ffb5db24a56df6a8e7d9d2abd887ab0f18d2",
+   "velicina": 16799,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX15.py",
+   "sha256_fajla": "04107fa3097e15a1506560270f4b10b8322736707ef695e400a71d1a8540c438",
+   "velicina": 16861,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX2.py",
+   "sha256_fajla": "4b5ef74d08497447be5059d4487f40f0aa1866c9033a5cefdff5728be941b8c4",
+   "velicina": 9737,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX3.py",
+   "sha256_fajla": "d775d7fe4894e5753c7ab732d32f38aab39a3abb726fd86c0a1fb0a1e1a0d1a3",
+   "velicina": 10050,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX4.py",
+   "sha256_fajla": "ce3af60a487c6a4cad635018fc0a6ec8a647f45580d994571f51c870fc14b2f3",
+   "velicina": 10286,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX5.py",
+   "sha256_fajla": "4a0da259e0fc61213e022cabc0761c9b962e2db9e8529195dcde531a573def43",
+   "velicina": 10866,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX6.py",
+   "sha256_fajla": "000a3fd2646116d18122491067bb9cb0794aae9b8aac590213d7e14e966c21eb",
+   "velicina": 10689,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX7.py",
+   "sha256_fajla": "124265d7ff3e870dec68617f7ae3af3e7c54f073a1af13bdf69bde062ced826b",
+   "velicina": 11263,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX8.py",
+   "sha256_fajla": "15ea188e0ec7fca5fd9aad07405a135052b1ddbeac3dbfdbb8acecbfb21c6cb1",
+   "velicina": 11232,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_FIX9.py",
+   "sha256_fajla": "8451193dc7b5347a2034fb01ca54eed66643a98c499785ea1f1c261e069026ae",
+   "velicina": 11823,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_FULL_ROOT_10_10.py",
+   "sha256_fajla": "25bbf1f12205e2a94f060530e026edcb28568fcf7579c0d7193112e3ce3afc27",
+   "velicina": 6170,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_NADOGRADENO.py",
+   "sha256_fajla": "448c7ec3c13c77a75bb34ebbad547ab493e835ce9fd792f0b94e2427bb14e316",
+   "velicina": 3362,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_NADOGRADENO2.py",
+   "sha256_fajla": "d4474e70537db4eddaadccdaebdc4833d35077ad969c5ead05bfd581ac8f3f4b",
+   "velicina": 7078,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V433_NADOGRADENO2_FULL.py",
+   "sha256_fajla": "a1618377175466da5648449753081799e194bc6df6dd1a16e6b8114f344ef7c4",
+   "velicina": 8155,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V434_FINAL_IBM156.py",
+   "sha256_fajla": "416fccbddd6f75e59f2d84f4526f8f325ab3ad767acb810ca3054af22a2acd51",
+   "velicina": 21237,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V435_FINAL_IBM156.py",
+   "sha256_fajla": "c54d5420303b3314da25235ec87f15b736a2907377272bae932a8e22a1cbe2a6",
+   "velicina": 24083,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V436_VAGA.py",
+   "sha256_fajla": "9c2fa8d43e9989568f28d1d323edbdf5233dca9afe1832c6bcd116a21a6c34d5",
+   "velicina": 25282,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V437_VAGA.py",
+   "sha256_fajla": "f00f22a5d2c6e6cb1a6c9415c430f5bcc342f50b98a69124d892eadb53e155d0",
+   "velicina": 26009,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "V438_VAGA.py",
+   "sha256_fajla": "78e2f6e027a9f7125cfece6b6f665a68e6b9b1c5686c23cf24227b40d954db60",
+   "velicina": 26556,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "W.py",
+   "sha256_fajla": "4b2b21cbf9f830733f672d733af214bbcfbee4f094c249e64cf67e70f66c81b7",
+   "velicina": 843,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "X.py",
+   "sha256_fajla": "c7a61dca0c6cd40577bc58d3864f7c2476b651c5201c3c126a7fa3346d85e701",
+   "velicina": 977,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "adi_auto_mem.json",
+   "sha256_fajla": "282ceb792519bc8ef5befe24ea64eb22d56cf7b6cb28cba4bcb3e74712fb2825",
+   "velicina": 320,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_filozofija_mem.json",
+   "sha256_fajla": "2a6853e93d84a62183f974fb002fe9c246d2cc52806f4afbd096625fd09b3596",
+   "velicina": 218,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_filozofija_panini_mem.json",
+   "sha256_fajla": "074cd727c5a1c657619f0c3bb1c5040f72814a1b0e3c84a1534a8d22598ef175",
+   "velicina": 218,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_filozofija_svi_mem.json",
+   "sha256_fajla": "546fc06e3d400dcd479795fd086b1dc2eab52854f14bb417312aa57f303bc65c",
+   "velicina": 178,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_final_405_mem.json",
+   "sha256_fajla": "399cdff6050f3878b2d1aeb149ec87c9ebbde6c4fe55f377fcaa681021171213",
+   "velicina": 909,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_final_mem.json",
+   "sha256_fajla": "5846adf4fc73ee9b1a23b2f819f117411216a095fecf4c7483820fb90f6ebd28",
+   "velicina": 4868,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_full_root_mem.json",
+   "sha256_fajla": "e4232682010f0e0283ab786ed53d43c352dae1b6f99c9dcb3f7648b6a7233f36",
+   "velicina": 690,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_hw_v4_418.json",
+   "sha256_fajla": "23a2fb164845783783ee40aefcf3c8450d441e7d6c1c64c9b4dcc669dd710e2c",
+   "velicina": 7617,
+   "vrsta": "adi"
+  },
+  {
+   "ime": "adi_hw_v4_418.py",
+   "sha256_fajla": "b93e5be1152e6d65fab4bb7104a169c2f34322fe769d68148d4e5abe194a3411",
+   "velicina": 7077,
+   "vrsta": "adi"
+  },
+  {
+   "ime": "adi_jezgro_mem.json",
+   "sha256_fajla": "bcacd4627e354bc8380316e7b526aad21e5c27707be3145304d8679c992a0526",
+   "velicina": 236,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_krug_mem.json",
+   "sha256_fajla": "5500798855d5e729ec4eae6ab46a08cb29a736986759e4b27c15e8979787a610",
+   "velicina": 2437,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_popravak_mem.json",
+   "sha256_fajla": "6b9ef7955a755e0f5df2eed1024b29c17d524a8133f5510535c5b495a16be185",
+   "velicina": 2389,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_pravi_ljudi_mem.json",
+   "sha256_fajla": "cb4245d9eb2d95447e465eeb4179e64e4e0db3c76cf3b656e8efce32a1b4c116",
+   "velicina": 2668,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_promatra_mem.json",
+   "sha256_fajla": "788aa7cf2f0157998fe081152bbf2d7941248bacc5f4a6d9b1b8c95ffc9ebdb9",
+   "velicina": 437,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_promatraj.py",
+   "sha256_fajla": "9abaf0b4ccfbd65ceb83b78adeb2daa6f16fe1dc578fc6e24809b2bba533d2a0",
+   "velicina": 290,
+   "vrsta": "adi"
+  },
+  {
+   "ime": "adi_superpozicija_mem.json",
+   "sha256_fajla": "85476efe64490224726012532e9e0e4da17f9b8748d7c6df14eadfd79f247e4f",
+   "velicina": 828,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_v100_xy4.json",
+   "sha256_fajla": "bc9f4d1851f6c35f9150c071e89860e518040bf9911f47d83b887ece6d03b75b",
+   "velicina": 3571,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v100_xy4.py",
+   "sha256_fajla": "0948facb1e75c3a5ee43135a28ecb09de1ab6573c12bc1ad95e4ae43c27c1855",
+   "velicina": 4626,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v101_opt1.json",
+   "sha256_fajla": "10d27ff1848fe8eaccc718e2aee80f3657a3546eaa1f18880f291866e61f3e77",
+   "velicina": 3588,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v101_opt1.py",
+   "sha256_fajla": "2a17cbed7de404dd74b5944f23db427310d2f1c97ed29fc4b357c23dfe8f8999",
+   "velicina": 4511,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v103_zakopcano.json",
+   "sha256_fajla": "da4b323200f1cd15457bfd9de23c87b80fdc63c9973561f304be71e608c06b06",
+   "velicina": 4291,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v103_zakopcano.py",
+   "sha256_fajla": "5c3030a5aecfec9bf561cc9cd2b80fa1dfa6e0c1e56f89e30837162b7aec0441",
+   "velicina": 5103,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v107_jedno.json",
+   "sha256_fajla": "dda04d07ac0a89c51b92af584a1b1744a6b4972cee377c872e0dc97f054dfe7a",
+   "velicina": 8738,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v107_jedno.py",
+   "sha256_fajla": "81750f9600a31d051bc7219bdb40df910d7d5ee0e2e9de0a9d4f03668c6f6010",
+   "velicina": 6315,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v109_dubina.json",
+   "sha256_fajla": "19141c6c340e1f101f6b3585c26b9eda19dccf89bdd90fce8089063755a07203",
+   "velicina": 8630,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v109_dubina.py",
+   "sha256_fajla": "8d2a723ae51d151daa1abfdf805e19197c2e3cbefd56ab57a657f477dae11d5f",
+   "velicina": 6905,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v110_vaga.json",
+   "sha256_fajla": "65134efa6cbfe0d26fa71a3c6dc3d0ec4915f7df849b7e85eadbaa841cd37627",
+   "velicina": 8236,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v110_vaga.py",
+   "sha256_fajla": "540e8f7a3ccfadd16cb10a52251d55438d3f6d2be739c3796ee06991769d51d6",
+   "velicina": 8038,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v112_korekcija.json",
+   "sha256_fajla": "9ae56b566233f616f87a3bf225dbe53274c0638665032bfc90dc06ce2f4603dc",
+   "velicina": 8289,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v112_korekcija.py",
+   "sha256_fajla": "65f5654924b2aa818b5da83f4bb27ac443b811dbb4fb5a60a7bc46ebbb45f24d",
+   "velicina": 10090,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v114_segmenti.json",
+   "sha256_fajla": "286fa6a9fc140fa4f48f1cafc87af5dfd0c90fc3b9bcd99ca1b4b999a0179e95",
+   "velicina": 8257,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v114_segmenti.py",
+   "sha256_fajla": "59e057c110bfaec3b7132586d902cbeac1f45637502c8cf545af8f66198a8e24",
+   "velicina": 11136,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v115_ab.json",
+   "sha256_fajla": "a20ee47be4d80304eb753a1c98333bf5ee178e67edfb65b3f4e6f5ea7672a3fc",
+   "velicina": 8309,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v115_ab.py",
+   "sha256_fajla": "81b7e4e6de93cc5f208571984838cf8fda49097c33192f7d6c8e4598ee8e5103",
+   "velicina": 12117,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v116_potvrda.json",
+   "sha256_fajla": "6bee42921631f224f10d8ebb708ec2162400505c21a075ecbbe64dd9529cf530",
+   "velicina": 8355,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v116_potvrda.py",
+   "sha256_fajla": "07f0a3b03dfc99bcf02453888b031906f4d4b6e4a102248971cb2b3a31d28297",
+   "velicina": 12398,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v121_superpozicija.json",
+   "sha256_fajla": "1cf36dcdd415f9fd383a04ac79fd84bff2adfd5b0c4b9ebc9f473a373e0b0b14",
+   "velicina": 8292,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v121_superpozicija.py",
+   "sha256_fajla": "99dc8a87b8d5d33e918fe0908b0daeb9e499dd9d0d6e027bcea54920517d2f9d",
+   "velicina": 13823,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v125_segmenti.py",
+   "sha256_fajla": "8ff1a8044a549f0c3f0822033031d4d08311f57d13f0bca2e7dda7254028e5c8",
+   "velicina": 16419,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v141_fez_xy4.json",
+   "sha256_fajla": "cba587ecf95fd34ed256b9538202f7fd6a28f40ca8b14322747b533f87cf6b6b",
+   "velicina": 8469,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v141_fez_xy4.py",
+   "sha256_fajla": "53d44445a6ca5c8add6084d17620c1f8460774bb3395a6ad79a109be5ec0bf77",
+   "velicina": 18799,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v142_kingston_xy4.json",
+   "sha256_fajla": "0f4b2d82093784a6de0ea69f26fedc58335905c3f7cb6165e1ee7c4287b16555",
+   "velicina": 8352,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v142_kingston_xy4.py",
+   "sha256_fajla": "970b294d40da5c8480a99ce20fd4a46d1b00e2789635cbfbabd6d2b5c10e9999",
+   "velicina": 18824,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v143_kingston_xy4.json",
+   "sha256_fajla": "7aec9a86daf69a1bf55c40250a8c571e1e0bf63f850c43276f5d6e5e21d1ebbb",
+   "velicina": 8389,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v143_kingston_xy4.py",
+   "sha256_fajla": "a7e076a4de2dc583191531f5373655bf9c719bde88d9de7c68cd59b95ce9426b",
+   "velicina": 18869,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v144_kontrola.json",
+   "sha256_fajla": "84be426186cd835841af9cad6fa797d799758d42094c99599fbb5fda68262b8e",
+   "velicina": 8313,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v144_kontrola.py",
+   "sha256_fajla": "bf96373254ac49449a8c5e7fef3c5ba350affeba70353c1ee22c8ac1870e4e69",
+   "velicina": 18855,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v145_kontrola.json",
+   "sha256_fajla": "4275faf6171b2494a77960922225436ee29599aa71ee5447894858c6c492223a",
+   "velicina": 8347,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v145_kontrola.py",
+   "sha256_fajla": "0d24dc9ae2d256f2f140ec3b2de56bb5e4c93e1972eb219883f36b4121347659",
+   "velicina": 18812,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v146_plitko.json",
+   "sha256_fajla": "7afbef28a0ea3f633141aab8d9438daf62e1272619237809830b6af2015d8613",
+   "velicina": 8279,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v146_plitko.py",
+   "sha256_fajla": "a103224b7878548abe0b2e093c616edec032cf6d1ac92de8e74eab1bdedea5bf",
+   "velicina": 18869,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v147_plitko.json",
+   "sha256_fajla": "20ab7cfcc6c8979c55fb38463a5b8d19b39e8ba60199f2bef2e68321dbf0407d",
+   "velicina": 8357,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v147_plitko.py",
+   "sha256_fajla": "9d16fd428aaf852f8b5c2e9f425f4be6e8c954444caf991c55f4b078a4937af4",
+   "velicina": 18870,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v148_plitko.json",
+   "sha256_fajla": "2b9b756e64eaddea3c6b2c3fed868fbf6549bc19481d40721ae1942750769440",
+   "velicina": 8200,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v148_plitko.py",
+   "sha256_fajla": "1f68ce315bc73e0d5268e7dfd449338a93ddc73c8fdf76e5dc872f395b13dd6a",
+   "velicina": 18870,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v149_potvrda.json",
+   "sha256_fajla": "c403cfbe3aa2eb161cd34250a94f82161843b2db64a8cae0b4c565a6039f0aba",
+   "velicina": 8352,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v149_potvrda.py",
+   "sha256_fajla": "ae033bfa159fbe5818d25ef8d3a6653c73f439c442365916b18bc691c9a120c2",
+   "velicina": 18874,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v150_zamrznuto.json",
+   "sha256_fajla": "96161d803ed87b13af4bf6cbe250ca111df73eccc1ecade9f463892de9692828",
+   "velicina": 8199,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v150_zamrznuto.py",
+   "sha256_fajla": "2561e8b48d2cfda0e37815f3672a3087b8dd78de8d28f7bfaa1378ac53518fa1",
+   "velicina": 19226,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v151_potvrda.json",
+   "sha256_fajla": "5ea9465f8d39c310f5ef4e21a8d8aaf9050e4e440729babf3b87a6b6105450dc",
+   "velicina": 8271,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v151_potvrda.py",
+   "sha256_fajla": "6ed84322223c624147feb1cde944d635721d424c9dbe92b064c844bbc8979698",
+   "velicina": 19223,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v152_bez32.json",
+   "sha256_fajla": "811c42c674ca34f21a9e3b77cb657bcb507cd7fd2a1ae9df241e7d20d56217dc",
+   "velicina": 8197,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v152_bez32.py",
+   "sha256_fajla": "aef67ecfaa7c681399771a5217d67ae762ccfdad48f8235905f85138da009ce4",
+   "velicina": 19678,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v152_graditelj.py",
+   "sha256_fajla": "a887db0834099a35a5c197e87467c95a30c8e00c64c6a5dd618815c50f5ea173",
+   "velicina": 1492,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v153_graditelj.py",
+   "sha256_fajla": "b368fd6ee792398894d64255d397fdfae7b2903928638df9399a6ceb0af14bc7",
+   "velicina": 1228,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v153_okreni32.json",
+   "sha256_fajla": "dfd67ed350ba13127da06e1b7ea8d05b347173a7867ab3c2c8cba311b0408bbe",
+   "velicina": 8187,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v153_okreni32.py",
+   "sha256_fajla": "d547765d28521059d468a7b523492bc77138ae90bd8f184ddd9e5cad77ad18f8",
+   "velicina": 19890,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v154_graditelj.py",
+   "sha256_fajla": "4300476320df03a2f9c91e53547720b28f446788f5bbdc334bfd662aee0979d0",
+   "velicina": 1131,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v154_okreni10.json",
+   "sha256_fajla": "f6e47378b160d3fbf387bce7929ef20d23ec55d99f3dbf9c3f2b54609eabd75c",
+   "velicina": 8250,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v154_okreni10.py",
+   "sha256_fajla": "9b8d9196007943ebb5a7ff9da5bd81e37aa1453f61dbfc971d2528abcc1d3c07",
+   "velicina": 20050,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v155_graditelj.py",
+   "sha256_fajla": "594b541dd029f8d849ba9483c48225744dbc0774a2403696e7e69e72433f75ef",
+   "velicina": 1483,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v155_okreni10.json",
+   "sha256_fajla": "bdc10b0f13b2a713d6e64d9878e88cf3d6288687e1b7a62a5477c90738956572",
+   "velicina": 8244,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v155_okreni10.py",
+   "sha256_fajla": "a276e121dfd95837872f1b1d050ea0454e3ee11975b724d36a76bd0b7d913770",
+   "velicina": 20170,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v155_okreni10_backup.json",
+   "sha256_fajla": "a1a22b526f3ad1b580d909c8ae0f593431dc1ffa6c4a4f2a2d308ef5bde83357",
+   "velicina": 8213,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v156_graditelj.py",
+   "sha256_fajla": "6d68daff7e48696d01da478ecf779c1e126a8da126f9141806b22e4c24ffcfc2",
+   "velicina": 763,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v156_potvrda.json",
+   "sha256_fajla": "09b4a61ad3029e2554fb3acbfa5baf9ef07cc567d45cc90b1a89257790631941",
+   "velicina": 8276,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v156_potvrda.py",
+   "sha256_fajla": "de23980de29c93dd6172a6342203385533af46550692d48171fd1d4fd42f8073",
+   "velicina": 20168,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v157_graditelj.py",
+   "sha256_fajla": "3777b2fec678f2853e7e8a85f3b7ea1d07590ff743641ad0c4483c470f9e5bd8",
+   "velicina": 850,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v157_okreni14.json",
+   "sha256_fajla": "739838ee60db1a6a8ddfeb607574ce3c057a5ad091da7f138b9704844bc82da5",
+   "velicina": 8227,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v157_okreni14.py",
+   "sha256_fajla": "222d942c18a4e70e4b73dfe4d4ec2cd0fa2e57c7c24718307166c23966a2ef5e",
+   "velicina": 20218,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v159_graditelj.py",
+   "sha256_fajla": "095eea89eca5760dabfd5fe6a5fa4c41ba9769ba07b36f0018b9fd19f880226d",
+   "velicina": 2991,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v159_heron.json",
+   "sha256_fajla": "ddaaff3a3de9847240dd6273b4340d50a463e9f93a97eb5bbc607f3e88b775ab",
+   "velicina": 8241,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v159_heron.py",
+   "sha256_fajla": "d0fa98aa2ae84c320daade2269a91735077f4d7f4e5822bdc085f11a5f84dacf",
+   "velicina": 20861,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v159_manifest.json",
+   "sha256_fajla": "3a98f597d9a1d90058eb4018c70abaaf39f1fbb6b9a3fff427b62debe5b353e4",
+   "velicina": 399,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v160_dijkstra_trajanje.json",
+   "sha256_fajla": "e6989c5cb87bee09073710116c3f9d7c6451a5811f634543489a5938ee586020",
+   "velicina": 8223,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v160_dijkstra_trajanje.py",
+   "sha256_fajla": "b4b3e4658694a4ee295c39851c7bbef2d7f6434017e1bbde68e855e6a5cd6cf9",
+   "velicina": 21685,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v160_graditelj.py",
+   "sha256_fajla": "b8a48affc53305972a36722ee0873760abc6b8a1fa7435c6c954a5ab0452f573",
+   "velicina": 2931,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v160_manifest.json",
+   "sha256_fajla": "91a0b0b1c2b57cbaa60a5a7e3a610577fb7e32de2aed35b19e4e7c61e7b65243",
+   "velicina": 501,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v161_bez_145_146.json",
+   "sha256_fajla": "61e053fde98a988c068c3d8a4849e9c59e2483d9e014af7555bcf9d22e9a92d1",
+   "velicina": 8202,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v161_bez_145_146.py",
+   "sha256_fajla": "6532c05956d6792baa905643baea6e0c1f9f1280ad67bbf53927f5bd6ebf59a0",
+   "velicina": 21889,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v161_graditelj.py",
+   "sha256_fajla": "2d4655d37c3399bf8c1b9e71ce1c247bf67afa5134b33d046d305be8f6876976",
+   "velicina": 2311,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v161_manifest.json",
+   "sha256_fajla": "1ee37512a75a04e09abd070046d07db13ca819b8765db74af239dac8914da57f",
+   "velicina": 571,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v162_auto_filter.json",
+   "sha256_fajla": "b1cd666671620d65a56b240bfa7cce5b50132f715132a517da6f4a5356e435bf",
+   "velicina": 8208,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v162_auto_filter.py",
+   "sha256_fajla": "ff403be4a2d122138219638c153fade80f3f42332ff9aa20315343be87143483",
+   "velicina": 22417,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v162_graditelj.py",
+   "sha256_fajla": "4a7a63e87d7913db60317c75631f91ee4cb3867a26c2c114bca15dc66f16e996",
+   "velicina": 2950,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v162_manifest.json",
+   "sha256_fajla": "c085b144588b4d39436e0bf8e24f617ea0119831c55c6c5d352af61bf2e11625",
+   "velicina": 556,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v163_fez_auto_filter.json",
+   "sha256_fajla": "244fc214e21b0091be3815fd716c3e591781f7912f425d997c6026b505eeb351",
+   "velicina": 8268,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v163_fez_auto_filter.py",
+   "sha256_fajla": "718fd0507bad6b46666fcdb4f28072367db0511731a6bf4a04ffe23e7942f83c",
+   "velicina": 22423,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v163_manifest.json",
+   "sha256_fajla": "7eadec8ce9deeb47cf46c74c3c049298514d5590f0bc5c6cc28a0cd23c0217c5",
+   "velicina": 379,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v164_manifest.json",
+   "sha256_fajla": "2dac0e7da055b618c375e9301f8541d84c6dca813d53b48ee7442286b678a695",
+   "velicina": 422,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v164_svi_kubiti.json",
+   "sha256_fajla": "ae1f92850c3012a23a458f9298acb613f8e7da3211539c604433537268575d37",
+   "velicina": 8223,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v164_svi_kubiti.py",
+   "sha256_fajla": "6607ffac3affb8b39930cc53421bb676b62b148e7449674ea6ed56489e2b8251",
+   "velicina": 22429,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v165_fez_bfs_100k.json",
+   "sha256_fajla": "9dcf4332eb788f6f4b4311c867a0cf3eabc394dbf69559f4c4c6677fd10c9e23",
+   "velicina": 8222,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v165_fez_bfs_100k.py",
+   "sha256_fajla": "7001e29a5238f520837843758782e29bff024a4eb7287c996c7c97c113602a28",
+   "velicina": 22422,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v165_manifest.json",
+   "sha256_fajla": "33cdb6dc1ba1301c1adfc5007cf30b70a0d0798a6922136ead6769148178efd9",
+   "velicina": 420,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v166_kingston_depth.json",
+   "sha256_fajla": "d11c64389134f76f745312a58bb4760eac585b3a6df59ee17e548b6f44e359eb",
+   "velicina": 8216,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v166_kingston_depth.py",
+   "sha256_fajla": "d5bb20aaa9152dd9a2fbd350a7331daf7d66860937c7ae589e2579320ad2a1bc",
+   "velicina": 22832,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v166_manifest.json",
+   "sha256_fajla": "9f5f6dba0bfa37056fcae67df47a561b63f698c5a2a0d599c60aca799258df0d",
+   "velicina": 475,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v167_kingston_ablacija.json",
+   "sha256_fajla": "0aa07a01042b56814499b11624649b48e1c91f054c1eb6a4af311cffe7d9766d",
+   "velicina": 8207,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v167_kingston_ablacija.py",
+   "sha256_fajla": "469660e0fd59dc50f89c9d5dddf117971edc23b7bf79261fe822b5eb42a75644",
+   "velicina": 22831,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v167_manifest.json",
+   "sha256_fajla": "1e8fc60e7d34e05b7a5fce2bb89c6f1582754d199e746e7e63044739f8dc1f95",
+   "velicina": 769,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v168_kingston_ablacija.json",
+   "sha256_fajla": "414ee2cd6b7ee2f8e7d1e7e4d8b22c5ce540d55c46c42241515ff88cc8337295",
+   "velicina": 8230,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v168_kingston_ablacija.py",
+   "sha256_fajla": "dcc23d6ebf07270315a7ad61502b517b4f4eb1667b4854c4e4210fd4302186ce",
+   "velicina": 22839,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v168_manifest.json",
+   "sha256_fajla": "a39db15f627177d1cf9acd9c998deb94822c7f7d232a677aac98ddd1faefa947",
+   "velicina": 959,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v169_fez_bfs.json",
+   "sha256_fajla": "9fe81b797d4f2a47b34043c7972ee353a13df8a585a574d01f8d472cd9ea4314",
+   "velicina": 8206,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v169_fez_bfs.py",
+   "sha256_fajla": "92c515c5b76e9b4f558efacd90c1373025a9b8c9cff6bf69cb2d02df72ded0c6",
+   "velicina": 22799,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v169_manifest.json",
+   "sha256_fajla": "e3def2f8be8c8c22dce1591a8fdd435a187c838c0748ace157a92ed2259779b2",
+   "velicina": 1021,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v170_fez_bfs_200k.json",
+   "sha256_fajla": "20abbdfecb5a338fe6f10c5e195eb1967bf30874e9a43495bafeac6b2c006949",
+   "velicina": 8243,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v170_fez_bfs_200k.py",
+   "sha256_fajla": "af4861dd79ad94f8fe332bc1112376ae77de759e75faaa9e6d85d26f1531e3f9",
+   "velicina": 22814,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v170_manifest.json",
+   "sha256_fajla": "a89aa3170bc2a4d513f0bed6b40ee0975dda9116d6156fc1459d7b3a7d0881e8",
+   "velicina": 564,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v171_fez_bfs_balans.json",
+   "sha256_fajla": "7714c396cd9a17ccc6f82d470649b79dba767ac333a45000b652fd41011b5e92",
+   "velicina": 8218,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v171_fez_bfs_balans.py",
+   "sha256_fajla": "4de570644ae5ef88e558765404e59555ff315a4a69afac3d7ceb03e0712e8416",
+   "velicina": 22820,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v171_manifest.json",
+   "sha256_fajla": "9ded5f82be094b05c9a223b11ede1c761ca9dbab60de89457878e13db4dd82fb",
+   "velicina": 1122,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v172_fez_bfs_readout.json",
+   "sha256_fajla": "8f4137552d3e88e90f333f58c5f553b158efdb10404f473e21fdbdc14f77045d",
+   "velicina": 8218,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v172_fez_bfs_readout.py",
+   "sha256_fajla": "1a54f4be838897ec0ae0db3a6ab689bfbc7232c8c80cc453ec7ba050616db22e",
+   "velicina": 22823,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v172_manifest.json",
+   "sha256_fajla": "4f1db82d3ead85685fc2565bc3e487627dea4a959e82695e527fdf9204dc2f64",
+   "velicina": 1216,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v173_fez_bfs_balans2.json",
+   "sha256_fajla": "c370270ab4ca03a18a6d9795ba75a2dc9633ca7dd02e0f20df102731fe2d5d73",
+   "velicina": 8234,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v173_fez_bfs_balans2.py",
+   "sha256_fajla": "9e85ac878a371bcba421ac107ae3a400ea2f936ea6c208776791cf509fa06a78",
+   "velicina": 22823,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v173_manifest.json",
+   "sha256_fajla": "e42c4a693b82276a28e26ed5c2b61554b58a6f995152e6aa86700dc6b8307745",
+   "velicina": 1070,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v174_fez_bfs_ablacija.json",
+   "sha256_fajla": "b0e1b984b2bee2914cad9bfdb9547bcbe8aae7944c9ff489c61ba3cf249bdc40",
+   "velicina": 8214,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v174_fez_bfs_ablacija.py",
+   "sha256_fajla": "db8a5a6d120c70a69b1bec1447158b6dc40fc7448df8fe9c81309af823e8b3fe",
+   "velicina": 22826,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v174_manifest.json",
+   "sha256_fajla": "90a29fa1dc94533ce0f93a3e52b44b1abd394b9219d8454a33042aa3a47bf902",
+   "velicina": 1074,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v175_fez_bfs_balans3.json",
+   "sha256_fajla": "baf3b11275c727c9f9cdb01cd40c5173772723620da266c8a882b26d45a0e3de",
+   "velicina": 8233,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v175_fez_bfs_balans3.py",
+   "sha256_fajla": "13d0e801cfd30eaa1b738bbd1db6ecc96284f80bf9f0b3383e6fd476691fd1e7",
+   "velicina": 22823,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v175_manifest.json",
+   "sha256_fajla": "7cc5e7ce67556112c886f32e975ef7c4b84ee3dbe349d3c67e4f733181dc88d8",
+   "velicina": 1082,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v176_kingston_povratak.json",
+   "sha256_fajla": "8d15fdd80adc1ed266a30c830941a0a31fb05a03bc1322729de0e077b4241a3a",
+   "velicina": 8258,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v176_kingston_povratak.py",
+   "sha256_fajla": "6198b396bf098d56c71fff3cad0eb94692665259df60b9d3dd38d0ba7980bbad",
+   "velicina": 22834,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v176_manifest.json",
+   "sha256_fajla": "19550e90a59bd9aa2d9d7011b8509f96e1228994b639e598ec78d224b2573138",
+   "velicina": 1090,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v177_kingston_balans.json",
+   "sha256_fajla": "b599f8793d8670124f373dde2f6a8ce16a9bc8818945df658b21c0890ccb3635",
+   "velicina": 8255,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v177_kingston_balans.py",
+   "sha256_fajla": "08486ee9797115fbccd9f3e490360c4b7370e82f1c8bcd4de1dc555f58709b4c",
+   "velicina": 22828,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v177_manifest.json",
+   "sha256_fajla": "8c60cd4c16150b8ca0aa849d9d4ce5a7598e6055cd2b108234d9a55b5843be49",
+   "velicina": 1086,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v184_root.py",
+   "sha256_fajla": "527ae41bcf5c0e3413bab2f232ad86e16b8b6e10fcbf70a9eda37e52bc517e70",
+   "velicina": 214,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v188.py",
+   "sha256_fajla": "48db8f9391208c34b4a86a79185cb6a0302a8a0280503f956283178303b8b995",
+   "velicina": 361308,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v189.py",
+   "sha256_fajla": "582ed087040104909cdbe9c2ec25ba5cf1813e1e01969f08596c55216cd097dc",
+   "velicina": 361310,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v190.py",
+   "sha256_fajla": "dfd6324f1ef165e7d450342e8627216ffa643f030408f6488c50808828d56b36",
+   "velicina": 361398,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v192.py",
+   "sha256_fajla": "6a13bcf18ce40d0a433c334d8a9cdfecf97cd2ca99e12f403b5831506b317c3f",
+   "velicina": 5877,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v193.py",
+   "sha256_fajla": "74a208cee754d8eedbadf0c82e0de5e5dd11df7805d4c10e42c60f3fdc7733fb",
+   "velicina": 6455,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v193_BACKUP.py",
+   "sha256_fajla": "e4499c1ffa7c3f2a2272b16d9c212386cbd33d985886bdcd901c09f775fd3577",
+   "velicina": 5902,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v194.py",
+   "sha256_fajla": "f4d2b05e5de10aa3f42996a4fb8d4f1b795ef03f604d123b1fbce36845191f26",
+   "velicina": 6565,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v194_BACKUP.py",
+   "sha256_fajla": "b4d6e572dc90d9eb62418d428511767a38139701faac73017bad8cf4b7ae5c77",
+   "velicina": 6533,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v195_FULL_ROOT.py",
+   "sha256_fajla": "13234145cbe8dd9d8f0f1765348bc98fac9f2eb4089f37b624fbe6b894e74a88",
+   "velicina": 6800,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v196_teret_puls.py",
+   "sha256_fajla": "fbab8a704fafc4c109a74ce1dab11e96c6fc61c12bbb205654713f21297ae75b",
+   "velicina": 11338,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v420_mem.json",
+   "sha256_fajla": "6fbe36ff17ccb0dbd2dc75acdb5b35792d3a6a39bf52085fbb6589fcb3efd56a",
+   "velicina": 439,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "adi_v43_root.py",
+   "sha256_fajla": "c77b46ed763f6fade29c122938a009211aabad7afa8d2cfb1de35240d1634bd0",
+   "velicina": 243,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v85_20261228_131313.json",
+   "sha256_fajla": "d9340c68dff3ef8800cb4a0893515c649bf073579ebff1251ecf5ff19847b08e",
+   "velicina": 52090968,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v87_20261228_143145.json",
+   "sha256_fajla": "1368f3acdad33f4f925e59fcfc31b68b8857dc7928d116f5c8076f02c9ddbe81",
+   "velicina": 52642688,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v92_sve.json",
+   "sha256_fajla": "172914e5c3aafc443040aad9c449465e58caf2222b9f52962a80eb3157f2aaf6",
+   "velicina": 1499,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v92_sve.py",
+   "sha256_fajla": "d2bd129cda72b3a06981c607ed17ada3510c6524e0f959322f1abab649d8fe58",
+   "velicina": 9365,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v93_run.json",
+   "sha256_fajla": "bd1c83aca80523ab0f3aa2f669833c4cdf74d3efe65748c0ac22a9952161f828",
+   "velicina": 2477,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v96_odjek.json",
+   "sha256_fajla": "cfeb9f76433ea547a04e591ce8dd23aae947bfa5f9098fd865ff931639fec212",
+   "velicina": 2116,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v96_odjek.py",
+   "sha256_fajla": "be79a297766ea4101ee9233188c86f33aca6e4c0059294cc7a37e3957c862c83",
+   "velicina": 4153,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v97_h.json",
+   "sha256_fajla": "0476615dc125c24095d106bcd17309d600d2fdafe02509052c1ae284c7822332",
+   "velicina": 3021,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v97_h.py",
+   "sha256_fajla": "0a0646286188ac93ac2c5a5a9175d691d64da1cbd841a74f665d98167edc584b",
+   "velicina": 4161,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v98_h16.json",
+   "sha256_fajla": "89fcc332834623379415718ceda44bb72ffc7e4a365e69c6d9e9766f5fc48fb7",
+   "velicina": 3019,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v98_h16.py",
+   "sha256_fajla": "23763e4a7202adc52b279c4c6fb6a1d98d6c1766b963896f9e9088ba8e256089",
+   "velicina": 4191,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v99_raspodjela.json",
+   "sha256_fajla": "204fd250c06767e4335ecb33c602b05bb90900a906011fcac4f706ef5daa21c8",
+   "velicina": 3611,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_v99_raspodjela.py",
+   "sha256_fajla": "5a058cd30e279e1b598a2331bad8b85a012cf32bacea9dd8e7f80d5df4d906c1",
+   "velicina": 4527,
+   "vrsta": "adi_v"
+  },
+  {
+   "ime": "adi_veza_mem.json",
+   "sha256_fajla": "b63f62e1a3f46fcb56e315fe3a813d97acd710bf17ef8d8d78234032eabfa7f7",
+   "velicina": 5289,
+   "vrsta": "mem"
+  },
+  {
+   "ime": "aditiv_dodaj.json",
+   "sha256_fajla": "f40379f0eeac3f7fe35dc8590196ec748d92e991e263d67299078d28f5ac821a",
+   "velicina": 727,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "aditiv_dodaj.py",
+   "sha256_fajla": "cf12b85d0f3f5d6bd9222b015d324859a9bed0c5a4a2d919c7ac63eb3c701057",
+   "velicina": 2812,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "arhiva_full_root.py",
+   "sha256_fajla": "2f297a50080a741b96cf7a45050891b940c10e9db78a5fbf047fb794bce9601f",
+   "velicina": 1311,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_backup.py",
+   "sha256_fajla": "4fdaf9a69dde00bd796f06f9bf351497119762000e29cac4ea6d4f8addf6ebe0",
+   "velicina": 1185,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_csv.py",
+   "sha256_fajla": "37f42d98f1fecc42e051de97d456f6cdb76c088399b50ad80ce44bae035c725b",
+   "velicina": 1408,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_evidencija.py",
+   "sha256_fajla": "f8348b16c28f9935f81dda2b52fac3eb422af13922d54b9813c5cc05550efc95",
+   "velicina": 713,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_json.py",
+   "sha256_fajla": "fcb92db93ee259e38bb4c5c4e6c8b033689f15a9a7ad5f891c2d24cc7da396c1",
+   "velicina": 1403,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_kratka_imena.py",
+   "sha256_fajla": "3e9af3b148c4c115b2444bc5ed8b260e4927c426c267cde9741278b1cc8474dc",
+   "velicina": 451,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_ostalo.py",
+   "sha256_fajla": "c2a95c697888c0ecf1c022688ec3fdbab5edb4493fb85e17f767a5617b4c29d1",
+   "velicina": 795,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_qp.py",
+   "sha256_fajla": "bd2579847fbe3163691bb9648e495f970c86671e55f7a7b18a7bd4c5f3556d61",
+   "velicina": 726,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_qp_backup.py",
+   "sha256_fajla": "9f387d69c3088734158d7c3aaf30b48ddbed1897cd4934ce841745292d349949",
+   "velicina": 813,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_qp_dodjela.py",
+   "sha256_fajla": "1cd3df96ffabb353c91121a22b5e082b016084d56529bbfd611b27da197b5c60",
+   "velicina": 374,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_qp_sve.py",
+   "sha256_fajla": "97e8a7768273f8c79ef80da639f9ef8246bcbf0fec801ec589374067ddb55d8e",
+   "velicina": 454,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_qp_tekst.py",
+   "sha256_fajla": "937f0618c4e0e98f65b56ad498305a007d7f1e3d1dd2914f774a823678d58544",
+   "velicina": 1076,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_skripte.py",
+   "sha256_fajla": "be4e4a14279ec409c491c8583bfc1623a3241f0cce142ca75ac2435a4871a8f4",
+   "velicina": 786,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_slova.py",
+   "sha256_fajla": "ae9ff25b6d2a3458442db5ca0d6ff379751eb49a10041f5b08aa5d57a81e846d",
+   "velicina": 1438,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_sum.py",
+   "sha256_fajla": "e97a5c4444ad4018bfa1a14e619538408fa79ab976b8d2b65a0bc826db0f7f28",
+   "velicina": 1146,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "audit_uvozi.py",
+   "sha256_fajla": "607e85507cc957158609e13835eb00bc5393802939ca19d1553575fd6042c7fd",
+   "velicina": 1082,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "biologija_dnk.json",
+   "sha256_fajla": "3b429c95c52a12424d3e4e5e97005d3bb313dea2d5b8f564c8473dff59af595a",
+   "velicina": 526,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "biologija_dnk.py",
+   "sha256_fajla": "925bd20415f30baea311f8e6d2faec3af5f295e044c97872705bb5f3641e9d34",
+   "velicina": 2805,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "bozoni_sile.json",
+   "sha256_fajla": "3c2218a31522911a8e357ec0ac62dced05ef7cf9a7729549652ac8a0b9bed7ec",
+   "velicina": 1831,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "bozoni_sile.py",
+   "sha256_fajla": "32800880ae42e5629b9279966a3f8a901d82ffaefdacc684e2a170c7617e9b92",
+   "velicina": 3254,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "cijena_ru.json",
+   "sha256_fajla": "a6b0db59dfa641fc0f4466945dfe330cf15af2bff4b1dda43f9c31fbab3d4b8e",
+   "velicina": 1237,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "cijena_ru.py",
+   "sha256_fajla": "28a3f83f0832387070fc43711dfa461ae3d8504137aaeda800595bacdec14b3a",
+   "velicina": 3612,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "crne_rupe.json",
+   "sha256_fajla": "c3416e3408e4c655fe7e16501d53f74361f62b52c3278250770aeb1c344a50c5",
+   "velicina": 1983,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "crne_rupe.py",
+   "sha256_fajla": "1e0acea3c016b500bcb02476a43b969b73882fc7a8383d1feff6176cdc5a87e6",
+   "velicina": 3044,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "dnk_kod.json",
+   "sha256_fajla": "1ca58fce2310695d43da375c815c103206cae8d74ab935172a9291d6dc9d0fce",
+   "velicina": 807,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "dnk_kod.py",
+   "sha256_fajla": "193b636582ca13ed5e2a2b8132b05006505d16065029c4b74beeaf5210ce6223",
+   "velicina": 3574,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "dopisi_manifest.py",
+   "sha256_fajla": "94713a59885c5ba022aa9bd90e49ce4faa55ddbca5c96addb2b6087a9911b90f",
+   "velicina": 2697,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "energija_veze.json",
+   "sha256_fajla": "de1e5d6910353571e57fb2eb5d86813e87ff3c64e929e3886811bac5cf586cd0",
+   "velicina": 3183,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "energija_veze.py",
+   "sha256_fajla": "d0c523b1867d0d0757d6c010b4401b8fcb86c7d206ac741715026c758df357d4",
+   "velicina": 3732,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "entropija.json",
+   "sha256_fajla": "93f81a67b77699cf65edfec38c5836ee26eaa14305a04d5daadf9f8821ffe8db",
+   "velicina": 920,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "entropija.py",
+   "sha256_fajla": "d1c3e2a61ef25089cf48bf3e6620f67eb85a10527801b3e57a774d1c886cb130",
+   "velicina": 3191,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "evolucija_covjeka.json",
+   "sha256_fajla": "59c39152b6de69a9847da22125de0531ca05025b5f776e8463135cd2782ad4ae",
+   "velicina": 2193,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "evolucija_covjeka.py",
+   "sha256_fajla": "ab6b0a8f931d2d5f23e377e849539093e8e1986ceb78f35c523ba310ba625aa5",
+   "velicina": 3196,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "full_root_112_fez_bfs.py",
+   "sha256_fajla": "d3cd45ec903a68b7f134565e494674f1a612ff627563c967da6d61d3f5e391a4",
+   "velicina": 9449,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_112_fez_bfs_20261226T101003Z.json",
+   "sha256_fajla": "28409c4aa76717f1d5690b981a23efbd269006e299b0c3022c40c17f6f7afcd7",
+   "velicina": 15270782,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_112_fez_bfs_20261226T101744Z.json",
+   "sha256_fajla": "f1e552551087fc1ba3a5f41854db246fe50f727b9f4c4ab77605d0964e00adf9",
+   "velicina": 8639254,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_112_fez_bfs_20261226T102431Z.json",
+   "sha256_fajla": "43e2ab33169cfea695a740c35e49a687613650f47f0d254449bfed814add89e8",
+   "velicina": 9609272,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_144_fez_bfs_penalty_v2_20261226_162638.json",
+   "sha256_fajla": "6ed76f81c60f92713fef06f8d6f3e4c2419d268eeb333284c2c9d51b1770b6f2",
+   "velicina": 3024744,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_144_fez_bfs_penalty_v3_20261226_163953.json",
+   "sha256_fajla": "103969b0c0a2787e3d8ecb90ac8ef34f34de899573534df2f40df50084d6411b",
+   "velicina": 3024616,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_144_fez_bfs_penalty_v4_20261226_164517.json",
+   "sha256_fajla": "c35e369f5650df69d89805ef7c5cecc2ddd405e1116060ce2dc25e221c201cd0",
+   "velicina": 3023869,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156.py",
+   "sha256_fajla": "01da99299aa6b71d08ab316d6e8e18f8d324a96e87ec09be7d13c5ddaa40c190",
+   "velicina": 7090,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_scale_v1.py",
+   "sha256_fajla": "1e866fc8bbde906d0efc9d2f773dd376397faff07592747cc857af297a29e932",
+   "velicina": 8481,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_scale_v1_20261226_171318.json",
+   "sha256_fajla": "de6dfd7684bc49ea7460da3699fda0be91924f7c36ac7495ae8b880bf153d2c3",
+   "velicina": 32609331,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_scale_v2.py",
+   "sha256_fajla": "fd06c586b4b3ddb2c2a41ea4d699fa42427c6432eb25d1c2f8cdcea7f944970d",
+   "velicina": 8748,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_scale_v2_20261226_171846.json",
+   "sha256_fajla": "3e56a6b6437ba4bb81e425d4454b80226a749240883aad312cff4f3c6d3a642c",
+   "velicina": 32609193,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_scale_v3.py",
+   "sha256_fajla": "b399bb112611551fd8d9d5d451392187519ae5afb18a7b2a6c83b84c88362b6d",
+   "velicina": 8921,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_scale_v3_20261226_173414.json",
+   "sha256_fajla": "28a2cc6729bdb81b1a1ed1deabe59d7cd597cda5b9e13e1415d3e12d5ffe672c",
+   "velicina": 32609194,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_scale_v4.py",
+   "sha256_fajla": "3d2fbba737117f49dbadf5967a72eba5f9b6ed04f23ffc75cef4ff7fcee8a952",
+   "velicina": 9284,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_v2.py",
+   "sha256_fajla": "e236b0c02ce7a9cf9bfbaaccb1dd8695256f3f0df2541a605aa01a74518d4552",
+   "velicina": 9971,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_v3.py",
+   "sha256_fajla": "c2466050aa91f3f910fdb4f742d5ec1470a425fa5677120ed8661b4861b19dea",
+   "velicina": 7755,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_v84_zakopcana_20261228_130105.json",
+   "sha256_fajla": "a4b1d8b367c4bde293ebc90071886845504f5e53dfed08ea6bd30d2f47b46769",
+   "velicina": 56448601,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_156_v84_zakopcana_20261228_133815.json",
+   "sha256_fajla": "45ab04e49631cc408e18a6c6c407395e6bc1e47b4ca26ecc8fd833b4f81000b7",
+   "velicina": 51528811,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_bfs_penalty.py",
+   "sha256_fajla": "ef4fb5492a770cfb74a9625c15a0ff30b41c00ca539bcf9a826105b849853c78",
+   "velicina": 11148,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_bfs_penalty_v2.py",
+   "sha256_fajla": "985f66705f47daba94e5b259f0f0b8d74217c0620e395999a389c0f9f30c89a5",
+   "velicina": 8105,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_bfs_penalty_v3.py",
+   "sha256_fajla": "fee2604ec2395fb9b71b40516d664281d7ee812b187c47a4557b8022f1a4d5b1",
+   "velicina": 8745,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_bfs_penalty_v4.py",
+   "sha256_fajla": "376477068f132d6f9f09fb5ad996019ed2864503be3b86b96755e334ac4e8f95",
+   "velicina": 8134,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_clones_v40.py",
+   "sha256_fajla": "d4fc8bb9994de59ccbc2ad17f2e6aafbea5c6717d4d2f94a501bf7dec161de45",
+   "velicina": 6066,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_clones_v40_20261227_172056.json",
+   "sha256_fajla": "c9e3afad73615d2175dd64fac768443143562509acf900fb0c3da8fd2a560a81",
+   "velicina": 22759575,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_clones_v41.py",
+   "sha256_fajla": "2b043b02517405412582abca3c4d97fa886cd731916a9e647a7ae0822b805941",
+   "velicina": 5909,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_clones_v41_20261227_173444.json",
+   "sha256_fajla": "9c086bb50aa965e5f05dfc497cd118418614b0847bc2351a85a39085275bd752",
+   "velicina": 29367319,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_clones_v42.py",
+   "sha256_fajla": "8275eddaece734ce13aaca326873d31c6ce420fb57844516cb804d2b21d0f693",
+   "velicina": 7476,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_clones_v42_20261227_182229.json",
+   "sha256_fajla": "1f66bf866e08a3c83627c4d0d5ba452285cccb5b6871701848336108bfded582",
+   "velicina": 27862875,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_forest_6_v36.py",
+   "sha256_fajla": "2917aa2d7ebad7c43fb6df553c1eef9deb54a52217ec95cee6354ff261b2ca1b",
+   "velicina": 5449,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_forest_6_v36_20261227_171013.json",
+   "sha256_fajla": "4d31ee49628f968ab5d0af1f6ae7a5db855bc1fba6c12e08d634c1789785ae74",
+   "velicina": 22755233,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_local_20261226_231524.json",
+   "sha256_fajla": "21ad1ae2f365c4478e4c1c804c9441c7aab52f4a69a708b07927b54e73fac69d",
+   "velicina": 794,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_local_motor_english.py",
+   "sha256_fajla": "2e98e5b5a944468d80c457ed75aaa7f00bf0abd482c5d8e2325aab84a72bd305",
+   "velicina": 548,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_local_motor_english_v2.py",
+   "sha256_fajla": "a4aaa050b9cc3116e245306e10fab20769757f54b67cb849cc11ea0722dba178",
+   "velicina": 1246,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_lokalni_20261226_221242.json",
+   "sha256_fajla": "3bdb5ab5dd40baff69d3120235f76847e7fcc1451cb14d1afc4d460a904da33c",
+   "velicina": 795,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_lokalni_motor.py",
+   "sha256_fajla": "113503ae6f3e6ed36792fe102476aec657f42692c61436faae86d768b6be4d3e",
+   "velicina": 4115,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_lokalni_motor_v2.py",
+   "sha256_fajla": "71d122b1c447ab864639c311a935c8eef34e9e7e6e65ef9dd6226328ce93ecba",
+   "velicina": 141,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_nox_xy4_v39.py",
+   "sha256_fajla": "31c526d059b8ad83759c6141db1f44dd727963f98720b97d7d84aea98d903a2a",
+   "velicina": 5104,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_tunel_master.py",
+   "sha256_fajla": "1357e541cf7349409c8d8c885d1d55f6b655d86ef4982a95b890f8e8c82f2529",
+   "velicina": 1354,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_tunel_master_v2.py",
+   "sha256_fajla": "6b6d346582338035027b0bdd197970baea326297d27758f71a648c03f557e5bc",
+   "velicina": 1220,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_tunel_master_v3.py",
+   "sha256_fajla": "462b042977fc3cb39914ce38b3b2d247123e8b162b72b86bbc1c79fb446bf55d",
+   "velicina": 2342,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v10_kingston.py",
+   "sha256_fajla": "bdbebba42d85b5f1a0a5c067615e13830685a3344e3650892069f638329fe56c",
+   "velicina": 6349,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v11_kingston.py",
+   "sha256_fajla": "d26737c71ea1bc8646682b7c35367a77341ec59b5c7a77a6a45665bead8bd186",
+   "velicina": 6867,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v12_start.py",
+   "sha256_fajla": "df42425dc46d4dd1ce68c04b1b1d504963c5dba5bbabdb3aef2a24ba59cba53e",
+   "velicina": 8539,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v12_start_backup_20261225_112417.py",
+   "sha256_fajla": "327c48204fb68fe81a20dfc071af6219a038358f4073b5972fdf4b0707a62d2c",
+   "velicina": 8528,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v13_kingston.py",
+   "sha256_fajla": "c779d4c18ae4ad3f00d0e1e4034a361b483782b132fb67526b30ce9b4f8a5afc",
+   "velicina": 6675,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v13_recovery.py",
+   "sha256_fajla": "a3e5129605cb5bbe1b0dbd3538aaec6c79b63c7d1e32d3fdb5a3aa19d1857947",
+   "velicina": 5305,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v14_kingston.py",
+   "sha256_fajla": "038105694ebc9d39195bb9cf8d17abd9d9c6c47833bb011483e6e031b5efa631",
+   "velicina": 6523,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v15_kingston.py",
+   "sha256_fajla": "898a90f4b1fb1c17acbfc9ac850f1d5fdbe867c7d792b8997b47a9bf038a6771",
+   "velicina": 567,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v16_kingston.py",
+   "sha256_fajla": "3123608297b3d1afb959120e95c6d7fe10895d64306035b78590483d5b928a7b",
+   "velicina": 4719,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v17_kingston.py",
+   "sha256_fajla": "3a66f748fd89f228ac59740821e0e7cfe2bd0139c24038739981cf56761f5fba",
+   "velicina": 4041,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v18_kingston.py",
+   "sha256_fajla": "99b9c76497f99177e5876f85886693cc95ee9c7e8700b25662a81113304ee454",
+   "velicina": 5359,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v19_fez.py",
+   "sha256_fajla": "487027d67576df89fd0dc4391a8584fb9f7d9fb708e641949bd53350bdc018a8",
+   "velicina": 4807,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v20_fez_bfs.py",
+   "sha256_fajla": "b78751d22cb5f6d0ee075758fd3c908136cb5d953aef20e39132fdf2d613ee76",
+   "velicina": 5391,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v20_fez_bfs_20000.py",
+   "sha256_fajla": "b12ebf72253515e2c7b969acda0f5e60b6043181fc8832736bc3e9dc9738ad8b",
+   "velicina": 5378,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v20_fez_bfs_20000_20261226T095036Z.json",
+   "sha256_fajla": "80b7e79eb2d16db2e95f390314597b3579df7f3142dc05af8f077a3713a95169",
+   "velicina": 4120,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v20_fez_bfs_20261226T091551Z.json",
+   "sha256_fajla": "9903bbb5cdb481b8c3a9c36a64d94c59dfdf62811063ba1d06990fa7e5877f5b",
+   "velicina": 11287,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v38.py",
+   "sha256_fajla": "114a4c78d82c88724c08e018b2f79881588630de1d08bfb86b2b4981c2f9f12e",
+   "velicina": 6630,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v46_20261227_183259.json",
+   "sha256_fajla": "f66dbd9baf669d3414c82a1f802bed923105c90e2c8beaa1cf0083161ea7b81d",
+   "velicina": 27909294,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v46_complete.py",
+   "sha256_fajla": "c7bf0b7d6247bc544fbdefbb57137b37d2109664514702e86a60f49db7aeca65",
+   "velicina": 8301,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v48_pulse.py",
+   "sha256_fajla": "5b0e6f7a7a384d2d95786443cec48adcfaa4a2b573e8de9f13f47962a7984d73",
+   "velicina": 6278,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v48_pulse_20261227_185031.json",
+   "sha256_fajla": "eda1b60eefab4125d79af750637ad49fa2eb3475ab0b4fdbbb6a389c19d9f3dd",
+   "velicina": 15271500,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v49_pulse.py",
+   "sha256_fajla": "55f9887cefcf6ce87ff61a8b630883e44cd63f4815070ae863cc486a20936dc5",
+   "velicina": 6713,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v4_svi_cipovi.py",
+   "sha256_fajla": "f9eefb3028664eab94ba8bccab7587a962daaa9a888b6d46bd9056a6058d7d21",
+   "velicina": 9069,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v50_pulse.py",
+   "sha256_fajla": "4561f4290a393a92f0bf0e782bcbb695c964b8f8caf4dae00d0ba1823ceee7c4",
+   "velicina": 7062,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v50_pulse_20261227_190103.json",
+   "sha256_fajla": "ca50b9902459d1008e93cb7a524137cab1c728946fe1d1a46d8f49f8fd4a1bcf",
+   "velicina": 15250281,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v52_deep100.py",
+   "sha256_fajla": "204049e641d99e30fcd03a4ac899298bcf8b1f56ee3c574e64b115b4b265d7a2",
+   "velicina": 5678,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v53_xbasis.py",
+   "sha256_fajla": "9abdac14397771ae760447590422f0e7a668046b6451b0c9620dc200bc4930cd",
+   "velicina": 6047,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v53_xbasis_20261227_191809.json",
+   "sha256_fajla": "2e36c99eaba9623914df8c7c55f8864f968ea7644dd0b76b02faa345b5bc0e52",
+   "velicina": 13044727,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v55_clean.py",
+   "sha256_fajla": "dfd7dbdf3c7c2cd47cc821fa3866d1bd690690bceaea0df26ff150988ffa1358",
+   "velicina": 6133,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v55_clean_20261227_192536.json",
+   "sha256_fajla": "9ce22012965e42026e114959d82b0ef94d6f083a8d4ff52986ea6e6fe55758cf",
+   "velicina": 13044509,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v56_depth156.py",
+   "sha256_fajla": "138f06d0963c54e2de3cbb8f146ec78e479723feeb75e790e89784a25014c4e6",
+   "velicina": 5928,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v57_max.py",
+   "sha256_fajla": "2e25eb868b518d33c1f43386d182ce8d7a1e9ba8a44e0002ede33d6a10e04fc4",
+   "velicina": 6669,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v58_max.py",
+   "sha256_fajla": "13dbba1848374d8390947ceca8ea16d54d76a98458b77fbd25818a34ab85e341",
+   "velicina": 6626,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v58_max_20261227_195057.json",
+   "sha256_fajla": "84a836f93a7f4cd68a4c728366d7fedb1fb007c481e140b3a3eb878c07d6fbe4",
+   "velicina": 38417668,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v59_clean.py",
+   "sha256_fajla": "2511ed0019c136dbebcbe34f3e39063110c00fd5fab49655d7a8802cc00c8ace",
+   "velicina": 6660,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v59_clean_20261227_195955.json",
+   "sha256_fajla": "cfd3efea35304bc35d16f12d053595af0f4fac5e2801685660225d4eccdd6f2e",
+   "velicina": 38427193,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v5_kingston.py",
+   "sha256_fajla": "a1db2ba545869fdec15ca38fe4283a8bb3939884d2c0d17fa998262f9e060f85",
+   "velicina": 8539,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v61_circle.py",
+   "sha256_fajla": "9f983a5780239dc423aa56d8040cd2c2ef2dfa8a01d2b2bd908c952627d6fb12",
+   "velicina": 7666,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v61_circle_20261227_202120.json",
+   "sha256_fajla": "1ba371569d622d6a3b99eb628ff013a79c4d38bbe3b57d63d6a1996135e30e8a",
+   "velicina": 38436054,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v62_kingston.py",
+   "sha256_fajla": "6bc4de79556dab41b63239887fcb627fcfb5cf56f9dbb94ded867f36ba8601ea",
+   "velicina": 7326,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v62_kingston_20261227_201222.json",
+   "sha256_fajla": "89119cb6490198aff72ffc56db00d32a892421901482a6838f2e948c6d97e597",
+   "velicina": 37526253,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v63_a18.py",
+   "sha256_fajla": "e085de7d24d98b797388aec859e872ed73a5bb1d9cee07c92bbcbd54abb204ba",
+   "velicina": 7309,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v63_a18_20261227_203405.json",
+   "sha256_fajla": "a5fff57c3dcde0ce257451992144219d6d7df2ea95acae25177e70c21f39caed",
+   "velicina": 38398691,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v64_a18_kingston.py",
+   "sha256_fajla": "f95e27db783a8fca4c10d6211511a2b596c02a031169b0777e4a39b8bbb2838b",
+   "velicina": 7335,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v64_a18_kingston_20261227_204324.json",
+   "sha256_fajla": "7778cba2801a6a850dc5ce8e1fccee80d49d49a240f71fb420b47b3dab17cac7",
+   "velicina": 37319295,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v65_inverse.py",
+   "sha256_fajla": "a6c8e5ec92cb476cd59f8041bc01e8f144257de45855d1dad4d4ed81d652521d",
+   "velicina": 7918,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v65_inverse_20261227_213001.json",
+   "sha256_fajla": "8c3a44bf79847418158951882546953c4b773a83bb8347ae64ab94a6056ff94d",
+   "velicina": 37501177,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v66_fission.py",
+   "sha256_fajla": "2ce8875aab51a310ecb170ab5b0d64989cace1d780b5807efd4d4cecd48e53bf",
+   "velicina": 8136,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v66_fission_20261227_214300.json",
+   "sha256_fajla": "af611cc3f0ed791fa1050c9347add5b040f22096702eb90bfa32b006d1c2fc18",
+   "velicina": 37373352,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v67_isolate.py",
+   "sha256_fajla": "4471377e7a908e5479f4966d98694ef092ca4ab624510bbe124ab6d2a16c7fed",
+   "velicina": 8247,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v67_isolate_20261227_215240.json",
+   "sha256_fajla": "bfe245a51e0c84d60578d2d52e7b13d973d04a539371470c2f43fff72e96510c",
+   "velicina": 37392988,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v69_a24.py",
+   "sha256_fajla": "90b38e7b5b6e2db5a7555dfb0a35fcfc17aa1f0bc6d9caa8e160b1f2340f11d4",
+   "velicina": 8348,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v69_a24_20261227_221231.json",
+   "sha256_fajla": "41ede6ff64e270e3dc2a9fad930fb2b69f9233605448fe314b8dba98b2585dd1",
+   "velicina": 37548197,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v6_kingston.py",
+   "sha256_fajla": "d1972cbdcd7442e865852d68f9ff8d9f42f3051589043542b98fa17e45f0bd19",
+   "velicina": 9312,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v70_a27.py",
+   "sha256_fajla": "40c5ff88106b758dc549170cfbf7573a05aa0d423451e55a3a2a8d0a418a3914",
+   "velicina": 8334,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v70_a27_20261227_222117.json",
+   "sha256_fajla": "455347fdc186773f02830534ee5b8ea9019496ecc3d80ff6edc1f5230a9be206",
+   "velicina": 37591603,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v71_a30.py",
+   "sha256_fajla": "9a60dd8005eafbd307076d3d27cee57aeeb48cd6d2265f5a2bd01203785b2bfe",
+   "velicina": 8346,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v71_a30_20261227_223013.json",
+   "sha256_fajla": "c09eea89183a535ba61320b15ead25a18b58be7b7222ae84143fcdae6773c577",
+   "velicina": 37668674,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v72_a33.py",
+   "sha256_fajla": "cf3a72211920c61f3327b2f8d3b96bdca49c5af2dbd5e56dc327cd6638bf4c3f",
+   "velicina": 8354,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v72_a33_20261227_223824.json",
+   "sha256_fajla": "df95c836b4ad9100bf5f02afc304ef53c1b18924213e91ac62e55972667b21a7",
+   "velicina": 37621033,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v73_a37.py",
+   "sha256_fajla": "a8c0b99d2a9c434632042328fcfdb9b40d4aa2fdcb7621a98655df318e6d7e74",
+   "velicina": 8366,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v73_a37_20261227_224451.json",
+   "sha256_fajla": "0159d058901ca60a037ce60f074f3ae3c270a901de68d359781a525b49ecdf5a",
+   "velicina": 37507150,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v74_a42.py",
+   "sha256_fajla": "8008ef2fba7f1354d6d25759a059cccb38d37797417262f6af6edac3c9fc7b11",
+   "velicina": 8382,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v74_a42_20261227_225044.json",
+   "sha256_fajla": "b2c8cb13d997bf03d2d594f766a047c58d7e2a990f5f398b92c91581b2adb344",
+   "velicina": 37491173,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v75_a40.py",
+   "sha256_fajla": "1a4c23e9d4290eda2d39f53b5b01cbcdec2bf491fd3a2d0e5a1afb111897a224",
+   "velicina": 8396,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v75_a40_20261227_225602.json",
+   "sha256_fajla": "b6d889487aede963786cde4cb52bd16405058466d9f3b9ba3c1ca2e6c17a1ab0",
+   "velicina": 37515672,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v76_single.py",
+   "sha256_fajla": "fc16b6728cc4d229d9e8aaf1e9e1eccffeadbe939bece84ff0bfc92c80c8a3f2",
+   "velicina": 8047,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v76_single_20261227_230238.json",
+   "sha256_fajla": "fc0e0103f5cc440eb3d25163e404d330b78caebc3cc9d7622f4cefd5b0c0103c",
+   "velicina": 37274253,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v77_a40_single.py",
+   "sha256_fajla": "fa379fd95b4e96f0b827cf3cbe043229be04dfb0c6eb8dad9d0b393947b22edc",
+   "velicina": 8372,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v77_a40_single_20261227_231057.json",
+   "sha256_fajla": "205a8dc1a77f266d8997c873542bc4a8ea0ca5762362cb9155cc881be6eb42c3",
+   "velicina": 37137020,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v78_noh.py",
+   "sha256_fajla": "c5333a35b36ea8569195ff086ef8d506caebf67fde3d04ad07d26ac392e26c78",
+   "velicina": 8145,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v78_noh_20261227_232708.json",
+   "sha256_fajla": "820b4e5d7cdeca3421266d9ecd8db32f6a12afc9c603e0b8ef25f4ea368b7cd6",
+   "velicina": 37171279,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v79_noh8.py",
+   "sha256_fajla": "449e51c101641fda01c58ed046fbe5274b6bd6e138b28c937d58d17cdd6f5ece",
+   "velicina": 8274,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v79_noh8_20261227_233300.json",
+   "sha256_fajla": "cb09add2a1d54f2a29ad9ab834ae3849c7a66bd7dcf8680dc080510a8e3e40cc",
+   "velicina": 37115332,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v7_kingston.py",
+   "sha256_fajla": "58a7021f20a3d651e54995548ad4648f974e2d0b42b2357ce51a1b997cad9702",
+   "velicina": 9452,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v80_noh16.py",
+   "sha256_fajla": "8969980145b42b32f70eb6f30364e154036a559eef8f01606efa01d8410a5ed2",
+   "velicina": 8304,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v80_noh16_20261228_082728.json",
+   "sha256_fajla": "4d5af7a1ad53085af8c15cb78e4e7f823b82cf8f8f1b5ff829c4ba39c63f3b18",
+   "velicina": 37023789,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v82_zakopcana.py",
+   "sha256_fajla": "209d932bb9ad73c4b42685ed1f8359b59f4f36c7fb7e5566725ff6fa98c0622e",
+   "velicina": 10187,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v82_zakopcana_20261228_124311.json",
+   "sha256_fajla": "2103e774e2e821b1e8c93e22b4e611d422e99f0ffd81891ebffd82458fdc9df7",
+   "velicina": 36649844,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v8_kingston.py",
+   "sha256_fajla": "d708a60bbd946cbeaf6118ee2311da91d21c15c05aa3cee53e8d15f10e9acf71",
+   "velicina": 8415,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "full_root_v9_kingston.py",
+   "sha256_fajla": "81996c197bdd1be0d6c92d29bf2f26cf6753f7737031cdb16b05bba393fc9410",
+   "velicina": 6421,
+   "vrsta": "full_root"
+  },
+  {
+   "ime": "ispravi_mozak_modul.py",
+   "sha256_fajla": "0effdaa62794c567df2260ea85b12ab4fcdaae8a25167a524e345573fdbc8a1f",
+   "velicina": 732,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ispravi_strukturu_modul.py",
+   "sha256_fajla": "a620f191e7e127139ee69ead8a66f472f7b13ab81258371edaddfa813ea68d41",
+   "velicina": 741,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "izotopi_raspad.json",
+   "sha256_fajla": "74c91ef652b6a0e4c9bb70630a9f97192c8edd02d120024f5230b3d8cbe01ed6",
+   "velicina": 4006,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "izotopi_raspad.py",
+   "sha256_fajla": "de67ccdd36bd72c5b68dd088d0270dbf8d6edcb0c134b99ad1726f3f00b9529e",
+   "velicina": 3757,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kalibracija_svjeza.json",
+   "sha256_fajla": "3d39c8248ec71290f80d132e18bfba23aad513da980651d5e3284fae22b9e784",
+   "velicina": 38871,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kalibracija_svjeza.py",
+   "sha256_fajla": "1fd58674874a1816690db0c8b817504e3d2390b93ca1c8c2298723e4c67eed87",
+   "velicina": 4836,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kola_balans_78.json",
+   "sha256_fajla": "86acf747e072288a58e34c3112e795bcf8ff20f3e819f6f44709dc9eae7e3d97",
+   "velicina": 5157,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kola_balans_78.py",
+   "sha256_fajla": "e12d268c069bac0b0be4ab737739785121d9d7622a2075f1725aa418ed9eec9d",
+   "velicina": 5540,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kola_balans_list.json",
+   "sha256_fajla": "ba4fe272db10739ffd36bfb552028ea8f2331677c4b4b8643040e1e1827e1ebe",
+   "velicina": 4858,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kola_balans_list.py",
+   "sha256_fajla": "e6ee72c00ecd3eeb3e2cce6b3ad5b61eee8e0bf9f32ca7bfd097bbadac05be7b",
+   "velicina": 5813,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kola_svjeza.json",
+   "sha256_fajla": "828f8b8212ac592116ef9df90f712d951270fdb9af801b2ffd6e176c5feab9e2",
+   "velicina": 4307,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kola_svjeza.py",
+   "sha256_fajla": "e0735d1dffbf38dc5b31a62b7e75ace4eac8437d5b894ce562c0c7c8543a8f08",
+   "velicina": 4422,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kolo_pi_78.py",
+   "sha256_fajla": "98af75c3f4ac6567583916e2dcd95daf0ea5df9b0bb8baf03b3b05174ffc59b9",
+   "velicina": 3351,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kolo_stablo_78.py",
+   "sha256_fajla": "08befe7da54aadfccc302fc07d08d0102130e3cba47c648a5b3ec34ce37df0f7",
+   "velicina": 2474,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kolo_xy4_78.py",
+   "sha256_fajla": "fb41ca3b1547f3d2631136959dfa5277f8c4a611994fb81b4f09380a9a2612f3",
+   "velicina": 3245,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "korjen_mjerenje.py",
+   "sha256_fajla": "9fa9780dfa5fec98ced9d56f2ced2602dbff310d2707917c4895b59eb0825149",
+   "velicina": 4145,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kvantno_kapije.json",
+   "sha256_fajla": "99a4ef9ee6c68130ea8d4eda7c1d1d72c57b3a519404bbbf3342de830c04ab8b",
+   "velicina": 3243,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kvantno_kapije.py",
+   "sha256_fajla": "2115e2b18d7105314e5f2e2ccb516925de7d325392c620fbffa09dd1b550d268",
+   "velicina": 3713,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kvarkovi_antimaterija.json",
+   "sha256_fajla": "b66ca3c02ddd1f43ae0325417d3b1d4257b8510c2c17a2a4ae815daad6613a63",
+   "velicina": 1918,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "kvarkovi_antimaterija.py",
+   "sha256_fajla": "99a87d04e44dbea1a0db44950aa4ab38c64a7a96b84336ec163b1225bf1b26ea",
+   "velicina": 3755,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lanac_raspada.json",
+   "sha256_fajla": "9f9ae67fb682b682312e24f0d38d8c3212b5a1de53e5c45db1766ef5573559e1",
+   "velicina": 2210,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lanac_raspada.py",
+   "sha256_fajla": "a59230fc9757850c50e0b1a130096adc067bccd78c29230ab6101896d69b47f2",
+   "velicina": 3787,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lanci_235_232.json",
+   "sha256_fajla": "59db4957f69bba698b0ce79f68630629ec50d4cbe7d1a4d500e66df8abb8572f",
+   "velicina": 3438,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lanci_235_232.py",
+   "sha256_fajla": "34875576c9167ac9ab89da4433aabe030078813a4e8d049b6d76b310d2bb6368",
+   "velicina": 4713,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lijeci_centre.py",
+   "sha256_fajla": "4d78182f2eb58d17ee353e97678fe73face699a1d74f0a6d4ffbc0787636fa92",
+   "velicina": 3979,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lijek_131.json",
+   "sha256_fajla": "9d12b00208df4b57092efc797a6c9e09941334faee04b41046aff7dc1104c781",
+   "velicina": 535,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lijek_131.py",
+   "sha256_fajla": "af555862d9d00599215bb85b6dd1e3d5705c5789997a8044ca23f2b025329a91",
+   "velicina": 4976,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lijek_prstenovi.py",
+   "sha256_fajla": "980150f8c0ab567998d35eb5d9b9ffd671ff2c4aa73df15ad65ea335bca59095",
+   "velicina": 4268,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "lista_duplikata.py",
+   "sha256_fajla": "2920a1adc95b64c5396eca13341c831ca2dfa41620e92aa21eae41c36e257792",
+   "velicina": 1303,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ljuske_orbitale.json",
+   "sha256_fajla": "98c430afcc8f48cd3d161b16e8c31fbb5e2c454caf114dec2bfef421b903f918",
+   "velicina": 28405,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "ljuske_orbitale.py",
+   "sha256_fajla": "022cb2e8c9fe6ea125302c3c6d1e8025651204945337330e3432ec9196316ade",
+   "velicina": 4378,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "local_analysis_full_root.py",
+   "sha256_fajla": "e4cf396f652b974ca9c539e9dbd3c43f2bc8019abb6f6f20189afaf57da7a76e",
+   "velicina": 2490,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "local_depth_analysis.py",
+   "sha256_fajla": "fd9e59b3a17245c6859067be88f1fa6abf8c0ef805ff9e9c15f968875fc91f4e",
+   "velicina": 2901,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "local_edge_analysis.py",
+   "sha256_fajla": "3bbfe5375f7d68229c7bc0707f3e880634183c3ab21c3f1c30a3934746491e76",
+   "velicina": 2630,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "make_tunnel_video.py",
+   "sha256_fajla": "8debd0321b9ee09e87c03c346fb6a60c040f811f20fa9491f8bffd624a099a22",
+   "velicina": 1264,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "mapa_bitova_v2.py",
+   "sha256_fajla": "30ec9e60a9740249679f4c9f9cfda003b7973e8198880e52150720c36f9bdd2d",
+   "velicina": 1390,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "masa_defekt.json",
+   "sha256_fajla": "61a2de6aa02cb693fd4e22d46b3f33c22a928f18e0fa93ca2ec89ce855313227",
+   "velicina": 1912,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "masa_defekt.py",
+   "sha256_fajla": "fa487007229f9f8e69139edd153e08a8cfe56cb6e06d94698310a38d2ab7ca33",
+   "velicina": 3345,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "mjeri_json_tokovi.py",
+   "sha256_fajla": "b57667a1fc3173e45e40bfbb74c3f7308c4a50eba5530a3255556ac3ad85a9b3",
+   "velicina": 1254,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "mjeri_mozak_tokovi.py",
+   "sha256_fajla": "22e234cb06b00876d17c71fde000720838e2bacfe903233058e1c6ccdbbe4081",
+   "velicina": 2800,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "mjeri_strukturu_tokovi.py",
+   "sha256_fajla": "0476c11d94e1de2ec35ec61aa0c77548ff3a228f101bf4f32bd1fb5193e29152",
+   "velicina": 3420,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "molekula_lijek.json",
+   "sha256_fajla": "1db38e73b96ca23062e23db78eb33fda06fcd0611e9f6bdcc98ce66a088d3a62",
+   "velicina": 1222,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "molekula_lijek.py",
+   "sha256_fajla": "7219c2a79485b475e27b83e50558f55d809a6137c26088d7174185db6f8533f4",
+   "velicina": 3429,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "nadogradi_baze_guard.py",
+   "sha256_fajla": "0de48d5dea8f53d071e686b7000fb76eeb118308634919f8423a44bef5416ae7",
+   "velicina": 1134,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "nadogradi_baze_json.py",
+   "sha256_fajla": "88e68168440e8c1fa719f9cc0b47a719bbce2083c3fa492bb52f91fe8e6d212d",
+   "velicina": 1988,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "nadogradi_dokumente.py",
+   "sha256_fajla": "d98fa6f324ef8f6108a88d3d200f49449a056c93617e9870feba2d178921387b",
+   "velicina": 3641,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "nadogradi_mozak_tokovi.py",
+   "sha256_fajla": "26ad0c74e0d9d9892077bb5c5d1af99c910ac083336708b6e527564eeb293360",
+   "velicina": 2235,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "nadogradi_strukturu_tokovi.py",
+   "sha256_fajla": "df1a916a8df1cfd8ee835f7afa851ce352ba9cdcc08570e668c110059a5408bc",
+   "velicina": 2317,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "nadogradi_v196.py",
+   "sha256_fajla": "ff04be5d7a79d3e62ddbe60f6e982e1a4fd55220d6a848b1f16e5173c66663af",
+   "velicina": 1636,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "oksidacija_veze.json",
+   "sha256_fajla": "dc219a3da9f6fda803ea7a643c8ecc7834903e92143b1da65cd655c1bc638472",
+   "velicina": 3938,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "oksidacija_veze.py",
+   "sha256_fajla": "601842fbde5aa8cdbcc4f46a75a07b2770a8d4476134caa199fd91616cc51d04",
+   "velicina": 3499,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "panini_3998_arhiva.py",
+   "sha256_fajla": "1b441301df2e565c984730270b6a59bbf298110d9e2c1fd6d738f1ef402cfe8d",
+   "velicina": 1541,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "pecat_svi.py",
+   "sha256_fajla": "d0169d9715f08d9447a976aa20e2d9c220ac33d73e2702e32685a17500e51e30",
+   "velicina": 2849,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "periodni_sistem.json",
+   "sha256_fajla": "116212a79b27a12185f79c58c58000a78632978a6fc0520f9893e4fb231f1f0c",
+   "velicina": 15542,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "periodni_sistem.py",
+   "sha256_fajla": "f48d8c0c223dfb5c1ae7491fbfd89c1803e340215f4c091e21c8c4a4697ffa56",
+   "velicina": 4403,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "pisma_3998.py",
+   "sha256_fajla": "fe3ebbbb1343c54f1b4980ba064b3eeb5952d1c929ebf4ce1dbf0c95698f5c58",
+   "velicina": 1107,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "pisma_3998_v2.py",
+   "sha256_fajla": "b1730f81adfed4a70cd0b275266f1d7c8bf520b20c8dc1cfc207bcafce97cff5",
+   "velicina": 1910,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "plan_ab.json",
+   "sha256_fajla": "f55b672b581d9bb22de7587d17514c46cde4b31bac5b6620becd797343f93d56",
+   "velicina": 1669,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "plan_ab_dokaz.py",
+   "sha256_fajla": "957ee947072c2ee7f680ab1c9b2658a4b1851bb82c31e1ecd9bf62996f020454",
+   "velicina": 3450,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "popravi_qp.py",
+   "sha256_fajla": "06a618078a95d76f6d418cedfc86fedfe6506c8b5288f34e60194a8bfe93abe5",
+   "velicina": 564,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "popravi_qp2.py",
+   "sha256_fajla": "6c9f177d10ab687bdec3448c128d110b039ce9c3981d6f24e7853e753e811092",
+   "velicina": 631,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "popravi_qp_sve.py",
+   "sha256_fajla": "e24b63bf442fe531d038d89605c5e96ae5c2aca8847e009d436ab075c11436e5",
+   "velicina": 1217,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "popravi_slova.py",
+   "sha256_fajla": "30395a6c002328449f0e8ad33cfa00f9cd29695a368755de2b4beea998ab5d6e",
+   "velicina": 489,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "popravi_token_v194.py",
+   "sha256_fajla": "f9857c582ed57485080dee1f050ae9add2593b60b5a00cabfc05637eb889a019",
+   "velicina": 858,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "povuci_sve_ibm_156q_github.py",
+   "sha256_fajla": "c34c7cb73413471679e31fa3d7c628c64dc6f57243580c12ee17206635da02b5",
+   "velicina": 2769,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_baze.py",
+   "sha256_fajla": "0e21db760569dd22a90f62ce5dd7a7598639a0875fe630af7e74d87cdccd3f03",
+   "velicina": 4534,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_centre.py",
+   "sha256_fajla": "77b0c98c73bb3cd75d560f4fcda6b401545e0518f562b8bca80a4c87f41875fc",
+   "velicina": 1993,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_dokumente.py",
+   "sha256_fajla": "eb9ed529d10cb1faa588b5e1b5b7865bec55881fcebb46d3426813ce117726da",
+   "velicina": 550,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_json_jedan.py",
+   "sha256_fajla": "11b9e176516ef0e679d227962cfd5be1e75d098614037a293dfd2f7ca88c0815",
+   "velicina": 259,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_lanac.py",
+   "sha256_fajla": "268f4e32091ee1c8c05bb1c97016923708e6d5712c02f5300481c11870ecb135",
+   "velicina": 1183,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_mozak.py",
+   "sha256_fajla": "b0e777da6369e39df78fb739229c9ef9c5bbb8c1209bb57c36aa1ffbd42cb53f",
+   "velicina": 1917,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_mozak_jedan.py",
+   "sha256_fajla": "29b75f34cfae89dd702d9abab85bf9d7b95da5e1e97f63c5a58ca49ba0d0a739",
+   "velicina": 1429,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_owner.py",
+   "sha256_fajla": "391e118a4abdfa67fb8862ad87c3a0453f5ae0e8cba1d55157b8966f40e42d37",
+   "velicina": 2279,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_redove.py",
+   "sha256_fajla": "ff971b1d0a8818a77fa9f1bd3ac029a083c6083d2d677594d45c7fcf779ed96a",
+   "velicina": 1057,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_sigil.py",
+   "sha256_fajla": "69d77393a1788735bd94a52a5736cf50f2e28823bacb039e8c313db28ddcded0",
+   "velicina": 1282,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_slabih_8.py",
+   "sha256_fajla": "2b2aedb485fd3a35bf39c71e9fd32cb3c4260fc3197c31062eaf0da603f360e6",
+   "velicina": 1426,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_strukturu.py",
+   "sha256_fajla": "5cabd3ac220ac24ce8efff4f73931b410f6908f8869ad68a400f8c72ad544bd1",
+   "velicina": 3279,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_strukturu_jedan.py",
+   "sha256_fajla": "b74147460bd0152a68694e81ca56500ebb5c6232e668ab69e09629dbec5f53c4",
+   "velicina": 1679,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_sum.py",
+   "sha256_fajla": "eaeafba542130f02ca1a994387f327cd4bfdf919b80c926187b6dae99c1cbde8",
+   "velicina": 2154,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_sve.py",
+   "sha256_fajla": "2a124dfde4fc522462f8bdd35e9c80eb555709b7a7601aaf6d1e0e4c6f5e7233",
+   "velicina": 2349,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_teret.py",
+   "sha256_fajla": "9abcafec82a819d0731e3191080b98e36238f3b062ac968d792342ebfb9229f1",
+   "velicina": 2316,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "provjeri_zdravlje_156.py",
+   "sha256_fajla": "9a593f1b37351b2bf9e305cc1be641c7a19325e82f2d47914614d84b1c0692aa",
+   "velicina": 1938,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "puls_0101_1010.py",
+   "sha256_fajla": "109d965e38542bc71ca4646f9ae93b0771be38bf9374ac37cc096e273fd6e42b",
+   "velicina": 2832,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "puls_celije.py",
+   "sha256_fajla": "ab1f7943dba8f9cf79ea00b819e34c298d02b71f9e4a95e561d36a6cd751ba98",
+   "velicina": 2079,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "relativnost_gama.json",
+   "sha256_fajla": "292c39b78799c60d42c3693dc608f5f7921532e20361d0f65c6bfc117023a7bf",
+   "velicina": 2376,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "relativnost_gama.py",
+   "sha256_fajla": "f268ad5de1cb2a56950f3371a24e6502f74a2163896afd8ea89a9a21159d9d40",
+   "velicina": 2981,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "rezultat_dcp82mu3bgfs73e14ho0.json",
+   "sha256_fajla": "191c1edc524b60902e7fee9c2da615917eb10da773ce81751746ee6694bf5745",
+   "velicina": 1969,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "rijesi_cekanje.py",
+   "sha256_fajla": "d09fa4af482db676f8e0604e943085a562b34216fe6e5c03676d4e92fb8ebef7",
+   "velicina": 2162,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "roditelj_p_pi.py",
+   "sha256_fajla": "56cedd0fd4327cb68300f1958eb1d28794bd59d71f410e8501766b4e6b5519b1",
+   "velicina": 3197,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "roditelj_pravi.py",
+   "sha256_fajla": "c7939b8182ccfa37cb0b64a2c8e463faed999bc0a5dc10189a6714940aa197ff",
+   "velicina": 2376,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "simulator_v20_check.py",
+   "sha256_fajla": "1eab1976180a093ba1ece8ce28026062864bf35cf614c44868f6fb04551d8182",
+   "velicina": 1056,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_brzine.json",
+   "sha256_fajla": "7007b12bb8132a694288699dd9cdfff42388398ffda1571d2087f5e5702ce252",
+   "velicina": 3445,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_brzine.py",
+   "sha256_fajla": "11a410f2e7a962668a9118aa84534c6588bc2a0ae9e94b46f909cdb82ad9f86a",
+   "velicina": 2989,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_duzine.json",
+   "sha256_fajla": "fb38dc32fea68996fa7d4e8e5032391ce99935b0b3918aa70b54c107e460b305",
+   "velicina": 3207,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_duzine.py",
+   "sha256_fajla": "60f23b67f6f34ea2c9c5f6a37f64d3d820335dc0c9f1ef6cf446fec3953d6919",
+   "velicina": 3325,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_mase_energije.json",
+   "sha256_fajla": "b283d3e38bebe1d5d474785c6b4c2a55cd0779486f3446eddd5ecdcff9dcfe88",
+   "velicina": 4212,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_mase_energije.py",
+   "sha256_fajla": "8f72f76f868b7ceeb5bc8ad73964817346eab0f8c15b0a14d93b3544f2e5d93e",
+   "velicina": 3448,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_pritiska_gustine.json",
+   "sha256_fajla": "ee9b7ba2acfef7694801b8615890da81fcb1f215675b2f3dac12bb06bf020716",
+   "velicina": 3804,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_pritiska_gustine.py",
+   "sha256_fajla": "642192a165341ca09fa0feb3e225217d51c7bf9db194dc7a251318e27d02f788",
+   "velicina": 3453,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_temperature.json",
+   "sha256_fajla": "573b34bc7888d5a3ef460e520e90ae9b887438c05159b5270f09aa02358b6f6e",
+   "velicina": 3476,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_temperature.py",
+   "sha256_fajla": "2ef3b4b26647ade4966f85f855f37b90e3025cc2a198fb5463fb847540ea0959",
+   "velicina": 2916,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_vremena.json",
+   "sha256_fajla": "7376e0cf0203128ccfb2c7738b11c568a173543e41db476d2f8757a5a12e81d9",
+   "velicina": 3145,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "skala_vremena.py",
+   "sha256_fajla": "24a03eae2359cc09c816bc583b5b020207e53d6e8a906dd05af0ba124fecf941",
+   "velicina": 3158,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "stablo_78.json",
+   "sha256_fajla": "b98725c3a5c6703b7c012df335151e9973ae3602085b3a7bcec5baaba0522fb2",
+   "velicina": 13027,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "stablo_balans_78.py",
+   "sha256_fajla": "21343343092975786a4fdd6771acfb467e42d33bd5cd13c38a0ebeebe395edb5",
+   "velicina": 4901,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "stablo_full_root.py",
+   "sha256_fajla": "24ddac98e9896e8f9598d17a6f0a701f9c3e56efe6384695e645445ec6412695",
+   "velicina": 3545,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "stablo_svjeze.json",
+   "sha256_fajla": "2513b05a1e40956248bb8c5ceed58b90897040f6f2411b3c55c5d0fd67cfbed6",
+   "velicina": 14091,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "stablo_svjeze.py",
+   "sha256_fajla": "6984c0459b0e4e7dab609e9b088c5804eedc45164d12c35baa9cb2643dcd0d13",
+   "velicina": 9656,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "standardni_model.json",
+   "sha256_fajla": "25534c8b5efe05c5a7433efa8232b2fc250451b187904d146181cbb6a93ad5f6",
+   "velicina": 2631,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "standardni_model.py",
+   "sha256_fajla": "574a92f120b2fc5de52e501533db3f1c48ffe7729fe9784362ce88c5706eb147",
+   "velicina": 3721,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "stanja_118.json",
+   "sha256_fajla": "49592182ac14e66db7a7bcf5d79ccc9f046dc297a3acd91bfc956710f0f5cbac",
+   "velicina": 10598,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "stanja_118.py",
+   "sha256_fajla": "b0d730597d7e6e538ea44a3db8b6c17f8555a5657312f95eaf2aba7088e39569",
+   "velicina": 3637,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "super_full_root_156_fez_bfs.py",
+   "sha256_fajla": "6a4d4e4a35d8b57e47a789e48746cd91e83eed7eb65bd40a51b1cd99e199c71d",
+   "velicina": 7169,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_156_fez_bfs_20261226T095938Z.json",
+   "sha256_fajla": "99f3b01febcba7b20f5fbc9d9e4ee8d73078f7ec6efde0779d217cbd1a5cf993",
+   "velicina": 8928,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_156_fez_bfs_v2.py",
+   "sha256_fajla": "4d97c6bb56ea5ba716b8334a987ac0ebe5295c4897608906ed00ff9197bda305",
+   "velicina": 8019,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_156_fez_bfs_v3.py",
+   "sha256_fajla": "a58ceea85bc0c71c1600b8466746a4c274693c75097b60604827a44a6ae3b9d7",
+   "velicina": 8475,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_156_fez_bfs_v3_20261226T100425Z.json",
+   "sha256_fajla": "29d130d1474528cd55957c2a75c1a6a5c5a4fccd048293898695996c0e920a50",
+   "velicina": 20650186,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_156_v5.py",
+   "sha256_fajla": "8dc3302d2da87e343ff86f00e1c502fceb1fab043ef6d70113d3e9f81a3ef525",
+   "velicina": 10157,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_156_v5_20261226_175748.json",
+   "sha256_fajla": "51e887f582d22ebd6573aedadee3ac31a51f83e289909b46bbd9ac8548272cfb",
+   "velicina": 29344460,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_156_v6.py",
+   "sha256_fajla": "6052fbc29267adcc4c488413f644326ce68506d26ee54c74e9d9ec6b77278875",
+   "velicina": 7254,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_156_v6_20261226_180626.json",
+   "sha256_fajla": "16d2a8d090684488695c5c3b05f9faa12d53a2974af49d06feffd79a5e3e1fb7",
+   "velicina": 32603424,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v10.py",
+   "sha256_fajla": "a23cb9e5e4c01ab7e6f4cbb2f5e717958343dec878b2d48907d0d65d76bb50ed",
+   "velicina": 8539,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v11.py",
+   "sha256_fajla": "02430b39f972fc1e7196bb9bb8ed65e111b95b75136a5a88393b1d71d12382e9",
+   "velicina": 9056,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v11_20261226_190214.json",
+   "sha256_fajla": "4f3398fe1471faddb342daef360709718e7f22b3e8d0492a44a00cf9caa428f8",
+   "velicina": 26084135,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v12.py",
+   "sha256_fajla": "830c2b0b26223aa9bc8dca18211473932b1bec8e8ae0e0d47772e0069148709e",
+   "velicina": 9515,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v12_20261226_190828.json",
+   "sha256_fajla": "9373b2dc0c79fe0777e66d2ad4456c3837cd67d281cbec7bbcf59881732a57ae",
+   "velicina": 32604271,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v13.py",
+   "sha256_fajla": "1944826b862ee1421a34c0161e9cfd83d54104a77b6c5105bcdf527dedd99e0a",
+   "velicina": 9109,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v13_20261226_191516.json",
+   "sha256_fajla": "e992f7605097ad702db622983730dad372570b635ad8edc6f2758fa0571ac2d0",
+   "velicina": 32604048,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v14.py",
+   "sha256_fajla": "68d2e3dce43d48ac725bf4b1898ac5c354a65ac0f1595fa4a7f2d5de1c50cc22",
+   "velicina": 8137,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v14_20261226_192250.json",
+   "sha256_fajla": "9a41f5856b759ae85b46337089573710237bc4f0b1b0225d57cc23d7f13b8e8c",
+   "velicina": 32605250,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v15.py",
+   "sha256_fajla": "6c1333bf48490bbce64981b7e2d7f2c7d1f3c0809b13ba1f7c6b1d4903dcf83c",
+   "velicina": 6500,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v15_20261226_192903.json",
+   "sha256_fajla": "30e633832ccc940692967fcae16d06cef0c60d3d4e70517c62bac05aeb4464b1",
+   "velicina": 32604132,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v16.py",
+   "sha256_fajla": "2d1aa14a704f20a9a74f07b6209e42feb3278c986db709cca6dec21a8c27f95b",
+   "velicina": 5177,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v16_20261226_193537.json",
+   "sha256_fajla": "f0128b54b71818e2125bca380e475b1c86f3647b2fb2dfdefc971df96e589552",
+   "velicina": 22823354,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v17.py",
+   "sha256_fajla": "2d04474cefe1fec521eacf6ecd5b64e7d22ac90d7d3f6bb92862c99a91a2e469",
+   "velicina": 4300,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v18.py",
+   "sha256_fajla": "59d66b35b780e0bf680680fd73ab29126ea049ea3c4c3c06b86bd2c9510189c2",
+   "velicina": 4402,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v18_20261226_194454.json",
+   "sha256_fajla": "947b9f8bfa39894eb67f730324d4a2834c5b2d239686eb21d8d860a5f5a19f47",
+   "velicina": 22820536,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v19.py",
+   "sha256_fajla": "064a4e1318eecb14992b376879a3f9b5453cc64639eec95e5ebb78383edea1d3",
+   "velicina": 4706,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v19_20261226_203437.json",
+   "sha256_fajla": "71fdd838e7cc91d4fec36ca1d36f1071d2c99cf6f1d1db105f44688e5fdb10ac",
+   "velicina": 22820913,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v20.py",
+   "sha256_fajla": "0b6d759f537c44824290dbe0dd0fe74af4a5c48c0c5291475ba5f50fa9276701",
+   "velicina": 4800,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v21.py",
+   "sha256_fajla": "81cd3f49ed8c7eedf1b0a548f17f48acb5bc68f22153e9cf5058399984e2175d",
+   "velicina": 5958,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v21_20261226_205408.json",
+   "sha256_fajla": "384c90ab50aec49a2267f4db07f1a8c19369a73460edc3c486ff1414b20fb43b",
+   "velicina": 22823242,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v22.py",
+   "sha256_fajla": "d629b9c9b274ce749523cad35f86ef87cfe88cab378936f7061c735d83a992c1",
+   "velicina": 6699,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v22_20261226_211436.json",
+   "sha256_fajla": "0c3eac096c4085aca31eafe97e8b59785883c2673d8b8380d650a8737f643f28",
+   "velicina": 22823341,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v23.py",
+   "sha256_fajla": "744047d323855327637a2e76214bb05658c32069909c204ab7c98047d0e2b3b7",
+   "velicina": 5294,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v23_20261226_214451.json",
+   "sha256_fajla": "44044d19dad13683f74a2a405a9e84f10010b35cb39c26cf0cf983046de794af",
+   "velicina": 22820899,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v24.py",
+   "sha256_fajla": "11af30cc0b52ff707e9b5b761b5d64b823eb2e8e4d533b34a3293d3910f84b50",
+   "velicina": 324,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v24_20261226_222920.json",
+   "sha256_fajla": "0460506927db6eb546e3cf73dae94b125eb49675e0d6949d4063f4da459feb66",
+   "velicina": 22783063,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v25.py",
+   "sha256_fajla": "b7de7fbf9057e1892fc10f75fb1560bdb28a4113dee87b620640eb00edd63526",
+   "velicina": 398,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v25_20261226_224105.json",
+   "sha256_fajla": "bf6e70394cd67ddb51fba647265e00711526b8953853357f09fe2d5ac8b549e0",
+   "velicina": 22723726,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v26_sanskrit.py",
+   "sha256_fajla": "ecf42959ee63804b0bce27f0504fe9f7405dffc952670b0c34ac999e2cd21987",
+   "velicina": 970,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v27.py",
+   "sha256_fajla": "342e2070c29bdcc24c83b8f77c8028af36864fd52ddc5babd94e6545365af6d3",
+   "velicina": 5944,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v28.py",
+   "sha256_fajla": "0c0d4ca1bd20722ea3a728e78da291fb789d7a6f2e4590241b442727407115e0",
+   "velicina": 6071,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v28_20261226_225542.json",
+   "sha256_fajla": "e478e3da5ca6911a0f77082baac530cc7f8a54138e2c7464c0bace8fef847993",
+   "velicina": 22727386,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v28_20261227_161544.json",
+   "sha256_fajla": "10bef8a6c0172cd9cb724771bdaa45978ebae9a66e0bcb367e515a3db30f7d57",
+   "velicina": 22745148,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v29.py",
+   "sha256_fajla": "252681468ca26fea2213914ab856d9d67525b32bd4d75b449460d1f370698d33",
+   "velicina": 487,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v29_20261226_234155.json",
+   "sha256_fajla": "c8662fe765d9ca7c12ab7353733dd89cf67d3a763510aefe782487b63146fae9",
+   "velicina": 22760496,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v30.py",
+   "sha256_fajla": "3feafcda16d4ba556c6a64bb71d227e645fd2415cd172b3fc0843eb3a07a7455",
+   "velicina": 4725,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v30_20261227_094040.json",
+   "sha256_fajla": "c0d2c117c421c8d80b9354b9e7bf8f70b84d30bdca0cfd69ef9f74c9dfb13f6b",
+   "velicina": 22756397,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v31.py",
+   "sha256_fajla": "da9b7cb8eae9130500f7c332a45e27ffd35a6c8eaba03dde9a0f2d79519557c9",
+   "velicina": 4755,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v31_20261227_155219.json",
+   "sha256_fajla": "937a3583519b46a7267857cdc2be2b47649f7d06e5a74086f9061cb1f38ef8a5",
+   "velicina": 22765557,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v32.py",
+   "sha256_fajla": "9c2df0086aad928064c176e69cb108f8874448a035682d881e46dda1b94112ea",
+   "velicina": 5535,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v32_20261227_164625.json",
+   "sha256_fajla": "d2072a78014ef6bf36175405e86e7ec360b53ccceb265286cf80d1244d8a6b19",
+   "velicina": 22749703,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v33.py",
+   "sha256_fajla": "a3ddb0bfff4d59db8654e7bc413d3907274f6eb0ae80888b69bd9568633e2133",
+   "velicina": 4837,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v33_20261227_165351.json",
+   "sha256_fajla": "8f4367c5b34aa10d86e917dcb59069463d58fe715ef9c52fa64508cbf5f4fbf9",
+   "velicina": 21586857,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v34.py",
+   "sha256_fajla": "f926eb1f4fe6e823abdbb4c248213d8386f964cb5a5a10fa43ba471d69bdc1d6",
+   "velicina": 6660,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v35.py",
+   "sha256_fajla": "b881baa82be75469b2abccd7573c7838c0784afe64728e518605d252fc07a5a5",
+   "velicina": 4897,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v35_20261227_165958.json",
+   "sha256_fajla": "800e2601f1dc56c61c2470a7ed23db875e4b38cb7cc8356cd081e9dee43fdf18",
+   "velicina": 22761291,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v37.py",
+   "sha256_fajla": "3d315c6160f99e08afb05634f2b3610f787be14d3079a897d4756ad638f80837",
+   "velicina": 5142,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v7.py",
+   "sha256_fajla": "70d790584800dfbf026f1da03ca3de97a160100abc146c6e73f58f0fb2ca2aa7",
+   "velicina": 6742,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v7_20261226_181535.json",
+   "sha256_fajla": "ec1c16f9eeb14072349bcdfa718393621f529fac759fb5d7ecc3839be61abf94",
+   "velicina": 25122851,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v8.py",
+   "sha256_fajla": "8e6d11a509a93eaf51558f3c358866933295b1630cef0b64aacc222456654114",
+   "velicina": 6151,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v8_20261226_182346.json",
+   "sha256_fajla": "725d8615245012b9d18d06624aedfaeaeebfa04b37f9c2ebaaf35e468e67fab4",
+   "velicina": 26082946,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v8_20261226_182701.json",
+   "sha256_fajla": "d89be8266c3353f2997defb53fe82916d37e0255256059e17ae8ba500d938ebf",
+   "velicina": 26082949,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v8_20261226_183308.json",
+   "sha256_fajla": "a1313cc4020d2dc2c64def205e9341527c2727680532036aec32ac20c15e96c5",
+   "velicina": 26082950,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v9.py",
+   "sha256_fajla": "5f4c0140a803bd338154a1335b1a56f1996678ed0bf402ee32cea0141b4591c3",
+   "velicina": 8248,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "super_full_root_v9_20261226_184714.json",
+   "sha256_fajla": "ca6d962d3e09fbe32ee30e56547e278b29145e91b4031478c7d46a0f54a33a15",
+   "velicina": 26084218,
+   "vrsta": "super_full_root"
+  },
+  {
+   "ime": "superpozicija_ibm.py",
+   "sha256_fajla": "e1ed369347a846b3086aacbe3bf157e7275ee6e41cb5d56fb325db397bf06c42",
+   "velicina": 705,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "superpozicija_lokalno.py",
+   "sha256_fajla": "2b8cfc529c096e92240b3ccfdb23ce75215dd58c40c15a3d0bb0e20fd067d373",
+   "velicina": 500,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "tamna_materija.json",
+   "sha256_fajla": "f628b1916b5e5bc9baac27df1b1ee634f10f6bc29acf8af68685624be68ea230",
+   "velicina": 1473,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "tamna_materija.py",
+   "sha256_fajla": "12cd78a22615abda4b05807d6a193884f25363a982df6fca81d5392b2c541618",
+   "velicina": 3141,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "trampolina_418_ibm_fez.json",
+   "sha256_fajla": "3844f340b152156979fbf81e2dbbd62b2deae1a74bd90bbff006553d9c27d700",
+   "velicina": 1662,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "trampolina_418_ibm_kingston.json",
+   "sha256_fajla": "9390878243e3216a9fe3a75e06ec867ad4bd11d7fa5c8d2d1eb868172e0592cc",
+   "velicina": 1745,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_alati_brojevi.py",
+   "sha256_fajla": "22d60a5cdce11fb52a695d317f62cd2ff6738e5d189db58f7773ab99fbf3b26d",
+   "velicina": 922,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_backup_istina.py",
+   "sha256_fajla": "6abbfa017dadb793b11e4fa348304ccbb8d04d0c086114aed6f359fe2e3c4558",
+   "velicina": 955,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_index_krug.py",
+   "sha256_fajla": "d1c585cd4cde7ec4ccccc16a9e8c33d6bb08e24acd11bfcc2ffc590b005bdedf",
+   "velicina": 1367,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_krug_111.py",
+   "sha256_fajla": "88ba3c368c9de33493dde63a44fbfc42414be394135222d3f50b64c7b874afc1",
+   "velicina": 2483,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_krug_41.py",
+   "sha256_fajla": "a5922b560b308222abfdaf007b1e51ba25d9d7385bd1806b670670a7a16159ff",
+   "velicina": 2592,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_krug_69.py",
+   "sha256_fajla": "615371b5232bb88a479e434df9d0d31484e9ee51006ff35134e60eb359eaed1d",
+   "velicina": 2460,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_krug_75.py",
+   "sha256_fajla": "7325c00009c2b73935d5d3835c2e564815b5549c0e9e5c061349da4ec1740a7d",
+   "velicina": 2508,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_krug_84.py",
+   "sha256_fajla": "18367ba7b11d6752c045345406a541101382d6fe512053d5cd98312a6493e20f",
+   "velicina": 2571,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_krug_96.py",
+   "sha256_fajla": "d5d2ce4764772761aa908047be4b0fd7c7de678e0fe5f7cfc46dc09786bf8d90",
+   "velicina": 2246,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_krug_u_vrata.py",
+   "sha256_fajla": "c5fe3facad0f089e67e3c5d7c3a5739a6348b0fe1ff03a0eb52760ce42261f6b",
+   "velicina": 2338,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_napomena_korijen.py",
+   "sha256_fajla": "2bedb7bbc49f62cf5509e51caee596b335e974b27b284ee2cb291123a77177a5",
+   "velicina": 986,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_puls_celije.py",
+   "sha256_fajla": "9668148acb8b98cbd1d8d40e0d19c2260c6949d81f1ce2b679877478c368c738",
+   "velicina": 1026,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_token_istina.py",
+   "sha256_fajla": "152b6384b2672db0063ebc0bc30d2cd0251f80f5fc51cfcf57ee82cebe9f6f44",
+   "velicina": 1073,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_zakljucak_dopuna.py",
+   "sha256_fajla": "2127eb736c75ee883cc9ab1ad465e50661a642814ba84a6185a369a66229f8a0",
+   "velicina": 1759,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "upisi_zakljucak_u_vrata.py",
+   "sha256_fajla": "e0a2d401464c4c4b640ec5b048d2094b92de591eca5ab5e466772434e04b9f94",
+   "velicina": 1655,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "vaga_dubina_bolesne.py",
+   "sha256_fajla": "f85fa05d69fdfa6cf0ea6d402e540cec0bdbb16b0908158574cc1a2ecdd94a33",
+   "velicina": 3886,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "veliki_prasak.json",
+   "sha256_fajla": "6649c4a1b13b100fd6b431186863eca58c0f847733972ddaf15534808dafaf13",
+   "velicina": 4627,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "veliki_prasak.py",
+   "sha256_fajla": "c1990d59e17d59b7d8b1a50c01658396d33e3ddaf65d0ae2ba7b85c035f37ec9",
+   "velicina": 3891,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zapis_backup.py",
+   "sha256_fajla": "68108db00358916f9a95974d6944ff6480216c5f65e43bfde6e5a9ab321176cf",
+   "velicina": 1304,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zapis_kratka_imena.py",
+   "sha256_fajla": "8c6109baa2887f9a1e4be70e1762735f64b34744cd5b7649ee246a83492d348f",
+   "velicina": 844,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zavrsna_provjera.py",
+   "sha256_fajla": "8beaa17025167a77b9d7a78ec683ca26adb10478f2ce22b1814c197a64f2d38d",
+   "velicina": 1690,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zavrsna_svi.json",
+   "sha256_fajla": "36a25853ee78ac027e867e1f11c4260fc6589ce40136cc78a55d83632301ce54",
+   "velicina": 27229,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zavrsna_svi.py",
+   "sha256_fajla": "c67a4951a2a06cf9a4dc5c4c2451780ede00d27db66c2224f4ed19563647a43c",
+   "velicina": 2578,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zdravlje_svih_156.py",
+   "sha256_fajla": "e02a4b06d22f91bcd254d7b8ccf8f6ef578a67de65e02f51d0b5e1a3dc0dcd52",
+   "velicina": 2954,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zivot_zemlje.json",
+   "sha256_fajla": "3f65baec8d99d6714e1742d2f6c11caca62581b1ad42bfa83d57dfbe3b501d59",
+   "velicina": 3285,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zivot_zemlje.py",
+   "sha256_fajla": "de99ec261493d91daa17f6c99363ded4be5a972475df849ba06409bf4d452ffc",
+   "velicina": 3258,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zivot_zvijezde.json",
+   "sha256_fajla": "4e859487ebbaedb3723ef4a2b62660446e340cce263a723c1aa657a80ecee58c",
+   "velicina": 2044,
+   "vrsta": "segment"
+  },
+  {
+   "ime": "zivot_zvijezde.py",
+   "sha256_fajla": "62d5ad4b6a054bffca3b35c70fed4995afb372c72ee4072483da25b02b06dd50",
+   "velicina": 3388,
+   "vrsta": "segment"
+  }
+ ],
+ "fali_jos": [
+  "git zakljucati pecat",
+  "cekati RU za A B dokaz"
+ ],
+ "lanac": [
+  "kvantno_kapije",
+  "stablo_78",
+  "kalibracija_svjeza",
+  "periodni_sistem",
+  "stanja_118",
+  "molekula_lijek",
+  "dnk_kod",
+  "biologija_dnk",
+  "zivot_zvijezde",
+  "zivot_zemlje",
+  "evolucija_covjeka",
+  "relativnost_gama",
+  "crne_rupe",
+  "entropija",
+  "zavrsna_svi"
+ ],
+ "qp": 1,
+ "sha256": "ab6095955fed235467fcb2a9b17c4bf476a43a9f8541e9ea8c1f217e799c548a",
+ "ukupna_velicina": 2103140897
+}
