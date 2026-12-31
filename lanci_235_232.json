@@ -1,0 +1,187 @@
+{
+ "fali_jos": [
+  "stanja svih 118",
+  "standardni model cijela tabela",
+  "skala vremena od Plancka do svemira",
+  "skala duzine od Plancka do svemira"
+ ],
+ "lanac_232": [
+  {
+   "ime": "Th-232",
+   "maseni": 232,
+   "poluvrijeme": "14.05 milijardi godina",
+   "protoni": 90,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Ra-228",
+   "maseni": 228,
+   "poluvrijeme": "5.75 godina",
+   "protoni": 88,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Ac-228",
+   "maseni": 228,
+   "poluvrijeme": "6.15 sati",
+   "protoni": 89,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Th-228",
+   "maseni": 228,
+   "poluvrijeme": "1.9116 godina",
+   "protoni": 90,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Ra-224",
+   "maseni": 224,
+   "poluvrijeme": "3.6319 dana",
+   "protoni": 88,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Rn-220",
+   "maseni": 220,
+   "poluvrijeme": "55.6 sekundi",
+   "protoni": 86,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Po-216",
+   "maseni": 216,
+   "poluvrijeme": "0.145 sekundi",
+   "protoni": 84,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Pb-212",
+   "maseni": 212,
+   "poluvrijeme": "10.64 sati",
+   "protoni": 82,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Bi-212",
+   "maseni": 212,
+   "poluvrijeme": "60.55 minuta",
+   "protoni": 83,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Po-212",
+   "maseni": 212,
+   "poluvrijeme": "299 nanosekundi",
+   "protoni": 84,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Pb-208",
+   "maseni": 208,
+   "poluvrijeme": "stabilan",
+   "protoni": 82,
+   "raspad": "kraj"
+  }
+ ],
+ "lanac_235": [
+  {
+   "ime": "U-235",
+   "maseni": 235,
+   "poluvrijeme": "704 miliona godina",
+   "protoni": 92,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Th-231",
+   "maseni": 231,
+   "poluvrijeme": "25.52 sata",
+   "protoni": 90,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Pa-231",
+   "maseni": 231,
+   "poluvrijeme": "32760 godina",
+   "protoni": 91,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Ac-227",
+   "maseni": 227,
+   "poluvrijeme": "21.772 godine",
+   "protoni": 89,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Th-227",
+   "maseni": 227,
+   "poluvrijeme": "18.68 dana",
+   "protoni": 90,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Ra-223",
+   "maseni": 223,
+   "poluvrijeme": "11.43 dana",
+   "protoni": 88,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Rn-219",
+   "maseni": 219,
+   "poluvrijeme": "3.96 sekundi",
+   "protoni": 86,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Po-215",
+   "maseni": 215,
+   "poluvrijeme": "1.78 milisekundi",
+   "protoni": 84,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Pb-211",
+   "maseni": 211,
+   "poluvrijeme": "36.1 minuta",
+   "protoni": 82,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Bi-211",
+   "maseni": 211,
+   "poluvrijeme": "2.14 minuta",
+   "protoni": 83,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Tl-207",
+   "maseni": 207,
+   "poluvrijeme": "4.77 minuta",
+   "protoni": 81,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Pb-207",
+   "maseni": 207,
+   "poluvrijeme": "stabilan",
+   "protoni": 82,
+   "raspad": "kraj"
+  }
+ ],
+ "qp": 1,
+ "rezultat_232": {
+  "alfa": 6,
+  "beta": 4,
+  "kraj": "Pb-208",
+  "pocetak": "Th-232"
+ },
+ "rezultat_235": {
+  "alfa": 7,
+  "beta": 4,
+  "kraj": "Pb-207",
+  "pocetak": "U-235"
+ },
+ "sha256": "99c7004e51d137f5c1bd6f1806a8d4a4abfd625be6c970c430eb74eadb01da5f"
+}
