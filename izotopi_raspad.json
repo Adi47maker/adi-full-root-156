@@ -1,0 +1,188 @@
+{
+ "fali_jos": [
+  "energija veze po nukleonu",
+  "antimaterija i kvarkovi",
+  "stanja svih 118",
+  "lanci raspada U-238 do Pb-206"
+ ],
+ "izotopi": {
+  "C-12": {
+   "maseni": 12,
+   "neutroni": 6,
+   "obilnost_posto": 98.93,
+   "poluvrijeme_godina": null,
+   "protoni": 6,
+   "raspad": "stabilan"
+  },
+  "C-13": {
+   "maseni": 13,
+   "neutroni": 7,
+   "obilnost_posto": 1.07,
+   "poluvrijeme_godina": null,
+   "protoni": 6,
+   "raspad": "stabilan"
+  },
+  "C-14": {
+   "maseni": 14,
+   "neutroni": 8,
+   "obilnost_posto": 0.0,
+   "poluvrijeme_godina": 5730,
+   "protoni": 6,
+   "raspad": "beta minus u N-14"
+  },
+  "Co-60": {
+   "maseni": 60,
+   "neutroni": 33,
+   "obilnost_posto": 0.0,
+   "poluvrijeme_godina": 5.2714,
+   "protoni": 27,
+   "raspad": "beta minus u Ni-60 gama"
+  },
+  "Cs-137": {
+   "maseni": 137,
+   "neutroni": 82,
+   "obilnost_posto": 0.0,
+   "poluvrijeme_godina": 30.08,
+   "protoni": 55,
+   "raspad": "beta minus u Ba-137"
+  },
+  "Fe-56": {
+   "maseni": 56,
+   "neutroni": 30,
+   "obilnost_posto": 91.754,
+   "poluvrijeme_godina": null,
+   "protoni": 26,
+   "raspad": "stabilan vrh energije veze"
+  },
+  "H-1 procij": {
+   "maseni": 1,
+   "neutroni": 0,
+   "obilnost_posto": 99.9885,
+   "poluvrijeme_godina": null,
+   "protoni": 1,
+   "raspad": "stabilan"
+  },
+  "H-2 deuterij": {
+   "maseni": 2,
+   "neutroni": 1,
+   "obilnost_posto": 0.0115,
+   "poluvrijeme_godina": null,
+   "protoni": 1,
+   "raspad": "stabilan"
+  },
+  "H-3 tricij": {
+   "maseni": 3,
+   "neutroni": 2,
+   "obilnost_posto": 0.0,
+   "poluvrijeme_godina": 12.32,
+   "protoni": 1,
+   "raspad": "beta minus u He-3"
+  },
+  "He-3": {
+   "maseni": 3,
+   "neutroni": 1,
+   "obilnost_posto": 0.000137,
+   "poluvrijeme_godina": null,
+   "protoni": 2,
+   "raspad": "stabilan"
+  },
+  "He-4": {
+   "maseni": 4,
+   "neutroni": 2,
+   "obilnost_posto": 99.999863,
+   "poluvrijeme_godina": null,
+   "protoni": 2,
+   "raspad": "stabilan"
+  },
+  "I-131": {
+   "maseni": 131,
+   "neutroni": 78,
+   "obilnost_posto": 0.0,
+   "poluvrijeme_godina": 0.021957563312799452,
+   "protoni": 53,
+   "raspad": "beta minus u Xe-131"
+  },
+  "K-40": {
+   "maseni": 40,
+   "neutroni": 21,
+   "obilnost_posto": 0.0117,
+   "poluvrijeme_godina": 1248000000.0,
+   "protoni": 19,
+   "raspad": "beta i hvatanje elektrona"
+  },
+  "N-14": {
+   "maseni": 14,
+   "neutroni": 7,
+   "obilnost_posto": 99.636,
+   "poluvrijeme_godina": null,
+   "protoni": 7,
+   "raspad": "stabilan"
+  },
+  "N-15": {
+   "maseni": 15,
+   "neutroni": 8,
+   "obilnost_posto": 0.364,
+   "poluvrijeme_godina": null,
+   "protoni": 7,
+   "raspad": "stabilan"
+  },
+  "O-16": {
+   "maseni": 16,
+   "neutroni": 8,
+   "obilnost_posto": 99.757,
+   "poluvrijeme_godina": null,
+   "protoni": 8,
+   "raspad": "stabilan"
+  },
+  "O-18": {
+   "maseni": 18,
+   "neutroni": 10,
+   "obilnost_posto": 0.205,
+   "poluvrijeme_godina": null,
+   "protoni": 8,
+   "raspad": "stabilan"
+  },
+  "Pb-208": {
+   "maseni": 208,
+   "neutroni": 126,
+   "obilnost_posto": 52.4,
+   "poluvrijeme_godina": null,
+   "protoni": 82,
+   "raspad": "stabilan kraj lanaca"
+  },
+  "Pu-239": {
+   "maseni": 239,
+   "neutroni": 145,
+   "obilnost_posto": 0.0,
+   "poluvrijeme_godina": 24110,
+   "protoni": 94,
+   "raspad": "alfa u U-235"
+  },
+  "Sr-90": {
+   "maseni": 90,
+   "neutroni": 52,
+   "obilnost_posto": 0.0,
+   "poluvrijeme_godina": 28.79,
+   "protoni": 38,
+   "raspad": "beta minus u Y-90"
+  },
+  "U-235": {
+   "maseni": 235,
+   "neutroni": 143,
+   "obilnost_posto": 0.72,
+   "poluvrijeme_godina": 704000000.0,
+   "protoni": 92,
+   "raspad": "alfa u Th-231 fisija"
+  },
+  "U-238": {
+   "maseni": 238,
+   "neutroni": 146,
+   "obilnost_posto": 99.274,
+   "poluvrijeme_godina": 4468000000.0,
+   "protoni": 92,
+   "raspad": "alfa u Th-234"
+  }
+ },
+ "qp": 1,
+ "sha256": "d823bdec7debdd20ff89a1cbcdd52afbac3fedfb94fbb82f75680664fe5dc872"
+}
