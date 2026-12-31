@@ -1,0 +1,963 @@
+{
+ "elemenata": 118,
+ "elementi": [
+  {
+   "elektroni": 1,
+   "maseni_broj": 1,
+   "neutroni": 0,
+   "protoni": 1,
+   "simbol": "H",
+   "z": 1
+  },
+  {
+   "elektroni": 2,
+   "maseni_broj": 4,
+   "neutroni": 2,
+   "protoni": 2,
+   "simbol": "He",
+   "z": 2
+  },
+  {
+   "elektroni": 3,
+   "maseni_broj": 7,
+   "neutroni": 4,
+   "protoni": 3,
+   "simbol": "Li",
+   "z": 3
+  },
+  {
+   "elektroni": 4,
+   "maseni_broj": 9,
+   "neutroni": 5,
+   "protoni": 4,
+   "simbol": "Be",
+   "z": 4
+  },
+  {
+   "elektroni": 5,
+   "maseni_broj": 11,
+   "neutroni": 6,
+   "protoni": 5,
+   "simbol": "B",
+   "z": 5
+  },
+  {
+   "elektroni": 6,
+   "maseni_broj": 12,
+   "neutroni": 6,
+   "protoni": 6,
+   "simbol": "C",
+   "z": 6
+  },
+  {
+   "elektroni": 7,
+   "maseni_broj": 14,
+   "neutroni": 7,
+   "protoni": 7,
+   "simbol": "N",
+   "z": 7
+  },
+  {
+   "elektroni": 8,
+   "maseni_broj": 16,
+   "neutroni": 8,
+   "protoni": 8,
+   "simbol": "O",
+   "z": 8
+  },
+  {
+   "elektroni": 9,
+   "maseni_broj": 19,
+   "neutroni": 10,
+   "protoni": 9,
+   "simbol": "F",
+   "z": 9
+  },
+  {
+   "elektroni": 10,
+   "maseni_broj": 20,
+   "neutroni": 10,
+   "protoni": 10,
+   "simbol": "Ne",
+   "z": 10
+  },
+  {
+   "elektroni": 11,
+   "maseni_broj": 23,
+   "neutroni": 12,
+   "protoni": 11,
+   "simbol": "Na",
+   "z": 11
+  },
+  {
+   "elektroni": 12,
+   "maseni_broj": 24,
+   "neutroni": 12,
+   "protoni": 12,
+   "simbol": "Mg",
+   "z": 12
+  },
+  {
+   "elektroni": 13,
+   "maseni_broj": 27,
+   "neutroni": 14,
+   "protoni": 13,
+   "simbol": "Al",
+   "z": 13
+  },
+  {
+   "elektroni": 14,
+   "maseni_broj": 28,
+   "neutroni": 14,
+   "protoni": 14,
+   "simbol": "Si",
+   "z": 14
+  },
+  {
+   "elektroni": 15,
+   "maseni_broj": 31,
+   "neutroni": 16,
+   "protoni": 15,
+   "simbol": "P",
+   "z": 15
+  },
+  {
+   "elektroni": 16,
+   "maseni_broj": 32,
+   "neutroni": 16,
+   "protoni": 16,
+   "simbol": "S",
+   "z": 16
+  },
+  {
+   "elektroni": 17,
+   "maseni_broj": 35,
+   "neutroni": 18,
+   "protoni": 17,
+   "simbol": "Cl",
+   "z": 17
+  },
+  {
+   "elektroni": 18,
+   "maseni_broj": 40,
+   "neutroni": 22,
+   "protoni": 18,
+   "simbol": "Ar",
+   "z": 18
+  },
+  {
+   "elektroni": 19,
+   "maseni_broj": 39,
+   "neutroni": 20,
+   "protoni": 19,
+   "simbol": "K",
+   "z": 19
+  },
+  {
+   "elektroni": 20,
+   "maseni_broj": 40,
+   "neutroni": 20,
+   "protoni": 20,
+   "simbol": "Ca",
+   "z": 20
+  },
+  {
+   "elektroni": 21,
+   "maseni_broj": 45,
+   "neutroni": 24,
+   "protoni": 21,
+   "simbol": "Sc",
+   "z": 21
+  },
+  {
+   "elektroni": 22,
+   "maseni_broj": 48,
+   "neutroni": 26,
+   "protoni": 22,
+   "simbol": "Ti",
+   "z": 22
+  },
+  {
+   "elektroni": 23,
+   "maseni_broj": 51,
+   "neutroni": 28,
+   "protoni": 23,
+   "simbol": "V",
+   "z": 23
+  },
+  {
+   "elektroni": 24,
+   "maseni_broj": 52,
+   "neutroni": 28,
+   "protoni": 24,
+   "simbol": "Cr",
+   "z": 24
+  },
+  {
+   "elektroni": 25,
+   "maseni_broj": 55,
+   "neutroni": 30,
+   "protoni": 25,
+   "simbol": "Mn",
+   "z": 25
+  },
+  {
+   "elektroni": 26,
+   "maseni_broj": 56,
+   "neutroni": 30,
+   "protoni": 26,
+   "simbol": "Fe",
+   "z": 26
+  },
+  {
+   "elektroni": 27,
+   "maseni_broj": 59,
+   "neutroni": 32,
+   "protoni": 27,
+   "simbol": "Co",
+   "z": 27
+  },
+  {
+   "elektroni": 28,
+   "maseni_broj": 58,
+   "neutroni": 30,
+   "protoni": 28,
+   "simbol": "Ni",
+   "z": 28
+  },
+  {
+   "elektroni": 29,
+   "maseni_broj": 63,
+   "neutroni": 34,
+   "protoni": 29,
+   "simbol": "Cu",
+   "z": 29
+  },
+  {
+   "elektroni": 30,
+   "maseni_broj": 64,
+   "neutroni": 34,
+   "protoni": 30,
+   "simbol": "Zn",
+   "z": 30
+  },
+  {
+   "elektroni": 31,
+   "maseni_broj": 69,
+   "neutroni": 38,
+   "protoni": 31,
+   "simbol": "Ga",
+   "z": 31
+  },
+  {
+   "elektroni": 32,
+   "maseni_broj": 74,
+   "neutroni": 42,
+   "protoni": 32,
+   "simbol": "Ge",
+   "z": 32
+  },
+  {
+   "elektroni": 33,
+   "maseni_broj": 75,
+   "neutroni": 42,
+   "protoni": 33,
+   "simbol": "As",
+   "z": 33
+  },
+  {
+   "elektroni": 34,
+   "maseni_broj": 80,
+   "neutroni": 46,
+   "protoni": 34,
+   "simbol": "Se",
+   "z": 34
+  },
+  {
+   "elektroni": 35,
+   "maseni_broj": 79,
+   "neutroni": 44,
+   "protoni": 35,
+   "simbol": "Br",
+   "z": 35
+  },
+  {
+   "elektroni": 36,
+   "maseni_broj": 84,
+   "neutroni": 48,
+   "protoni": 36,
+   "simbol": "Kr",
+   "z": 36
+  },
+  {
+   "elektroni": 37,
+   "maseni_broj": 85,
+   "neutroni": 48,
+   "protoni": 37,
+   "simbol": "Rb",
+   "z": 37
+  },
+  {
+   "elektroni": 38,
+   "maseni_broj": 88,
+   "neutroni": 50,
+   "protoni": 38,
+   "simbol": "Sr",
+   "z": 38
+  },
+  {
+   "elektroni": 39,
+   "maseni_broj": 89,
+   "neutroni": 50,
+   "protoni": 39,
+   "simbol": "Y",
+   "z": 39
+  },
+  {
+   "elektroni": 40,
+   "maseni_broj": 90,
+   "neutroni": 50,
+   "protoni": 40,
+   "simbol": "Zr",
+   "z": 40
+  },
+  {
+   "elektroni": 41,
+   "maseni_broj": 93,
+   "neutroni": 52,
+   "protoni": 41,
+   "simbol": "Nb",
+   "z": 41
+  },
+  {
+   "elektroni": 42,
+   "maseni_broj": 96,
+   "neutroni": 54,
+   "protoni": 42,
+   "simbol": "Mo",
+   "z": 42
+  },
+  {
+   "elektroni": 43,
+   "maseni_broj": 98,
+   "neutroni": 55,
+   "protoni": 43,
+   "simbol": "Tc",
+   "z": 43
+  },
+  {
+   "elektroni": 44,
+   "maseni_broj": 102,
+   "neutroni": 58,
+   "protoni": 44,
+   "simbol": "Ru",
+   "z": 44
+  },
+  {
+   "elektroni": 45,
+   "maseni_broj": 103,
+   "neutroni": 58,
+   "protoni": 45,
+   "simbol": "Rh",
+   "z": 45
+  },
+  {
+   "elektroni": 46,
+   "maseni_broj": 106,
+   "neutroni": 60,
+   "protoni": 46,
+   "simbol": "Pd",
+   "z": 46
+  },
+  {
+   "elektroni": 47,
+   "maseni_broj": 107,
+   "neutroni": 60,
+   "protoni": 47,
+   "simbol": "Ag",
+   "z": 47
+  },
+  {
+   "elektroni": 48,
+   "maseni_broj": 114,
+   "neutroni": 66,
+   "protoni": 48,
+   "simbol": "Cd",
+   "z": 48
+  },
+  {
+   "elektroni": 49,
+   "maseni_broj": 115,
+   "neutroni": 66,
+   "protoni": 49,
+   "simbol": "In",
+   "z": 49
+  },
+  {
+   "elektroni": 50,
+   "maseni_broj": 120,
+   "neutroni": 70,
+   "protoni": 50,
+   "simbol": "Sn",
+   "z": 50
+  },
+  {
+   "elektroni": 51,
+   "maseni_broj": 121,
+   "neutroni": 70,
+   "protoni": 51,
+   "simbol": "Sb",
+   "z": 51
+  },
+  {
+   "elektroni": 52,
+   "maseni_broj": 130,
+   "neutroni": 78,
+   "protoni": 52,
+   "simbol": "Te",
+   "z": 52
+  },
+  {
+   "elektroni": 53,
+   "maseni_broj": 127,
+   "neutroni": 74,
+   "protoni": 53,
+   "simbol": "I",
+   "z": 53
+  },
+  {
+   "elektroni": 54,
+   "maseni_broj": 132,
+   "neutroni": 78,
+   "protoni": 54,
+   "simbol": "Xe",
+   "z": 54
+  },
+  {
+   "elektroni": 55,
+   "maseni_broj": 133,
+   "neutroni": 78,
+   "protoni": 55,
+   "simbol": "Cs",
+   "z": 55
+  },
+  {
+   "elektroni": 56,
+   "maseni_broj": 138,
+   "neutroni": 82,
+   "protoni": 56,
+   "simbol": "Ba",
+   "z": 56
+  },
+  {
+   "elektroni": 57,
+   "maseni_broj": 139,
+   "neutroni": 82,
+   "protoni": 57,
+   "simbol": "La",
+   "z": 57
+  },
+  {
+   "elektroni": 58,
+   "maseni_broj": 140,
+   "neutroni": 82,
+   "protoni": 58,
+   "simbol": "Ce",
+   "z": 58
+  },
+  {
+   "elektroni": 59,
+   "maseni_broj": 141,
+   "neutroni": 82,
+   "protoni": 59,
+   "simbol": "Pr",
+   "z": 59
+  },
+  {
+   "elektroni": 60,
+   "maseni_broj": 144,
+   "neutroni": 84,
+   "protoni": 60,
+   "simbol": "Nd",
+   "z": 60
+  },
+  {
+   "elektroni": 61,
+   "maseni_broj": 145,
+   "neutroni": 84,
+   "protoni": 61,
+   "simbol": "Pm",
+   "z": 61
+  },
+  {
+   "elektroni": 62,
+   "maseni_broj": 150,
+   "neutroni": 88,
+   "protoni": 62,
+   "simbol": "Sm",
+   "z": 62
+  },
+  {
+   "elektroni": 63,
+   "maseni_broj": 153,
+   "neutroni": 90,
+   "protoni": 63,
+   "simbol": "Eu",
+   "z": 63
+  },
+  {
+   "elektroni": 64,
+   "maseni_broj": 158,
+   "neutroni": 94,
+   "protoni": 64,
+   "simbol": "Gd",
+   "z": 64
+  },
+  {
+   "elektroni": 65,
+   "maseni_broj": 159,
+   "neutroni": 94,
+   "protoni": 65,
+   "simbol": "Tb",
+   "z": 65
+  },
+  {
+   "elektroni": 66,
+   "maseni_broj": 164,
+   "neutroni": 98,
+   "protoni": 66,
+   "simbol": "Dy",
+   "z": 66
+  },
+  {
+   "elektroni": 67,
+   "maseni_broj": 165,
+   "neutroni": 98,
+   "protoni": 67,
+   "simbol": "Ho",
+   "z": 67
+  },
+  {
+   "elektroni": 68,
+   "maseni_broj": 166,
+   "neutroni": 98,
+   "protoni": 68,
+   "simbol": "Er",
+   "z": 68
+  },
+  {
+   "elektroni": 69,
+   "maseni_broj": 169,
+   "neutroni": 100,
+   "protoni": 69,
+   "simbol": "Tm",
+   "z": 69
+  },
+  {
+   "elektroni": 70,
+   "maseni_broj": 174,
+   "neutroni": 104,
+   "protoni": 70,
+   "simbol": "Yb",
+   "z": 70
+  },
+  {
+   "elektroni": 71,
+   "maseni_broj": 175,
+   "neutroni": 104,
+   "protoni": 71,
+   "simbol": "Lu",
+   "z": 71
+  },
+  {
+   "elektroni": 72,
+   "maseni_broj": 178,
+   "neutroni": 106,
+   "protoni": 72,
+   "simbol": "Hf",
+   "z": 72
+  },
+  {
+   "elektroni": 73,
+   "maseni_broj": 181,
+   "neutroni": 108,
+   "protoni": 73,
+   "simbol": "Ta",
+   "z": 73
+  },
+  {
+   "elektroni": 74,
+   "maseni_broj": 184,
+   "neutroni": 110,
+   "protoni": 74,
+   "simbol": "W",
+   "z": 74
+  },
+  {
+   "elektroni": 75,
+   "maseni_broj": 187,
+   "neutroni": 112,
+   "protoni": 75,
+   "simbol": "Re",
+   "z": 75
+  },
+  {
+   "elektroni": 76,
+   "maseni_broj": 192,
+   "neutroni": 116,
+   "protoni": 76,
+   "simbol": "Os",
+   "z": 76
+  },
+  {
+   "elektroni": 77,
+   "maseni_broj": 193,
+   "neutroni": 116,
+   "protoni": 77,
+   "simbol": "Ir",
+   "z": 77
+  },
+  {
+   "elektroni": 78,
+   "maseni_broj": 195,
+   "neutroni": 117,
+   "protoni": 78,
+   "simbol": "Pt",
+   "z": 78
+  },
+  {
+   "elektroni": 79,
+   "maseni_broj": 197,
+   "neutroni": 118,
+   "protoni": 79,
+   "simbol": "Au",
+   "z": 79
+  },
+  {
+   "elektroni": 80,
+   "maseni_broj": 202,
+   "neutroni": 122,
+   "protoni": 80,
+   "simbol": "Hg",
+   "z": 80
+  },
+  {
+   "elektroni": 81,
+   "maseni_broj": 205,
+   "neutroni": 124,
+   "protoni": 81,
+   "simbol": "Tl",
+   "z": 81
+  },
+  {
+   "elektroni": 82,
+   "maseni_broj": 208,
+   "neutroni": 126,
+   "protoni": 82,
+   "simbol": "Pb",
+   "z": 82
+  },
+  {
+   "elektroni": 83,
+   "maseni_broj": 209,
+   "neutroni": 126,
+   "protoni": 83,
+   "simbol": "Bi",
+   "z": 83
+  },
+  {
+   "elektroni": 84,
+   "maseni_broj": 209,
+   "neutroni": 125,
+   "protoni": 84,
+   "simbol": "Po",
+   "z": 84
+  },
+  {
+   "elektroni": 85,
+   "maseni_broj": 210,
+   "neutroni": 125,
+   "protoni": 85,
+   "simbol": "At",
+   "z": 85
+  },
+  {
+   "elektroni": 86,
+   "maseni_broj": 222,
+   "neutroni": 136,
+   "protoni": 86,
+   "simbol": "Rn",
+   "z": 86
+  },
+  {
+   "elektroni": 87,
+   "maseni_broj": 223,
+   "neutroni": 136,
+   "protoni": 87,
+   "simbol": "Fr",
+   "z": 87
+  },
+  {
+   "elektroni": 88,
+   "maseni_broj": 226,
+   "neutroni": 138,
+   "protoni": 88,
+   "simbol": "Ra",
+   "z": 88
+  },
+  {
+   "elektroni": 89,
+   "maseni_broj": 227,
+   "neutroni": 138,
+   "protoni": 89,
+   "simbol": "Ac",
+   "z": 89
+  },
+  {
+   "elektroni": 90,
+   "maseni_broj": 232,
+   "neutroni": 142,
+   "protoni": 90,
+   "simbol": "Th",
+   "z": 90
+  },
+  {
+   "elektroni": 91,
+   "maseni_broj": 231,
+   "neutroni": 140,
+   "protoni": 91,
+   "simbol": "Pa",
+   "z": 91
+  },
+  {
+   "elektroni": 92,
+   "maseni_broj": 238,
+   "neutroni": 146,
+   "protoni": 92,
+   "simbol": "U",
+   "z": 92
+  },
+  {
+   "elektroni": 93,
+   "maseni_broj": 237,
+   "neutroni": 144,
+   "protoni": 93,
+   "simbol": "Np",
+   "z": 93
+  },
+  {
+   "elektroni": 94,
+   "maseni_broj": 244,
+   "neutroni": 150,
+   "protoni": 94,
+   "simbol": "Pu",
+   "z": 94
+  },
+  {
+   "elektroni": 95,
+   "maseni_broj": 243,
+   "neutroni": 148,
+   "protoni": 95,
+   "simbol": "Am",
+   "z": 95
+  },
+  {
+   "elektroni": 96,
+   "maseni_broj": 247,
+   "neutroni": 151,
+   "protoni": 96,
+   "simbol": "Cm",
+   "z": 96
+  },
+  {
+   "elektroni": 97,
+   "maseni_broj": 247,
+   "neutroni": 150,
+   "protoni": 97,
+   "simbol": "Bk",
+   "z": 97
+  },
+  {
+   "elektroni": 98,
+   "maseni_broj": 251,
+   "neutroni": 153,
+   "protoni": 98,
+   "simbol": "Cf",
+   "z": 98
+  },
+  {
+   "elektroni": 99,
+   "maseni_broj": 252,
+   "neutroni": 153,
+   "protoni": 99,
+   "simbol": "Es",
+   "z": 99
+  },
+  {
+   "elektroni": 100,
+   "maseni_broj": 257,
+   "neutroni": 157,
+   "protoni": 100,
+   "simbol": "Fm",
+   "z": 100
+  },
+  {
+   "elektroni": 101,
+   "maseni_broj": 258,
+   "neutroni": 157,
+   "protoni": 101,
+   "simbol": "Md",
+   "z": 101
+  },
+  {
+   "elektroni": 102,
+   "maseni_broj": 259,
+   "neutroni": 157,
+   "protoni": 102,
+   "simbol": "No",
+   "z": 102
+  },
+  {
+   "elektroni": 103,
+   "maseni_broj": 266,
+   "neutroni": 163,
+   "protoni": 103,
+   "simbol": "Lr",
+   "z": 103
+  },
+  {
+   "elektroni": 104,
+   "maseni_broj": 267,
+   "neutroni": 163,
+   "protoni": 104,
+   "simbol": "Rf",
+   "z": 104
+  },
+  {
+   "elektroni": 105,
+   "maseni_broj": 268,
+   "neutroni": 163,
+   "protoni": 105,
+   "simbol": "Db",
+   "z": 105
+  },
+  {
+   "elektroni": 106,
+   "maseni_broj": 269,
+   "neutroni": 163,
+   "protoni": 106,
+   "simbol": "Sg",
+   "z": 106
+  },
+  {
+   "elektroni": 107,
+   "maseni_broj": 270,
+   "neutroni": 163,
+   "protoni": 107,
+   "simbol": "Bh",
+   "z": 107
+  },
+  {
+   "elektroni": 108,
+   "maseni_broj": 277,
+   "neutroni": 169,
+   "protoni": 108,
+   "simbol": "Hs",
+   "z": 108
+  },
+  {
+   "elektroni": 109,
+   "maseni_broj": 278,
+   "neutroni": 169,
+   "protoni": 109,
+   "simbol": "Mt",
+   "z": 109
+  },
+  {
+   "elektroni": 110,
+   "maseni_broj": 281,
+   "neutroni": 171,
+   "protoni": 110,
+   "simbol": "Ds",
+   "z": 110
+  },
+  {
+   "elektroni": 111,
+   "maseni_broj": 282,
+   "neutroni": 171,
+   "protoni": 111,
+   "simbol": "Rg",
+   "z": 111
+  },
+  {
+   "elektroni": 112,
+   "maseni_broj": 285,
+   "neutroni": 173,
+   "protoni": 112,
+   "simbol": "Cn",
+   "z": 112
+  },
+  {
+   "elektroni": 113,
+   "maseni_broj": 286,
+   "neutroni": 173,
+   "protoni": 113,
+   "simbol": "Nh",
+   "z": 113
+  },
+  {
+   "elektroni": 114,
+   "maseni_broj": 289,
+   "neutroni": 175,
+   "protoni": 114,
+   "simbol": "Fl",
+   "z": 114
+  },
+  {
+   "elektroni": 115,
+   "maseni_broj": 290,
+   "neutroni": 175,
+   "protoni": 115,
+   "simbol": "Mc",
+   "z": 115
+  },
+  {
+   "elektroni": 116,
+   "maseni_broj": 293,
+   "neutroni": 177,
+   "protoni": 116,
+   "simbol": "Lv",
+   "z": 116
+  },
+  {
+   "elektroni": 117,
+   "maseni_broj": 294,
+   "neutroni": 177,
+   "protoni": 117,
+   "simbol": "Ts",
+   "z": 117
+  },
+  {
+   "elektroni": 118,
+   "maseni_broj": 294,
+   "neutroni": 176,
+   "protoni": 118,
+   "simbol": "Og",
+   "z": 118
+  }
+ ],
+ "fali": [
+  "izotopi svakog elementa posebno",
+  "elektronske ljuske i orbitale",
+  "oksidacijska stanja i veze",
+  "poluvrijeme raspada radioaktivnih",
+  "energija veze po nukleonu kriva",
+  "antimaterija i ostale subatomske cestice kvarkovi"
+ ],
+ "fisija": "U-235 + neutron -> Ba-141 + Kr-92 + 3 neutrona 200 MeV",
+ "fuzija": "D + T -> He-4 + neutron 17.6 MeV",
+ "qp": 1,
+ "seed": 418,
+ "sha256": "9868a1750444cc2c9bad2f6cb0dac1007ab6bd53f095f65e250c6a0fcb462f67",
+ "stanje": "RACUN"
+}
