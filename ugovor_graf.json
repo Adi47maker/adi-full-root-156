@@ -1,0 +1,31 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz"
+ ],
+ "graf_isti": true,
+ "losih_proba_palo": 5,
+ "qp": 1,
+ "rezultati": [
+  {
+   "backend": "ibm_kingston",
+   "centar_daljina": 16,
+   "centri": [
+    78
+   ],
+   "edges": 176,
+   "precnik": 32
+  },
+  {
+   "backend": "ibm_fez",
+   "centar_daljina": 16,
+   "centri": [
+    78
+   ],
+   "edges": 176,
+   "precnik": 32
+  }
+ ],
+ "sha256": "c2cd5751ad178f659cb4cb09e99dcbc80ad33e5aa6197e6d3cc019f7e5badc7c"
+}
