@@ -1,0 +1,198 @@
+{
+ "fali_jos": [
+  "antimaterija i kvarkovi",
+  "stanja svih 118",
+  "lanci raspada U-238 do Pb-206",
+  "masa defekt E mc2 racun"
+ ],
+ "fisija_u235_mev_okvirno": 190.12,
+ "fuzija_dt_mev": 17.59,
+ "podaci": [
+  {
+   "ime": "H-1",
+   "maseni": 1,
+   "mev_po_nukleonu": 0.0
+  },
+  {
+   "ime": "H-2 deuterij",
+   "maseni": 2,
+   "mev_po_nukleonu": 1.112
+  },
+  {
+   "ime": "H-3 tricij",
+   "maseni": 3,
+   "mev_po_nukleonu": 2.827
+  },
+  {
+   "ime": "He-3",
+   "maseni": 3,
+   "mev_po_nukleonu": 2.573
+  },
+  {
+   "ime": "He-4",
+   "maseni": 4,
+   "mev_po_nukleonu": 7.074
+  },
+  {
+   "ime": "Li-6",
+   "maseni": 6,
+   "mev_po_nukleonu": 5.332
+  },
+  {
+   "ime": "Li-7",
+   "maseni": 7,
+   "mev_po_nukleonu": 5.606
+  },
+  {
+   "ime": "Be-9",
+   "maseni": 9,
+   "mev_po_nukleonu": 6.463
+  },
+  {
+   "ime": "B-11",
+   "maseni": 11,
+   "mev_po_nukleonu": 6.928
+  },
+  {
+   "ime": "C-12",
+   "maseni": 12,
+   "mev_po_nukleonu": 7.68
+  },
+  {
+   "ime": "N-14",
+   "maseni": 14,
+   "mev_po_nukleonu": 7.476
+  },
+  {
+   "ime": "O-16",
+   "maseni": 16,
+   "mev_po_nukleonu": 7.976
+  },
+  {
+   "ime": "Ne-20",
+   "maseni": 20,
+   "mev_po_nukleonu": 8.032
+  },
+  {
+   "ime": "Mg-24",
+   "maseni": 24,
+   "mev_po_nukleonu": 8.261
+  },
+  {
+   "ime": "Si-28",
+   "maseni": 28,
+   "mev_po_nukleonu": 8.448
+  },
+  {
+   "ime": "S-32",
+   "maseni": 32,
+   "mev_po_nukleonu": 8.493
+  },
+  {
+   "ime": "Ca-40",
+   "maseni": 40,
+   "mev_po_nukleonu": 8.551
+  },
+  {
+   "ime": "Ti-48",
+   "maseni": 48,
+   "mev_po_nukleonu": 8.723
+  },
+  {
+   "ime": "Cr-52",
+   "maseni": 52,
+   "mev_po_nukleonu": 8.776
+  },
+  {
+   "ime": "Fe-54",
+   "maseni": 54,
+   "mev_po_nukleonu": 8.736
+  },
+  {
+   "ime": "Fe-56",
+   "maseni": 56,
+   "mev_po_nukleonu": 8.79
+  },
+  {
+   "ime": "Fe-58",
+   "maseni": 58,
+   "mev_po_nukleonu": 8.792
+  },
+  {
+   "ime": "Ni-58",
+   "maseni": 58,
+   "mev_po_nukleonu": 8.732
+  },
+  {
+   "ime": "Ni-60",
+   "maseni": 60,
+   "mev_po_nukleonu": 8.781
+  },
+  {
+   "ime": "Ni-62",
+   "maseni": 62,
+   "mev_po_nukleonu": 8.795
+  },
+  {
+   "ime": "Cu-63",
+   "maseni": 63,
+   "mev_po_nukleonu": 8.752
+  },
+  {
+   "ime": "Zn-64",
+   "maseni": 64,
+   "mev_po_nukleonu": 8.736
+  },
+  {
+   "ime": "Kr-84",
+   "maseni": 84,
+   "mev_po_nukleonu": 8.717
+  },
+  {
+   "ime": "Mo-98",
+   "maseni": 98,
+   "mev_po_nukleonu": 8.634
+  },
+  {
+   "ime": "Sn-120",
+   "maseni": 120,
+   "mev_po_nukleonu": 8.505
+  },
+  {
+   "ime": "Xe-132",
+   "maseni": 132,
+   "mev_po_nukleonu": 8.431
+  },
+  {
+   "ime": "Ba-138",
+   "maseni": 138,
+   "mev_po_nukleonu": 8.393
+  },
+  {
+   "ime": "Ce-140",
+   "maseni": 140,
+   "mev_po_nukleonu": 8.376
+  },
+  {
+   "ime": "Pb-208",
+   "maseni": 208,
+   "mev_po_nukleonu": 7.867
+  },
+  {
+   "ime": "U-235",
+   "maseni": 235,
+   "mev_po_nukleonu": 7.591
+  },
+  {
+   "ime": "U-238",
+   "maseni": 238,
+   "mev_po_nukleonu": 7.57
+  }
+ ],
+ "qp": 1,
+ "sha256": "e9f50828f8dc368dfad872f743eba68e7fc5058d3c1f3357894f2b8ec444e3a3",
+ "vrh": {
+  "ime": "Ni-62",
+  "mev_po_nukleonu": 8.795
+ }
+}
