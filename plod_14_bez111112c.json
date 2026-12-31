@@ -1,0 +1,100 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "iste_grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "master_izbaceni": [
+  107,
+  120,
+  121,
+  146
+ ],
+ "mjerenja": [
+  {
+   "cijelo": true,
+   "cz": 154,
+   "dubina": 114,
+   "ime": "SA111112",
+   "najgore_cz_veze": [
+    [
+     111,
+     112,
+     1,
+     0.10715013673824059
+    ],
+    [
+     86,
+     87,
+     1,
+     0.0381656768012745
+    ],
+    [
+     119,
+     133,
+     1,
+     0.028411056473611862
+    ],
+    [
+     131,
+     138,
+     1,
+     0.01679623312453668
+    ],
+    [
+     6,
+     7,
+     1,
+     0.010796822902020192
+    ]
+   ],
+   "prezivljavanje_ukupno": 0.04676476589529746,
+   "suma_cz_greske": 0.6080879706424009,
+   "suma_readout_greske": 2.4005126953125,
+   "suma_ukupno": 3.008600665954901,
+   "velicine": [
+    80,
+    72
+   ],
+   "zabranjena_u_kolu": 1
+  },
+  {
+   "cijelo": false,
+   "grana_broj": 3,
+   "ime": "BEZ111112",
+   "velicine": [
+    79,
+    72,
+    1
+   ]
+  }
+ ],
+ "plod": 14,
+ "qp": 1,
+ "sha256": "1ef904a7399d8d556a7a06699875fd84cebfa5a2ea8aee7d0a1b81bbe3bfa16f",
+ "zabranjena_veza": [
+  111,
+  112
+ ]
+}
