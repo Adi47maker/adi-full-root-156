@@ -1,0 +1,69 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "kubit 146 po mjerenju tog dana",
+  "svjeza kalibracija na dan slanja"
+ ],
+ "maska_broj": 13,
+ "nivoi": [
+  {
+   "dubina": 193,
+   "kapija": 2560,
+   "nivo": 0,
+   "operacije": {
+    "ecr": 158,
+    "rz": 1602,
+    "sx": 564,
+    "x": 236
+   }
+  },
+  {
+   "dubina": 73,
+   "kapija": 1204,
+   "nivo": 1,
+   "operacije": {
+    "ecr": 158,
+    "rz": 639,
+    "sx": 372,
+    "x": 35
+   }
+  },
+  {
+   "dubina": 132,
+   "kapija": 1378,
+   "nivo": 2,
+   "operacije": {
+    "ecr": 158,
+    "rz": 744,
+    "sx": 443,
+    "x": 33
+   }
+  },
+  {
+   "dubina": 132,
+   "kapija": 1375,
+   "nivo": 3,
+   "operacije": {
+    "ecr": 158,
+    "rz": 742,
+    "sx": 443,
+    "x": 32
+   }
+  }
+ ],
+ "prije": {
+  "dubina": 25,
+  "kapija": 238,
+  "operacije": {
+   "cx": 158,
+   "h": 2,
+   "x": 78
+  }
+ },
+ "qp": 1,
+ "seed": 418,
+ "sha256": "daab63fc3edd638a94d8c469f5ba880aab18f53f2157ac7cba0c5c1b9f1720aa"
+}
