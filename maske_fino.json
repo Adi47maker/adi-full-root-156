@@ -1,0 +1,1170 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "kubit 146 po mjerenju tog dana",
+  "svjeza kalibracija na dan slanja"
+ ],
+ "izbacen": 146,
+ "maske": [
+  {
+   "broj": 0,
+   "cz_log": 0.811852941515965,
+   "cz_zbir": 0.7928150886000744,
+   "grlo_cz_log": 0.04411277371821935,
+   "grlo_readout_zbir": 0.1224365234375,
+   "iste_veze": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     83,
+     96
+    ],
+    [
+     85,
+     86
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 13,
+   "velicine_grana": [
+    84,
+    71
+   ]
+  },
+  {
+   "broj": 1,
+   "cz_log": 0.8309804222043102,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.010032873359233052,
+   "grlo_readout_zbir": 0.1024169921875,
+   "iste_veze": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 5,
+   "velicine_grana": [
+    80,
+    75
+   ]
+  },
+  {
+   "broj": 2,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.012118142808185994,
+   "grlo_readout_zbir": 0.0972900390625,
+   "iste_veze": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     77,
+     85
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 3,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.00574939918292787,
+   "grlo_readout_zbir": 0.096923828125,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 5,
+   "velicine_grana": [
+    80,
+    75
+   ]
+  },
+  {
+   "broj": 4,
+   "cz_log": 0.83098042220431,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.007834668631880811,
+   "grlo_readout_zbir": 0.091796875,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 5,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.007303770966710643,
+   "grlo_readout_zbir": 0.092041015625,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     79,
+     93
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 5,
+   "velicine_grana": [
+    80,
+    75
+   ]
+  },
+  {
+   "broj": 6,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.811029836939409,
+   "grlo_cz_log": 0.009389040415663585,
+   "grlo_readout_zbir": 0.0869140625,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 7,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.006079300368695948,
+   "grlo_readout_zbir": 0.1236572265625,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     82,
+     83
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 5,
+   "velicine_grana": [
+    80,
+    75
+   ]
+  },
+  {
+   "broj": 8,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.811029836939409,
+   "grlo_cz_log": 0.013747880940750327,
+   "grlo_readout_zbir": 0.087158203125,
+   "iste_veze": [
+    [
+     61,
+     76
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 9,
+   "cz_log": 0.8309804222043102,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.0153022527245331,
+   "grlo_readout_zbir": 0.082275390625,
+   "iste_veze": [
+    [
+     61,
+     76
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 10,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.011018778548227918,
+   "grlo_readout_zbir": 0.0767822265625,
+   "iste_veze": [
+    [
+     61,
+     76
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 11,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394091,
+   "grlo_cz_log": 0.013462206565818565,
+   "grlo_readout_zbir": 0.0814208984375,
+   "iste_veze": [
+    [
+     61,
+     62
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 3,
+   "velicine_grana": [
+    79,
+    76
+   ]
+  },
+  {
+   "broj": 12,
+   "cz_log": 0.83098042220431,
+   "cz_zbir": 0.8110298369394092,
+   "grlo_cz_log": 0.015016578349601338,
+   "grlo_readout_zbir": 0.0765380859375,
+   "iste_veze": [
+    [
+     61,
+     62
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 3,
+   "velicine_grana": [
+    79,
+    76
+   ]
+  },
+  {
+   "broj": 13,
+   "cz_log": 0.83098042220431,
+   "cz_zbir": 0.811029836939409,
+   "grlo_cz_log": 0.010733104173296155,
+   "grlo_readout_zbir": 0.071044921875,
+   "iste_veze": [
+    [
+     61,
+     62
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 3,
+   "velicine_grana": [
+    79,
+    76
+   ]
+  },
+  {
+   "broj": 14,
+   "cz_log": 0.7781039731344214,
+   "cz_zbir": 0.7598144859935095,
+   "grlo_cz_log": 0.010144298648589272,
+   "grlo_readout_zbir": 0.0872802734375,
+   "iste_veze": [
+    [
+     56,
+     63
+    ],
+    [
+     65,
+     66
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 11,
+   "velicine_grana": [
+    83,
+    72
+   ]
+  },
+  {
+   "broj": 15,
+   "cz_log": 0.83098042220431,
+   "cz_zbir": 0.8110298369394091,
+   "grlo_cz_log": 0.01394332940073966,
+   "grlo_readout_zbir": 0.0869140625,
+   "iste_veze": [
+    [
+     62,
+     63
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 3,
+   "velicine_grana": [
+    79,
+    76
+   ]
+  },
+  {
+   "broj": 16,
+   "cz_log": 0.83098042220431,
+   "cz_zbir": 0.8110298369394091,
+   "grlo_cz_log": 0.01394332940073966,
+   "grlo_readout_zbir": 0.0869140625,
+   "iste_veze": [
+    [
+     62,
+     63
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 3,
+   "velicine_grana": [
+    79,
+    76
+   ]
+  },
+  {
+   "broj": 17,
+   "cz_log": 0.7781039731344214,
+   "cz_zbir": 0.7598144859935095,
+   "grlo_cz_log": 0.010144298648589272,
+   "grlo_readout_zbir": 0.0872802734375,
+   "iste_veze": [
+    [
+     56,
+     63
+    ],
+    [
+     65,
+     66
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 11,
+   "velicine_grana": [
+    83,
+    72
+   ]
+  },
+  {
+   "broj": 18,
+   "cz_log": 0.83098042220431,
+   "cz_zbir": 0.811029836939409,
+   "grlo_cz_log": 0.010733104173296155,
+   "grlo_readout_zbir": 0.071044921875,
+   "iste_veze": [
+    [
+     61,
+     62
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 3,
+   "velicine_grana": [
+    79,
+    76
+   ]
+  },
+  {
+   "broj": 19,
+   "cz_log": 0.83098042220431,
+   "cz_zbir": 0.8110298369394092,
+   "grlo_cz_log": 0.015016578349601338,
+   "grlo_readout_zbir": 0.0765380859375,
+   "iste_veze": [
+    [
+     61,
+     62
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 3,
+   "velicine_grana": [
+    79,
+    76
+   ]
+  },
+  {
+   "broj": 20,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394091,
+   "grlo_cz_log": 0.013462206565818565,
+   "grlo_readout_zbir": 0.0814208984375,
+   "iste_veze": [
+    [
+     61,
+     62
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jaki_kubiti": [
+    154,
+    10
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 3,
+   "velicine_grana": [
+    79,
+    76
+   ]
+  },
+  {
+   "broj": 21,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.011018778548227918,
+   "grlo_readout_zbir": 0.0767822265625,
+   "iste_veze": [
+    [
+     61,
+     76
+    ],
+    [
+     65,
+     77
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 22,
+   "cz_log": 0.8309804222043102,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.0153022527245331,
+   "grlo_readout_zbir": 0.082275390625,
+   "iste_veze": [
+    [
+     61,
+     76
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 23,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.811029836939409,
+   "grlo_cz_log": 0.013747880940750327,
+   "grlo_readout_zbir": 0.087158203125,
+   "iste_veze": [
+    [
+     61,
+     76
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 24,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.006079300368695948,
+   "grlo_readout_zbir": 0.1236572265625,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     82,
+     83
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 5,
+   "velicine_grana": [
+    80,
+    75
+   ]
+  },
+  {
+   "broj": 25,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.811029836939409,
+   "grlo_cz_log": 0.009389040415663585,
+   "grlo_readout_zbir": 0.0869140625,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     79,
+     93
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 26,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.007303770966710643,
+   "grlo_readout_zbir": 0.092041015625,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     69,
+     78
+    ],
+    [
+     79,
+     93
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 5,
+   "velicine_grana": [
+    80,
+    75
+   ]
+  },
+  {
+   "broj": 27,
+   "cz_log": 0.83098042220431,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.007834668631880811,
+   "grlo_readout_zbir": 0.091796875,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     78,
+     89
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 28,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.00574939918292787,
+   "grlo_readout_zbir": 0.096923828125,
+   "iste_veze": [
+    [
+     65,
+     77
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     78,
+     89
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 5,
+   "velicine_grana": [
+    80,
+    75
+   ]
+  },
+  {
+   "broj": 29,
+   "cz_log": 0.8309804222043101,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.012118142808185994,
+   "grlo_readout_zbir": 0.0972900390625,
+   "iste_veze": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     76,
+     81
+    ],
+    [
+     77,
+     85
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 1,
+   "velicine_grana": [
+    78,
+    77
+   ]
+  },
+  {
+   "broj": 30,
+   "cz_log": 0.8309804222043102,
+   "cz_zbir": 0.8110298369394089,
+   "grlo_cz_log": 0.010032873359233052,
+   "grlo_readout_zbir": 0.1024169921875,
+   "iste_veze": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     77,
+     85
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 5,
+   "velicine_grana": [
+    80,
+    75
+   ]
+  },
+  {
+   "broj": 31,
+   "cz_log": 0.811852941515965,
+   "cz_zbir": 0.7928150886000744,
+   "grlo_cz_log": 0.04411277371821935,
+   "grlo_readout_zbir": 0.1224365234375,
+   "iste_veze": [
+    [
+     69,
+     78
+    ],
+    [
+     73,
+     79
+    ],
+    [
+     83,
+     96
+    ],
+    [
+     85,
+     86
+    ]
+   ],
+   "jaki_kubiti": [
+    10,
+    154
+   ],
+   "najvise_koraka": 27,
+   "vaga_razlika": 13,
+   "velicine_grana": [
+    84,
+    71
+   ]
+  }
+ ],
+ "najfinija_maska": 14,
+ "qp": 1,
+ "rang_brojevi": [
+  14,
+  17,
+  0,
+  31,
+  13,
+  18,
+  12,
+  19,
+  15,
+  16,
+  4,
+  27,
+  10,
+  21,
+  11,
+  20,
+  6,
+  25,
+  8,
+  23,
+  5,
+  26,
+  3,
+  28,
+  2,
+  29,
+  7,
+  24,
+  9,
+  22,
+  1,
+  30
+ ],
+ "sha256": "de30671982d8561bc57bb51b6ec8cf7c6d6caf845ca2c8e769d03a8d085bdcd8"
+}
