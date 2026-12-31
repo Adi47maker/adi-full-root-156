@@ -1,0 +1,14 @@
+{
+ "fajlova_u_zip": 37,
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz"
+ ],
+ "qp": 1,
+ "sha256": "045aa30f75546f4d68f0f4387ca51bd07096ddfc974ec01b8d02dfeb145fe912",
+ "sha_isti": true,
+ "zip_putanja": "C:\\ADI_418\\BACKUP_418\\adi_backup_segmenti_418.zip",
+ "zip_sha256": "ccf2a031b3f6a537328d7f15ff6acb3ff043e2b05f4e66915fe1115c6009970c",
+ "zip_velicina": 88380
+}
