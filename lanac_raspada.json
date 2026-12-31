@@ -1,0 +1,119 @@
+{
+ "alfa": 8,
+ "beta": 6,
+ "fali_jos": [
+  "stanja svih 118",
+  "standardni model cijela tabela",
+  "skala vremena od Plancka do svemira",
+  "lanci U-235 i Th-232"
+ ],
+ "lanac": [
+  {
+   "ime": "U-238",
+   "maseni": 238,
+   "poluvrijeme": "4.468 milijardi godina",
+   "protoni": 92,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Th-234",
+   "maseni": 234,
+   "poluvrijeme": "24.10 dana",
+   "protoni": 90,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Pa-234m",
+   "maseni": 234,
+   "poluvrijeme": "1.17 minuta",
+   "protoni": 91,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "U-234",
+   "maseni": 234,
+   "poluvrijeme": "245500 godina",
+   "protoni": 92,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Th-230",
+   "maseni": 230,
+   "poluvrijeme": "75380 godina",
+   "protoni": 90,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Ra-226",
+   "maseni": 226,
+   "poluvrijeme": "1600 godina",
+   "protoni": 88,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Rn-222",
+   "maseni": 222,
+   "poluvrijeme": "3.8235 dana",
+   "protoni": 86,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Po-218",
+   "maseni": 218,
+   "poluvrijeme": "3.10 minuta",
+   "protoni": 84,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Pb-214",
+   "maseni": 214,
+   "poluvrijeme": "26.8 minuta",
+   "protoni": 82,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Bi-214",
+   "maseni": 214,
+   "poluvrijeme": "19.9 minuta",
+   "protoni": 83,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Po-214",
+   "maseni": 214,
+   "poluvrijeme": "164 mikrosekunde",
+   "protoni": 84,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Pb-210",
+   "maseni": 210,
+   "poluvrijeme": "22.3 godine",
+   "protoni": 82,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Bi-210",
+   "maseni": 210,
+   "poluvrijeme": "5.012 dana",
+   "protoni": 83,
+   "raspad": "beta minus"
+  },
+  {
+   "ime": "Po-210",
+   "maseni": 210,
+   "poluvrijeme": "138.376 dana",
+   "protoni": 84,
+   "raspad": "alfa"
+  },
+  {
+   "ime": "Pb-206",
+   "maseni": 206,
+   "poluvrijeme": "stabilan",
+   "protoni": 82,
+   "raspad": "kraj"
+  }
+ ],
+ "qp": 1,
+ "sha256": "64e9b3e751da5f31ca9b078a74bfd974dbd20ccfbdb888530cf2ab4e3449669a"
+}
