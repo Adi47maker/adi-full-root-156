@@ -1,0 +1,418 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "kubit 146 po mjerenju tog dana",
+  "kubit 120 po mjerenju tog dana",
+  "svjeza kalibracija na dan slanja"
+ ],
+ "kubit_120": {
+  "bit": 1,
+  "readout": 0.0223388671875,
+  "susjedi": [
+   121
+  ]
+ },
+ "najbolji_posteni_slucaj": "bez120 bez146 obilazak 111-112",
+ "plod": 14,
+ "qp": 1,
+ "sha256": "627194bd01d743e27d43260b7b9c230179383ded6d03335ff2d406622fa90ea8",
+ "slucajevi": [
+  {
+   "cz_log_po_kubitu": 0.0050200256331253,
+   "cz_log_ukupno": 0.7781039731344215,
+   "grane": [
+    83,
+    72
+   ],
+   "grane_zapisi": [
+    {
+     "cz_log": 0.5406504510137883,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       0.13296169418310397,
+       121,
+       120
+      ],
+      [
+       0.10715013673824059,
+       111,
+       112
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ]
+     ],
+     "velicina": 83
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    }
+   ],
+   "ime": "osnovni bez146",
+   "izbaceni": [
+    146
+   ],
+   "jaki": [
+    154,
+    10
+   ],
+   "kubita": 155,
+   "otpali_kubiti": [],
+   "posteno": true,
+   "readout_posto": 4.816140149121081,
+   "vaga_jedan": 77,
+   "vaga_nula": 78,
+   "zabranjene": []
+  },
+  {
+   "cz_log_po_kubitu": 0.0042888202235313025,
+   "cz_log_ukupno": 0.6647671346473518,
+   "grane": [
+    83,
+    72
+   ],
+   "grane_zapisi": [
+    {
+     "cz_log": 0.4273136125267186,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       1,
+       113,
+       112
+      ],
+      [
+       0.13296169418310397,
+       121,
+       120
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ]
+     ],
+     "velicina": 83
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    }
+   ],
+   "ime": "sa120 obilazak 111-112",
+   "izbaceni": [
+    146
+   ],
+   "jaki": [
+    154,
+    10
+   ],
+   "kubita": 155,
+   "otpali_kubiti": [],
+   "posteno": true,
+   "readout_posto": 4.816140149121081,
+   "vaga_jedan": 77,
+   "vaga_nula": 78,
+   "zabranjene": [
+    [
+     111,
+     112
+    ]
+   ]
+  },
+  {
+   "cz_log_po_kubitu": 0.0033902273603647268,
+   "cz_log_ukupno": 0.5220950134961679,
+   "grane": [
+    82,
+    72
+   ],
+   "grane_zapisi": [
+    {
+     "cz_log": 0.28464149137553474,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       1,
+       113,
+       112
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ],
+      [
+       0.028411056473611862,
+       133,
+       119
+      ]
+     ],
+     "velicina": 82
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    }
+   ],
+   "ime": "bez120 bez146 obilazak 111-112",
+   "izbaceni": [
+    120,
+    146
+   ],
+   "jaki": [
+    154,
+    10
+   ],
+   "kubita": 154,
+   "otpali_kubiti": [],
+   "posteno": true,
+   "readout_posto": 4.926185553951791,
+   "vaga_jedan": 76,
+   "vaga_nula": 78,
+   "zabranjene": [
+    [
+     111,
+     112
+    ]
+   ]
+  },
+  {
+   "cz_log_po_kubitu": 0.004126180857034011,
+   "cz_log_ukupno": 0.6354318519832376,
+   "grane": [
+    82,
+    72
+   ],
+   "grane_zapisi": [
+    {
+     "cz_log": 0.3979783298626044,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       0.10715013673824059,
+       111,
+       112
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ],
+      [
+       0.028411056473611862,
+       133,
+       119
+      ]
+     ],
+     "velicina": 82
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    }
+   ],
+   "ime": "bez120 bez146 bez obilaska",
+   "izbaceni": [
+    120,
+    146
+   ],
+   "jaki": [
+    154,
+    10
+   ],
+   "kubita": 154,
+   "otpali_kubiti": [],
+   "posteno": true,
+   "readout_posto": 4.926185553951791,
+   "vaga_jedan": 76,
+   "vaga_nula": 78,
+   "zabranjene": []
+  },
+  {
+   "cz_log_po_kubitu": 0.004099560335375727,
+   "cz_log_ukupno": 0.6354318519832376,
+   "grane": [
+    82,
+    72,
+    1
+   ],
+   "grane_zapisi": [
+    {
+     "cz_log": 0.3979783298626044,
+     "grana": 0,
+     "jak_kubit": 154,
+     "koraka_najvise": 27,
+     "najgore_veze": [
+      [
+       0.10715013673824059,
+       111,
+       112
+      ],
+      [
+       0.0381656768012745,
+       87,
+       86
+      ],
+      [
+       0.028411056473611862,
+       133,
+       119
+      ]
+     ],
+     "velicina": 82
+    },
+    {
+     "cz_log": 0.22730922347204394,
+     "grana": 1,
+     "jak_kubit": 10,
+     "koraka_najvise": 14,
+     "najgore_veze": [
+      [
+       0.010796822902020192,
+       7,
+       6
+      ],
+      [
+       0.00952917427329772,
+       11,
+       18
+      ],
+      [
+       0.008733874227078303,
+       11,
+       12
+      ]
+     ],
+     "velicina": 72
+    },
+    {
+     "cz_log": 0.0,
+     "grana": 2,
+     "jak_kubit": 120,
+     "koraka_najvise": 0,
+     "najgore_veze": [],
+     "velicina": 1
+    }
+   ],
+   "ime": "zabranjena 121-120 provjera otpadanja",
+   "izbaceni": [
+    146
+   ],
+   "jaki": [
+    154,
+    10,
+    120
+   ],
+   "kubita": 155,
+   "otpali_kubiti": [
+    120
+   ],
+   "posteno": false,
+   "readout_posto": 4.816140149121081,
+   "vaga_jedan": 77,
+   "vaga_nula": 78,
+   "zabranjene": [
+    [
+     121,
+     120
+    ]
+   ]
+  }
+ ]
+}
