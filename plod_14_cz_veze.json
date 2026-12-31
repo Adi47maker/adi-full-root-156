@@ -1,0 +1,96 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "iste_grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "master_izbaceni": [
+  107,
+  120,
+  121,
+  146
+ ],
+ "plod": 14,
+ "pravilo": "svaka greska ispravlja promatra razradjuje nadogradjuje",
+ "qp": 1,
+ "razlike": [
+  {
+   "bitovi": [
+    0,
+    0
+   ],
+   "cz_nivo1": 1,
+   "cz_nivo3": 0,
+   "je_grlo": true,
+   "razlika": -1,
+   "veza": [
+    56,
+    63
+   ]
+  },
+  {
+   "bitovi": [
+    0,
+    0
+   ],
+   "cz_nivo1": 1,
+   "cz_nivo3": 0,
+   "je_grlo": true,
+   "razlika": -1,
+   "veza": [
+    65,
+    66
+   ]
+  },
+  {
+   "bitovi": [
+    0,
+    0
+   ],
+   "cz_nivo1": 1,
+   "cz_nivo3": 0,
+   "je_grlo": true,
+   "razlika": -1,
+   "veza": [
+    78,
+    89
+   ]
+  },
+  {
+   "bitovi": [
+    0,
+    0
+   ],
+   "cz_nivo1": 1,
+   "cz_nivo3": 0,
+   "je_grlo": true,
+   "razlika": -1,
+   "veza": [
+    79,
+    93
+   ]
+  }
+ ],
+ "sha256": "254b75279d8e72886e59227878697e3c0144bc4e651c9a77dd8f58443c3327b2"
+}
