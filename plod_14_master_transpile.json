@@ -1,0 +1,119 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "master_izbaceni": [
+  107,
+  120,
+  121,
+  146
+ ],
+ "plod": 14,
+ "pravilo": "svaka greska ispravlja promatra razradjuje nadogradjuje",
+ "qp": 1,
+ "sha256": "60f550778541593371e2b52a7f16b7d5621e4b2bbf7e75a8f0ecf0b8eaa250e1",
+ "svi_posteno": true,
+ "transpile": [
+  {
+   "dubina_poslije": 114,
+   "dubina_prije": 32,
+   "kolo": "A",
+   "nivo": 1,
+   "posteno": true,
+   "sekundi": 3.0,
+   "swap": 0,
+   "vrata_poslije": {
+    "cz": 79,
+    "measure": 156,
+    "rz": 318,
+    "sx": 159,
+    "x": 32
+   }
+  },
+  {
+   "dubina_poslije": 86,
+   "dubina_prije": 32,
+   "kolo": "A",
+   "nivo": 3,
+   "posteno": true,
+   "sekundi": 0.0,
+   "swap": 0,
+   "vrata_poslije": {
+    "cz": 79,
+    "measure": 156,
+    "rz": 223,
+    "sx": 159,
+    "x": 33
+   }
+  },
+  {
+   "dubina_poslije": 64,
+   "dubina_prije": 21,
+   "kolo": "B",
+   "nivo": 1,
+   "posteno": true,
+   "sekundi": 0.0,
+   "swap": 0,
+   "vrata_poslije": {
+    "cz": 71,
+    "measure": 156,
+    "rz": 286,
+    "sx": 143,
+    "x": 29
+   }
+  },
+  {
+   "dubina_poslije": 51,
+   "dubina_prije": 21,
+   "kolo": "B",
+   "nivo": 3,
+   "posteno": true,
+   "sekundi": 0.0,
+   "swap": 0,
+   "vrata_poslije": {
+    "cz": 71,
+    "measure": 156,
+    "rz": 214,
+    "sx": 143,
+    "x": 30
+   }
+  },
+  {
+   "dubina_poslije": 114,
+   "dubina_prije": 32,
+   "kolo": "PUNO",
+   "nivo": 1,
+   "posteno": true,
+   "sekundi": 0.0,
+   "swap": 0,
+   "vrata_poslije": {
+    "cz": 154,
+    "measure": 156,
+    "rz": 604,
+    "sx": 302,
+    "x": 61
+   }
+  },
+  {
+   "dubina_poslije": 86,
+   "dubina_prije": 32,
+   "kolo": "PUNO",
+   "nivo": 3,
+   "posteno": true,
+   "sekundi": 0.0,
+   "swap": 0,
+   "vrata_poslije": {
+    "cz": 150,
+    "measure": 156,
+    "rz": 437,
+    "sx": 302,
+    "x": 63
+   }
+  }
+ ]
+}
