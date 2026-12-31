@@ -24,7 +24,7 @@ def main():
     ).splitlines()
 
     pojmovi = [
-        "čip", "ćip", "mozak", "brain",
+        "čip", "chip", "ćip", "mozak", "brain",
         "stablo", "stabla", "tree", "bfs",
         "korijen", "korjen", "root",
         "tunel", "tunnel",
@@ -36,6 +36,9 @@ def main():
         "ćelija", "celija", "ćelije", "celije", "cell",
         "neuron", "neuroni", "sinapsa", "sinapse", "synapse",
         "dendrit", "akson", "axon", "dnk", "dna",
+        "šum", "duša", "greška", "zaštita",
+        "flesh", "full root", "master maind", "kvantni kubit", "kubit",
+        "šušti", "uho", "školjka", "gravitacija", "rastvara", "prolaz",
     ]
 
     tekst_fajlovi = [

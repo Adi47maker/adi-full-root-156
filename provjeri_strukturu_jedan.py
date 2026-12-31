@@ -12,7 +12,10 @@ pojmovi = ("ćip", "čip", "chip", "mozak", "brain", "stablo", "stabla",
            "vaga", "balans", "ćelija", "celija", "ćelije",
            "celije", "cell", "neuron", "neuroni", "sinapsa",
            "sinapse", "synapse", "dendrit", "akson", "axon",
-           "dnk", "dna")
+           "dnk", "dna",
+           "šum", "duša", "greška", "zaštita",
+           "flesh", "full root", "master maind", "kvantni kubit", "kubit",
+           "šušti", "uho", "školjka", "gravitacija", "rastvara", "prolaz")
 najduzi_prvi = sorted(pojmovi, key=len, reverse=True)
 pojmovi_b = {p.encode("utf-8"): p for p in pojmovi}
 uzorak = re.compile(
@@ -24,10 +27,8 @@ def jedan_fajl(f):
     fajlova = {p: 0 for p in pojmovi}
     samo_razmaci = []
     sadrzaj = open(f, "rb").read().lower()
-    sadrzaj = sadrzaj.replace(
-        "č".encode("utf-8"), "c".encode("utf-8")).replace(
-        "ć".encode("utf-8"), "c".encode("utf-8")).replace(
-        "š".encode("utf-8"), "s".encode("utf-8"))
+    
+    
     if not sadrzaj.strip():
         samo_razmaci.append(f)
     nadjeno_u_fajlu = set()
