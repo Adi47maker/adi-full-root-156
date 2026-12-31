@@ -1,0 +1,152 @@
+{
+ "cz": 152,
+ "dubina": 81,
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "historija": [
+  {
+   "dubina": 81,
+   "prezivljavanje": 0.06712790495289844,
+   "runda": 0,
+   "suma_ukupno": 2.6695337300186037,
+   "zabranjena": [
+    131,
+    138
+   ]
+  },
+  {
+   "dubina": 81,
+   "prezivljavanje": 0.06759769110456923,
+   "runda": 1,
+   "suma_ukupno": 2.6626109167099594,
+   "zabranjena": [
+    6,
+    7
+   ]
+  },
+  {
+   "dubina": 81,
+   "prezivljavanje": 0.06805252007503132,
+   "runda": 2,
+   "suma_ukupno": 2.6559412132915123,
+   "zabranjena": [
+    11,
+    12
+   ]
+  },
+  {
+   "dubina": 81,
+   "prezivljavanje": 0.06840898345410265,
+   "runda": 3,
+   "suma_ukupno": 2.6507530648288133,
+   "zabranjena": [
+    11,
+    18
+   ]
+  }
+ ],
+ "iste_grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "kazna": 10,
+ "korijeni": [
+  128,
+  28
+ ],
+ "lokalni_dobri": 20000,
+ "master3_izbaceni": [
+  107,
+  112,
+  113,
+  120,
+  121,
+  146
+ ],
+ "max_dubina": 85,
+ "najgore_cz_veze": [
+  [
+   86,
+   87,
+   1,
+   0.0381656768012745
+  ],
+  [
+   119,
+   133,
+   1,
+   0.028411056473611862
+  ],
+  [
+   131,
+   132,
+   1,
+   0.013653754498105991
+  ],
+  [
+   10,
+   11,
+   1,
+   0.008615699525711257
+  ],
+  [
+   102,
+   103,
+   1,
+   0.008550527370626226
+  ]
+ ],
+ "plod": 14,
+ "prezivljavanje": 0.06840898345410265,
+ "qp": 1,
+ "sha256": "d75b5fccac6174be8879ec133ee38f96c617731f3c67c20564d48ee373243364",
+ "shots": 20000,
+ "suma_cz": 0.47912220545381345,
+ "suma_ukupno": 2.6507530648288133,
+ "zabranjene_konacno": [
+  [
+   84,
+   85
+  ],
+  [
+   85,
+   86
+  ],
+  [
+   131,
+   138
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   18
+  ]
+ ]
+}
