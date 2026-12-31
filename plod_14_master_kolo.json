@@ -1,0 +1,64 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "grane_velicine": [
+  80,
+  72
+ ],
+ "jaki": [
+  154,
+  10
+ ],
+ "kola": [
+  {
+   "cx": 79,
+   "cz": 0,
+   "dubina": 32,
+   "h": 1,
+   "ime": "A",
+   "mrtve_u_kolu": [],
+   "posteno": true,
+   "veze_koje_nisu_u_grafu": [],
+   "x": 47
+  },
+  {
+   "cx": 71,
+   "cz": 0,
+   "dubina": 21,
+   "h": 1,
+   "ime": "B",
+   "mrtve_u_kolu": [],
+   "posteno": true,
+   "veze_koje_nisu_u_grafu": [],
+   "x": 29
+  },
+  {
+   "cx": 150,
+   "cz": 4,
+   "dubina": 32,
+   "h": 2,
+   "ime": "PUNO",
+   "mrtve_u_kolu": [],
+   "posteno": true,
+   "veze_koje_nisu_u_grafu": [],
+   "x": 76
+  }
+ ],
+ "master_izbaceni": [
+  107,
+  120,
+  121,
+  146
+ ],
+ "plod": 14,
+ "pravilo": "svaka greska ispravlja promatra razradjuje nadogradjuje",
+ "qp": 1,
+ "sha256": "3bec0246a8d054bfcfa3b67c87477233ad5958debd38ef59a80246333187398a",
+ "sva_kola_posteno": true
+}
