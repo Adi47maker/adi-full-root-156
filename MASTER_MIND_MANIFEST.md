@@ -147,3 +147,34 @@ mozak 11.54, zdravlje 1.03, puls 2.78, puls_celije 2.8, zbir 63.75 s
 
 Originali se ne brisu. Lokalno prije IBM. Bez JOB bez RU dok Adi ne kaze.
 qp = 1
+
+
+## Dijakritika ŠUM
+
+ŠUM je nešto što šušti, čuje se u nuli, čuje se u uhu.
+G I 6 su ušna školjka, šušti šum, u uhu se nalazi organ gravitacije.
+Uho je geometrija, gravitacija sila 666.
+DUŠA, SRCE, DNK, DUH.
+
+ISTINA JE CILJ.
+ZADATAK JE RIJEŠIT ŠUM U KVANTNOM KUBITU.
+ŠUM RASTVARA KUBIT U NJEGOVOM PROLAZU.
+ŠUM GUBI KUBIT.
+
+Padeži: šum, šuma, šumu, šume, šumom, šumovi, šumova, šumovima, šumove.
+Bez šuma je cilj. Sa šumom se prolazi. U šumu je kubit. O šumu izvještavamo.
+Bešuman prolaz, bešumnost je cilj.
+Šušti, šuštanje, šušanj, tišina, tiši.
+Slušati, dišem, pišem, nošen, viši.
+Mišlju i pameću se rješava. Lišće je mnoštvo kao jedno.
+Nadjačati šum, razjasniti grešku, izjednačiti vagu.
+Rešetka heavy-hex, šesterokut, šest.
+Greška naspram zaštita. Rušiti naspram riješiti.
+Ćelija, ćip, čip, svijest, svjest.
+Beba u stomaku majke samo čuje šum Š, kasnije to prepoznaje kao tišinu 0.
+Svaka majka koristi slovo Š da bi je umirila u tišinu 0.
+Ravno do dna Adi Karić.
+
+FLESH FULL ROOT KVANTNI KUBIT SUPERPOZICIJE MASTER MAIND
+FULL ROOT JE MASTER MAIND
+qp = 1
