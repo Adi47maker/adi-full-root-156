@@ -1,0 +1,211 @@
+{
+ "energije_dzul": [
+  {
+   "ime": "ATP hidroliza jedna molekula",
+   "log10": -19.30102999566398,
+   "vrijednost": 5e-20
+  },
+  {
+   "ime": "foton vidljive svjetlosti",
+   "log10": -18.494850021680094,
+   "vrijednost": 3.2e-19
+  },
+  {
+   "ime": "veza molekule",
+   "log10": -18.30102999566398,
+   "vrijednost": 5e-19
+  },
+  {
+   "ime": "udar komarca krila",
+   "log10": -6.0,
+   "vrijednost": 1e-06
+  },
+  {
+   "ime": "srce jedan otkucaj rad",
+   "log10": 0.0,
+   "vrijednost": 1
+  },
+  {
+   "ime": "covjek skok",
+   "log10": 2.4771212547196626,
+   "vrijednost": 300
+  },
+  {
+   "ime": "hrana dan 2000 kcal",
+   "log10": 6.922621671523199,
+   "vrijednost": 8368000.0
+  },
+  {
+   "ime": "litra benzina",
+   "log10": 7.531478917042255,
+   "vrijednost": 34000000.0
+  },
+  {
+   "ime": "munja",
+   "log10": 9.0,
+   "vrijednost": 1000000000.0
+  },
+  {
+   "ime": "bomba Hirosima",
+   "log10": 13.799340549453582,
+   "vrijednost": 63000000000000.0
+  },
+  {
+   "ime": "1 gram mase E mc2",
+   "log10": 13.953641405855855,
+   "vrijednost": 89875517873681.77
+  },
+  {
+   "ime": "zemljotres magnituda 9",
+   "log10": 18.30102999566398,
+   "vrijednost": 2e+18
+  },
+  {
+   "ime": "Sunce svjetlost jedna sekunda",
+   "log10": 26.582971929104804,
+   "vrijednost": 3.828e+26
+  },
+  {
+   "ime": "supernova svjetlost i kineticka",
+   "log10": 44.0,
+   "vrijednost": 1e+44
+  },
+  {
+   "ime": "supernova neutrini ukupno",
+   "log10": 46.47712125471966,
+   "vrijednost": 3e+46
+  },
+  {
+   "ime": "sudar crnih rupa gravitacijski valovi",
+   "log10": 47.69897000433602,
+   "vrijednost": 5e+47
+  }
+ ],
+ "fali_jos": [
+  "stanja svih 118",
+  "skala temperature",
+  "veliki prasak vremenska linija",
+  "skala pritiska i gustine"
+ ],
+ "mase_kg": [
+  {
+   "ime": "elektron",
+   "log10": -30.04051100444777,
+   "vrijednost": 9.1093837e-31
+  },
+  {
+   "ime": "proton",
+   "log10": -26.77660221600952,
+   "vrijednost": 1.67262192e-27
+  },
+  {
+   "ime": "atom ugljika C-12",
+   "log10": -25.700569656470137,
+   "vrijednost": 1.99264688e-26
+  },
+  {
+   "ime": "molekula vode",
+   "log10": -25.524110992821935,
+   "vrijednost": 2.9915e-26
+  },
+  {
+   "ime": "bakterija",
+   "log10": -15.0,
+   "vrijednost": 1e-15
+  },
+  {
+   "ime": "DNK covjeka jedna celija",
+   "log10": -14.221848749616356,
+   "vrijednost": 6e-15
+  },
+  {
+   "ime": "celija ljudska",
+   "log10": -12.0,
+   "vrijednost": 1e-12
+  },
+  {
+   "ime": "zrno pijeska",
+   "log10": -6.301029995663981,
+   "vrijednost": 5e-07
+  },
+  {
+   "ime": "kap vode",
+   "log10": -4.301029995663981,
+   "vrijednost": 5e-05
+  },
+  {
+   "ime": "novcic",
+   "log10": -2.3010299956639813,
+   "vrijednost": 0.005
+  },
+  {
+   "ime": "covjek",
+   "log10": 1.845098040014257,
+   "vrijednost": 70
+  },
+  {
+   "ime": "auto",
+   "log10": 3.1760912590556813,
+   "vrijednost": 1500
+  },
+  {
+   "ime": "plavi kit",
+   "log10": 5.176091259055681,
+   "vrijednost": 150000
+  },
+  {
+   "ime": "avion pun",
+   "log10": 5.6020599913279625,
+   "vrijednost": 400000
+  },
+  {
+   "ime": "piramida Keopsova",
+   "log10": 9.778151250383644,
+   "vrijednost": 6000000000.0
+  },
+  {
+   "ime": "asteroid 1 km",
+   "log10": 12.146128035678238,
+   "vrijednost": 1400000000000.0
+  },
+  {
+   "ime": "Mjesec",
+   "log10": 22.86581438016797,
+   "vrijednost": 7.342e+22
+  },
+  {
+   "ime": "Zemlja",
+   "log10": 24.776134343165843,
+   "vrijednost": 5.9722e+24
+  },
+  {
+   "ime": "Jupiter",
+   "log10": 27.278341969060907,
+   "vrijednost": 1.8982e+27
+  },
+  {
+   "ime": "Sunce",
+   "log10": 30.298525595321998,
+   "vrijednost": 1.9885e+30
+  },
+  {
+   "ime": "crna rupa centar galaksije",
+   "log10": 36.93449845124357,
+   "vrijednost": 8.6e+36
+  },
+  {
+   "ime": "Mlijecni put",
+   "log10": 42.474216264076254,
+   "vrijednost": 2.98e+42
+  },
+  {
+   "ime": "vidljivi svemir obicna materija okvirno",
+   "log10": 53.17609125905568,
+   "vrijednost": 1.5e+53
+  }
+ ],
+ "qp": 1,
+ "raspon_energije_redova": 67.0,
+ "raspon_mase_redova": 83.21660226350345,
+ "sha256": "5fe50e63bcfee77683dee035c66e23653644b7c1831e8bc3249b6fcefc012fbf"
+}
