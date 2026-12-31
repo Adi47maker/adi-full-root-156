@@ -5,12 +5,23 @@ import hashlib
 import glob
 import os
 
+# clan, ime py bez nastavka, ime json bez nastavka
 LANAC = [
-    "kvantno_kapije", "stablo_78", "kalibracija_svjeza",
-    "periodni_sistem", "stanja_118", "molekula_lijek",
-    "dnk_kod", "biologija_dnk", "zivot_zvijezde",
-    "zivot_zemlje", "evolucija_covjeka", "relativnost_gama",
-    "crne_rupe", "entropija", "zavrsna_svi",
+    ("kvantno_kapije", "kvantno_kapije", "kvantno_kapije"),
+    ("stablo_balans_78", "stablo_balans_78", "stablo_78"),
+    ("kalibracija_svjeza", "kalibracija_svjeza", "kalibracija_svjeza"),
+    ("periodni_sistem", "periodni_sistem", "periodni_sistem"),
+    ("stanja_118", "stanja_118", "stanja_118"),
+    ("molekula_lijek", "molekula_lijek", "molekula_lijek"),
+    ("dnk_kod", "dnk_kod", "dnk_kod"),
+    ("biologija_dnk", "biologija_dnk", "biologija_dnk"),
+    ("zivot_zvijezde", "zivot_zvijezde", "zivot_zvijezde"),
+    ("zivot_zemlje", "zivot_zemlje", "zivot_zemlje"),
+    ("evolucija_covjeka", "evolucija_covjeka", "evolucija_covjeka"),
+    ("relativnost_gama", "relativnost_gama", "relativnost_gama"),
+    ("crne_rupe", "crne_rupe", "crne_rupe"),
+    ("entropija", "entropija", "entropija"),
+    ("zavrsna_svi", "zavrsna_svi", "zavrsna_svi"),
 ]
 
 def sha_fajla(ime):
@@ -58,14 +69,25 @@ def main():
     print("ukupno MB", round(ukupna_velicina / 1024 / 1024, 2))
     print("LANAC SEGMENTA")
     imena = set(fajlovi)
-    for clan in LANAC:
-        py = clan + ".py" in imena
-        js = clan + ".json" in imena
-        print(clan, "py", py, "json", js)
+    false_broj = 0
+    lanac_zapis = []
+    for clan, py_ime, json_ime in LANAC:
+        py = py_ime + ".py" in imena
+        js = json_ime + ".json" in imena
+        if not py or not js:
+            false_broj += 1
+        print(clan, "py", py_ime + ".py", py,
+              "json", json_ime + ".json", js)
+        lanac_zapis.append({"clan": clan, "py": py_ime + ".py",
+                            "py_postoji": py,
+                            "json": json_ime + ".json",
+                            "json_postoji": js})
+    print("clanova sa False", false_broj)
     zapis = {"qp": 1, "fajlova": len(fajlovi),
              "brojanje": brojanje,
              "ukupna_velicina": ukupna_velicina,
-             "lanac": LANAC, "fajlovi": rezultati,
+             "lanac": lanac_zapis, "false_broj": false_broj,
+             "fajlovi": rezultati,
              "fali_jos": ["git zakljucati pecat",
                           "cekati RU za A B dokaz"]}
     tekst = json.dumps(zapis, ensure_ascii=False, sort_keys=True)

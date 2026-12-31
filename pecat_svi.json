@@ -2927,8 +2927,8 @@
   },
   {
    "ime": "pecat_svi.py",
-   "sha256_fajla": "d0169d9715f08d9447a976aa20e2d9c220ac33d73e2702e32685a17500e51e30",
-   "velicina": 2849,
+   "sha256_fajla": "25a5a4e82d78b1459bf72e6ed011601b4927836568bfa6cd0ec7e2231110d997",
+   "velicina": 3975,
    "vrsta": "segment"
   },
   {
@@ -3884,24 +3884,115 @@
   "git zakljucati pecat",
   "cekati RU za A B dokaz"
  ],
+ "false_broj": 0,
  "lanac": [
-  "kvantno_kapije",
-  "stablo_78",
-  "kalibracija_svjeza",
-  "periodni_sistem",
-  "stanja_118",
-  "molekula_lijek",
-  "dnk_kod",
-  "biologija_dnk",
-  "zivot_zvijezde",
-  "zivot_zemlje",
-  "evolucija_covjeka",
-  "relativnost_gama",
-  "crne_rupe",
-  "entropija",
-  "zavrsna_svi"
+  {
+   "clan": "kvantno_kapije",
+   "json": "kvantno_kapije.json",
+   "json_postoji": true,
+   "py": "kvantno_kapije.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "stablo_balans_78",
+   "json": "stablo_78.json",
+   "json_postoji": true,
+   "py": "stablo_balans_78.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "kalibracija_svjeza",
+   "json": "kalibracija_svjeza.json",
+   "json_postoji": true,
+   "py": "kalibracija_svjeza.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "periodni_sistem",
+   "json": "periodni_sistem.json",
+   "json_postoji": true,
+   "py": "periodni_sistem.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "stanja_118",
+   "json": "stanja_118.json",
+   "json_postoji": true,
+   "py": "stanja_118.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "molekula_lijek",
+   "json": "molekula_lijek.json",
+   "json_postoji": true,
+   "py": "molekula_lijek.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "dnk_kod",
+   "json": "dnk_kod.json",
+   "json_postoji": true,
+   "py": "dnk_kod.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "biologija_dnk",
+   "json": "biologija_dnk.json",
+   "json_postoji": true,
+   "py": "biologija_dnk.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "zivot_zvijezde",
+   "json": "zivot_zvijezde.json",
+   "json_postoji": true,
+   "py": "zivot_zvijezde.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "zivot_zemlje",
+   "json": "zivot_zemlje.json",
+   "json_postoji": true,
+   "py": "zivot_zemlje.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "evolucija_covjeka",
+   "json": "evolucija_covjeka.json",
+   "json_postoji": true,
+   "py": "evolucija_covjeka.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "relativnost_gama",
+   "json": "relativnost_gama.json",
+   "json_postoji": true,
+   "py": "relativnost_gama.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "crne_rupe",
+   "json": "crne_rupe.json",
+   "json_postoji": true,
+   "py": "crne_rupe.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "entropija",
+   "json": "entropija.json",
+   "json_postoji": true,
+   "py": "entropija.py",
+   "py_postoji": true
+  },
+  {
+   "clan": "zavrsna_svi",
+   "json": "zavrsna_svi.json",
+   "json_postoji": true,
+   "py": "zavrsna_svi.py",
+   "py_postoji": true
+  }
  ],
  "qp": 1,
- "sha256": "ab6095955fed235467fcb2a9b17c4bf476a43a9f8541e9ea8c1f217e799c548a",
- "ukupna_velicina": 2103140897
+ "sha256": "45f127caa9ab6d79fb070875378d7d4303cfa24578053b95a129611d039d1aa9",
+ "ukupna_velicina": 2103142023
 }
