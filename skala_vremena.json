@@ -1,0 +1,153 @@
+{
+ "fali_jos": [
+  "stanja svih 118",
+  "skala duzine od Plancka do svemira",
+  "tamna materija i tamna energija",
+  "skala mase i energije"
+ ],
+ "qp": 1,
+ "raspon_redova": 84.76741473759759,
+ "sha256": "ab276f0d7f5989cb644cf450f46ad90385d307f9b8db587f365f714d494752fc",
+ "vremena": [
+  {
+   "ime": "Planckovo vrijeme",
+   "log10": -43.26831077051236,
+   "sekunde": 5.391247e-44
+  },
+  {
+   "ime": "W bozon zivot",
+   "log10": -24.522878745280337,
+   "sekunde": 3e-25
+  },
+  {
+   "ime": "top kvark zivot",
+   "log10": -24.30102999566398,
+   "sekunde": 5e-25
+  },
+  {
+   "ime": "svjetlost preko protona",
+   "log10": -23.55284196865778,
+   "sekunde": 2.8e-24
+  },
+  {
+   "ime": "svjetlost preko atoma",
+   "log10": -18.481486060122112,
+   "sekunde": 3.3e-19
+  },
+  {
+   "ime": "elektron krug u atomu okvirno",
+   "log10": -15.823908740944319,
+   "sekunde": 1.5e-16
+  },
+  {
+   "ime": "molekula vibracija",
+   "log10": -14.0,
+   "sekunde": 1e-14
+  },
+  {
+   "ime": "svjetlost 1 mm",
+   "log10": -11.476826034835357,
+   "sekunde": 3.3356e-12
+  },
+  {
+   "ime": "procesor takt 3 GHz",
+   "log10": -9.47755576649368,
+   "sekunde": 3.33e-10
+  },
+  {
+   "ime": "svjetlost 1 metar",
+   "log10": -8.476826034835357,
+   "sekunde": 3.3356e-09
+  },
+  {
+   "ime": "mion zivot",
+   "log10": -5.65816994307949,
+   "sekunde": 2.197e-06
+  },
+  {
+   "ime": "zvuk 1 metar",
+   "log10": -2.537602002101044,
+   "sekunde": 0.0029
+  },
+  {
+   "ime": "treptaj oka",
+   "log10": -1.0,
+   "sekunde": 0.1
+  },
+  {
+   "ime": "otkucaj srca",
+   "log10": -0.06701917807680184,
+   "sekunde": 0.857
+  },
+  {
+   "ime": "sekunda",
+   "log10": 0.0,
+   "sekunde": 1
+  },
+  {
+   "ime": "minuta",
+   "log10": 1.7781512503836436,
+   "sekunde": 60
+  },
+  {
+   "ime": "sat",
+   "log10": 3.5563025007672873,
+   "sekunde": 3600
+  },
+  {
+   "ime": "dan",
+   "log10": 4.936513742478893,
+   "sekunde": 86400
+  },
+  {
+   "ime": "godina",
+   "log10": 7.499103967085228,
+   "sekunde": 31557600.0
+  },
+  {
+   "ime": "ljudski zivot 80 godina",
+   "log10": 9.402193954077172,
+   "sekunde": 2524608000.0
+  },
+  {
+   "ime": "C-14 poluvrijeme 5730 godina",
+   "log10": 11.257258589052618,
+   "sekunde": 180825048000.0
+  },
+  {
+   "ime": "ledeno doba ciklus 100000 godina",
+   "log10": 12.499103967085228,
+   "sekunde": 3155760000000.0
+  },
+  {
+   "ime": "Homo sapiens 300000 godina",
+   "log10": 12.97622522180489,
+   "sekunde": 9467280000000.0
+  },
+  {
+   "ime": "dinosaurusi izumrli 66 miliona godina",
+   "log10": 15.318647902627097,
+   "sekunde": 2082801600000000.0
+  },
+  {
+   "ime": "Zemlja 4.54 milijarde godina",
+   "log10": 17.15615981994233,
+   "sekunde": 1.43271504e+17
+  },
+  {
+   "ime": "Sunce zivot 10 milijardi godina",
+   "log10": 17.499103967085226,
+   "sekunde": 3.15576e+17
+  },
+  {
+   "ime": "svemir starost 13.787 milijardi godina",
+   "log10": 17.63857374267466,
+   "sekunde": 4.350846312e+17
+  },
+  {
+   "ime": "proton zivot donja granica godina",
+   "log10": 41.499103967085226,
+   "sekunde": 3.1557599999999997e+41
+  }
+ ]
+}
