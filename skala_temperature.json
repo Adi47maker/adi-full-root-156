@@ -1,0 +1,163 @@
+{
+ "fali_jos": [
+  "stanja svih 118",
+  "veliki prasak vremenska linija",
+  "skala pritiska i gustine",
+  "zivot zvijezde od oblaka do ostatka"
+ ],
+ "qp": 1,
+ "raspon_redova": 42.57152004702614,
+ "sha256": "21b8a4dac1d859ab057f95f8988bae4bb38ea599d32a9c6adcd322f2309e2cb5",
+ "temperature": [
+  {
+   "celzijus": -273.14999999996195,
+   "ime": "najhladnije laboratorija okvirno",
+   "kelvin": 3.8e-11,
+   "log10": -10.42021640338319
+  },
+  {
+   "celzijus": -273.135,
+   "ime": "kubit hladnjak okvirno",
+   "kelvin": 0.015,
+   "log10": -1.8239087409443189
+  },
+  {
+   "celzijus": -270.42499999999995,
+   "ime": "svemirska pozadina CMB",
+   "kelvin": 2.725,
+   "log10": 0.43536650661266124
+  },
+  {
+   "celzijus": -268.95,
+   "ime": "tecni helijum kljucanje",
+   "kelvin": 4.2,
+   "log10": 0.6232492903979004
+  },
+  {
+   "celzijus": -195.78999999999996,
+   "ime": "tecni azot kljucanje",
+   "kelvin": 77.36,
+   "log10": 1.8885164610749452
+  },
+  {
+   "celzijus": -88.99999999999997,
+   "ime": "najhladnije Zemlja Vostok",
+   "kelvin": 184.15,
+   "log10": 2.2651717231909316
+  },
+  {
+   "celzijus": -78.49999999999997,
+   "ime": "suvi led",
+   "kelvin": 194.65,
+   "log10": 2.289254408054181
+  },
+  {
+   "celzijus": 0.0,
+   "ime": "led topljenje",
+   "kelvin": 273.15,
+   "log10": 2.4364012048506014
+  },
+  {
+   "celzijus": 37.0,
+   "ime": "tijelo covjeka",
+   "kelvin": 310.15,
+   "log10": 2.491571785500985
+  },
+  {
+   "celzijus": 100.0,
+   "ime": "voda kljucanje",
+   "kelvin": 373.15,
+   "log10": 2.571883445956414
+  },
+  {
+   "celzijus": 250.0,
+   "ime": "pec rerna",
+   "kelvin": 523.15,
+   "log10": 2.7186262296553676
+  },
+  {
+   "celzijus": 327.46000000000004,
+   "ime": "olovo topljenje",
+   "kelvin": 600.61,
+   "log10": 2.7785925588131195
+  },
+  {
+   "celzijus": 660.32,
+   "ime": "aluminij topljenje",
+   "kelvin": 933.47,
+   "log10": 2.9701003650876507
+  },
+  {
+   "celzijus": 1200.0,
+   "ime": "lava",
+   "kelvin": 1473.15,
+   "log10": 3.168246970098298
+  },
+  {
+   "celzijus": 1537.85,
+   "ime": "zeljezo topljenje",
+   "kelvin": 1811,
+   "log10": 3.2579184503140586
+  },
+  {
+   "celzijus": 3421.85,
+   "ime": "volfram topljenje",
+   "kelvin": 3695,
+   "log10": 3.5676144427308447
+  },
+  {
+   "celzijus": 5498.85,
+   "ime": "Sunce povrsina",
+   "kelvin": 5772,
+   "log10": 3.7613263224214566
+  },
+  {
+   "celzijus": 29726.85,
+   "ime": "munja kanal",
+   "kelvin": 30000,
+   "log10": 4.477121254719663
+  },
+  {
+   "celzijus": 15699726.85,
+   "ime": "Sunce jezgro",
+   "kelvin": 15700000,
+   "log10": 7.195899652409234
+  },
+  {
+   "celzijus": 149999726.85,
+   "ime": "fuzija plazma tokamak",
+   "kelvin": 150000000,
+   "log10": 8.176091259055681
+  },
+  {
+   "celzijus": 99999999726.85,
+   "ime": "supernova jezgro okvirno",
+   "kelvin": 100000000000.0,
+   "log10": 11.0
+  },
+  {
+   "celzijus": 999999999726.85,
+   "ime": "neutronska zvijezda mlada",
+   "kelvin": 1000000000000.0,
+   "log10": 12.0
+  },
+  {
+   "celzijus": 5499999999726.85,
+   "ime": "kvark gluon plazma LHC",
+   "kelvin": 5500000000000.0,
+   "log10": 12.740362689494244
+  },
+  {
+   "celzijus": 999999999999726.9,
+   "ime": "elektroslaba era svemira",
+   "kelvin": 1000000000000000.0,
+   "log10": 15.0
+  },
+  {
+   "celzijus": 1.416784e+32,
+   "ime": "Planckova temperatura",
+   "kelvin": 1.416784e+32,
+   "log10": 32.151303643642954
+  }
+ ]
+}
