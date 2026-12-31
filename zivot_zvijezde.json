@@ -1,0 +1,93 @@
+{
+ "chandrasekhar_masa_sunca": 1.44,
+ "fali_jos": [
+  "stanja svih 118",
+  "zivot Zemlje geoloska skala",
+  "skala brzine",
+  "crne rupe horizont i Hawking"
+ ],
+ "faze_sunce": [
+  {
+   "ime": "molekularni oblak",
+   "opis": "gravitacija skuplja gas i prasinu"
+  },
+  {
+   "ime": "protostar",
+   "opis": "centar se grije, disk oko njega planete"
+  },
+  {
+   "ime": "glavni niz",
+   "opis": "fuzija H u He u jezgru, vaga pritisak gravitacija"
+  },
+  {
+   "ime": "crveni div",
+   "opis": "H u ljusci, jezgro He, povrsina se siri hladi"
+  },
+  {
+   "ime": "bljesak helijuma",
+   "opis": "He fuzija u C i O"
+  },
+  {
+   "ime": "asimptotski div",
+   "opis": "ljuske gore, vjetar nosi gas"
+  },
+  {
+   "ime": "planetarna maglica",
+   "opis": "gas odlazi, jezgro golo"
+  },
+  {
+   "ime": "bijeli patuljak",
+   "opis": "C O jezgro velicine Zemlje, hladi se"
+  },
+  {
+   "ime": "crni patuljak",
+   "opis": "daleka buducnost, svemir jos nema nijednog"
+  }
+ ],
+ "qp": 1,
+ "sha256": "e49519e2e6317906a14f955351344a39a246139ed649a38e0bad9034e825d204",
+ "zvijezde": [
+  {
+   "ime": "crveni patuljak",
+   "kraj": "bijeli patuljak He",
+   "masa_sunca": 0.3,
+   "zivot_milijarde_godina": 1000
+  },
+  {
+   "ime": "Sunce",
+   "kraj": "bijeli patuljak C O",
+   "masa_sunca": 1.0,
+   "zivot_milijarde_godina": 10
+  },
+  {
+   "ime": "zvijezda A",
+   "kraj": "bijeli patuljak C O",
+   "masa_sunca": 2.0,
+   "zivot_milijarde_godina": 1
+  },
+  {
+   "ime": "zvijezda B",
+   "kraj": "bijeli patuljak O Ne ili supernova",
+   "masa_sunca": 8.0,
+   "zivot_milijarde_godina": 0.04
+  },
+  {
+   "ime": "velika zvijezda",
+   "kraj": "supernova neutronska zvijezda",
+   "masa_sunca": 15.0,
+   "zivot_milijarde_godina": 0.012
+  },
+  {
+   "ime": "vrlo velika",
+   "kraj": "supernova crna rupa",
+   "masa_sunca": 25.0,
+   "zivot_milijarde_godina": 0.007
+  },
+  {
+   "ime": "najveca poznata okvirno",
+   "kraj": "crna rupa",
+   "masa_sunca": 200.0,
+   "zivot_milijarde_godina": 0.002
+  }
+ ]
+}
