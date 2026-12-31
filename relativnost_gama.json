@@ -1,0 +1,86 @@
+{
+ "c": 299792458,
+ "fali_jos": [
+  "stanja svih 118",
+  "kvantno racunanje kubit kapije",
+  "DNK kod i proteini",
+  "entropija i strelica vremena"
+ ],
+ "mion_gama_0998": 15.819299929208318,
+ "qp": 1,
+ "rezultati": [
+  {
+   "brzina_m_s": 0.0,
+   "duzina_faktor": 1.0,
+   "gama": 1.0,
+   "proton_kineticka_mev": 0.0,
+   "proton_ukupna_mev": 938.272,
+   "udio_c": 0.0,
+   "vrijeme_faktor": 1.0
+  },
+  {
+   "brzina_m_s": 29979245.8,
+   "duzina_faktor": 0.99498743710662,
+   "gama": 1.005037815259212,
+   "proton_kineticka_mev": 4.726840998891453,
+   "proton_ukupna_mev": 942.9988409988915,
+   "udio_c": 0.1,
+   "vrijeme_faktor": 0.99498743710662
+  },
+  {
+   "brzina_m_s": 149896229.0,
+   "duzina_faktor": 0.8660254037844385,
+   "gama": 1.1547005383792517,
+   "proton_kineticka_mev": 145.15118354617724,
+   "proton_ukupna_mev": 1083.4231835461774,
+   "udio_c": 0.5,
+   "vrijeme_faktor": 0.8660254037844385
+  },
+  {
+   "brzina_m_s": 239833966.4,
+   "duzina_faktor": 0.5999999999999999,
+   "gama": 1.666666666666667,
+   "proton_kineticka_mev": 625.5146666666669,
+   "proton_ukupna_mev": 1563.786666666667,
+   "udio_c": 0.8,
+   "vrijeme_faktor": 0.5999999999999999
+  },
+  {
+   "brzina_m_s": 269813212.2,
+   "duzina_faktor": 0.4358898943540673,
+   "gama": 2.294157338705618,
+   "proton_kineticka_mev": 1214.2715945019977,
+   "proton_ukupna_mev": 2152.5435945019976,
+   "udio_c": 0.9,
+   "vrijeme_faktor": 0.4358898943540673
+  },
+  {
+   "brzina_m_s": 296794533.42,
+   "duzina_faktor": 0.14106735979665894,
+   "gama": 7.088812050083354,
+   "proton_kineticka_mev": 5712.961859855809,
+   "proton_ukupna_mev": 6651.233859855809,
+   "udio_c": 0.99,
+   "vrijeme_faktor": 0.14106735979665894
+  },
+  {
+   "brzina_m_s": 299492665.542,
+   "duzina_faktor": 0.04471017781221601,
+   "gama": 22.36627204212937,
+   "proton_kineticka_mev": 20047.37480151281,
+   "proton_ukupna_mev": 20985.64680151281,
+   "udio_c": 0.999,
+   "vrijeme_faktor": 0.04471017781221601
+  },
+  {
+   "brzina_m_s": 299762478.7542,
+   "duzina_faktor": 0.014141782065918275,
+   "gama": 70.71244595191452,
+   "proton_kineticka_mev": 65409.23608819474,
+   "proton_ukupna_mev": 66347.50808819474,
+   "udio_c": 0.9999,
+   "vrijeme_faktor": 0.014141782065918275
+  }
+ ],
+ "sha256": "2dcbf594d4316c594c73cbb0a31110e2a05c9bc243fc65f4f7a01b9cecbc0758"
+}
