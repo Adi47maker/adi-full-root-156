@@ -1,5 +1,5 @@
 # spirala_kola.py qp=1
-# FULL ROOT SPIRALA KOLA VIOLINSKI KLJUC
+# FULL ROOT SPIRALA KOLA VIOLINSKI KLJUC CRTAN LINIJOM
 # KVANTNA SUPERPOZICIJA KUBIT 0101 1010
 import json
 import hashlib
@@ -21,6 +21,34 @@ def tacke_spirale(slojevi, pocetni_ugao, smjer):
             y = poluprecnik * math.sin(ugao)
             tacke[v] = (x, y, d)
     return tacke
+
+def crtaj_violinski_kljuc(fig):
+    ax = fig.add_axes([0.465, 0.86, 0.07, 0.13])
+    ax.set_facecolor("black")
+    tacke = []
+    for i in range(401):
+        t = i / 400.0
+        ugao = t * 4.2 * math.pi
+        poluprecnik = 0.32 * (1.0 - 0.55 * t)
+        x = 0.5 + poluprecnik * math.sin(ugao)
+        y = 0.08 + 0.84 * t + 0.10 * math.cos(ugao) * (1.0 - t)
+        tacke.append((x, y))
+    xs = [p[0] for p in tacke]
+    ys = [p[1] for p in tacke]
+    ax.plot(xs, ys, color="gold", linewidth=2.6)
+    krug_x = []
+    krug_y = []
+    for i in range(121):
+        ugao = i / 120.0 * 2 * math.pi
+        krug_x.append(0.5 + 0.30 * math.cos(ugao))
+        krug_y.append(0.30 + 0.20 * math.sin(ugao))
+    ax.plot(krug_x, krug_y, color="gold", linewidth=2.2)
+    ax.plot([0.5, 0.5], [0.02, 0.98],
+            color="gold", linewidth=2.0)
+    ax.set_xlim(0, 1)
+    ax.set_ylim(0, 1)
+    ax.axis("off")
+    print("SEGMENT VIOLINSKI KLJUC crtan linijom, bez fonta")
 
 def crtaj_plod(ax, plod, naslov):
     iste = plod["iste_veze"]
@@ -62,7 +90,7 @@ def crtaj_plod(ax, plod, naslov):
     ax.axis("off")
 
 def main():
-    print("FULL ROOT SPIRALA KOLA VIOLINSKI KLJUC")
+    print("FULL ROOT SPIRALA KOLA VIOLINSKI KLJUC CRTAN LINIJOM")
     print("KVANTNA SUPERPOZICIJA KUBIT 0101 1010")
     print("SPIRALA KOLA qp=1")
     pocetak_vrijeme = time.time()
@@ -88,8 +116,7 @@ def main():
         plod, naslov = plodovi[i]
         axes[i].set_facecolor("black")
         crtaj_plod(axes[i], plod, naslov)
-    fig.text(0.5, 0.94, "\U0001D11E",
-             color="gold", fontsize=42, ha="center")
+    crtaj_violinski_kljuc(fig)
     fig.text(0.5, 0.03, "qp = 1",
              color="gold", fontsize=16, ha="center")
     fig.savefig("spirala_kola.png", facecolor="black",
@@ -100,6 +127,7 @@ def main():
     zapis = {"qp": 1,
              "plodovi": [naslov for plod, naslov in plodovi],
              "slika": "spirala_kola.png",
+             "violinski_kljuc": "crtan linijom bez fonta",
              "fali_jos": ["USB ili drugi disk",
                           "RU dolazak", "A B dokaz",
                           "P Pi prije F",
