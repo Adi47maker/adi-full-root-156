@@ -1,0 +1,117 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "kubit 146 po mjerenju tog dana",
+  "svjeza kalibracija na dan slanja"
+ ],
+ "jaci_po_cz_log": 14,
+ "plod_13": {
+  "broj": 13,
+  "cz_log_bez146": 0.83098042220431,
+  "grane": [
+   {
+    "jak_kubit": 154,
+    "readout_posto": 12.8192284306507,
+    "vaga_jedan": 46,
+    "vaga_nula": 33,
+    "velicina": 79
+   },
+   {
+    "jak_kubit": 10,
+    "readout_posto": 37.5696569818954,
+    "vaga_jedan": 31,
+    "vaga_nula": 45,
+    "velicina": 76
+   }
+  ],
+  "grlo_readout_zbir": 0.071044921875,
+  "iste_veze": [
+   [
+    61,
+    62
+   ],
+   [
+    65,
+    77
+   ],
+   [
+    78,
+    89
+   ],
+   [
+    79,
+    93
+   ]
+  ],
+  "jaki_kubiti": [
+   154,
+   10
+  ],
+  "mrtve_veze": 0,
+  "najvise_koraka": 27,
+  "readout_posto_bez146": 4.816140149121081,
+  "vaga_jedan": 78,
+  "vaga_nula": 78,
+  "velicine_grana": [
+   79,
+   76
+  ]
+ },
+ "plod_14": {
+  "broj": 14,
+  "cz_log_bez146": 0.7781039731344214,
+  "grane": [
+   {
+    "jak_kubit": 154,
+    "readout_posto": 12.311585797755411,
+    "vaga_jedan": 48,
+    "vaga_nula": 35,
+    "velicina": 83
+   },
+   {
+    "jak_kubit": 10,
+    "readout_posto": 39.11876364455939,
+    "vaga_jedan": 29,
+    "vaga_nula": 43,
+    "velicina": 72
+   }
+  ],
+  "grlo_readout_zbir": 0.0872802734375,
+  "iste_veze": [
+   [
+    56,
+    63
+   ],
+   [
+    65,
+    66
+   ],
+   [
+    78,
+    89
+   ],
+   [
+    79,
+    93
+   ]
+  ],
+  "jaki_kubiti": [
+   154,
+   10
+  ],
+  "mrtve_veze": 0,
+  "najvise_koraka": 27,
+  "readout_posto_bez146": 4.816140149121081,
+  "vaga_jedan": 78,
+  "vaga_nula": 78,
+  "velicine_grana": [
+   83,
+   72
+  ]
+ },
+ "qp": 1,
+ "sha256": "83ec3e6ee13309172cc43abace5b77f6b8946662db62771183e7d4e2adb15c9f"
+}
