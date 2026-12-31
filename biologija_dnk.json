@@ -1,0 +1,29 @@
+{
+ "at_procenat": 57.14,
+ "dnk": "ATGGCTTCTGGTAAGCCTTAA",
+ "duzina": 21,
+ "gc_procenat": 42.86,
+ "kodoni": [
+  "ATG",
+  "GCT",
+  "TCT",
+  "GGT",
+  "AAG",
+  "CCT",
+  "TAA"
+ ],
+ "komplement": "TACCGAAGACCATTCGGAATT",
+ "obrnuti_komplement": "TTAAGGCTTACCAGAAGCCAT",
+ "protein": "MASGKP*",
+ "qp": 1,
+ "rnk": "AUGGCUUCUGGUAAGCCUUAA",
+ "sastav": {
+  "A": 5,
+  "C": 4,
+  "G": 5,
+  "T": 7
+ },
+ "seed": 418,
+ "sha256": "2ae4996154ecf8d9a918fe6a66aec33b6d0701fe6f2ad2d774033fecc93ec73c",
+ "stanje": "RACUN"
+}

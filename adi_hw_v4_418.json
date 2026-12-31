@@ -1,0 +1,419 @@
+{
+ "glavni": "ibm_kingston",
+ "kola": {
+  "P_A": {
+   "cz": 155,
+   "dubina": 63,
+   "jedinica": 78,
+   "nula": 78,
+   "swap": 0
+  },
+  "P_B_XX": {
+   "cz": 155,
+   "dubina": 61,
+   "jedinica": 78,
+   "nula": 78,
+   "swap": 0
+  },
+  "Pi_A": {
+   "cz": 155,
+   "dubina": 63,
+   "jedinica": 78,
+   "nula": 78,
+   "swap": 0
+  },
+  "Pi_B_XX": {
+   "cz": 155,
+   "dubina": 61,
+   "jedinica": 78,
+   "nula": 78,
+   "swap": 0
+  }
+ },
+ "komandni_log_28": [
+  {
+   "komanda": "STVORI",
+   "korak": 1,
+   "opis": "FULL ROOT QVANTUM 0101/1010",
+   "podaci": {
+    "kod": "110100010 = 418",
+    "qp": 1,
+    "seed": 418
+   },
+   "vrijeme": "2026-12-31T10:30:28.852561"
+  },
+  {
+   "komanda": "ZASTITI",
+   "korak": 2,
+   "opis": "POSALJI False, bez JOB, bez RU",
+   "podaci": {
+    "posalji": false,
+    "shots": 20000
+   },
+   "vrijeme": "2026-12-31T10:30:28.852959"
+  },
+  {
+   "komanda": "POVEZI",
+   "korak": 3,
+   "opis": "stablo i kola ucitani lokalno",
+   "podaci": {
+    "stablo_sha256": "905e335a1731583be773180ff6bd4b6ba391df601b76ba2c21953c7e6f830bb9"
+   },
+   "vrijeme": "2026-12-31T10:30:28.854508"
+  },
+  {
+   "komanda": "PROMATRAJ",
+   "korak": 4,
+   "opis": "kalibracija i stablo",
+   "podaci": {
+    "grana": 155,
+    "korjen": 90,
+    "uvezano": 156,
+    "vrijeme": "2026-12-31 09:22:34+01:00"
+   },
+   "vrijeme": "2026-12-31T10:30:28.855117"
+  },
+  {
+   "komanda": "ODABERI",
+   "korak": 5,
+   "opis": "kingston glavni, fez promatranje",
+   "podaci": {
+    "glavni": "ibm_kingston",
+    "promatranje": "ibm_fez"
+   },
+   "vrijeme": "2026-12-31T10:30:28.855237"
+  },
+  {
+   "komanda": "ZAKLJUCAJ",
+   "korak": 6,
+   "opis": "156 uvezano, 155 grana, provjereno assert",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:28.855328"
+  },
+  {
+   "komanda": "ISTRAZI",
+   "korak": 7,
+   "opis": "zdravlje svih 156 iz kalibracije",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:28.855416"
+  },
+  {
+   "komanda": "PROUCI",
+   "korak": 8,
+   "opis": "najslabijih 16 po zdravlju",
+   "podaci": {
+    "slabi": [
+     146,
+     121,
+     131,
+     107,
+     48,
+     113,
+     18,
+     86,
+     9,
+     93,
+     52,
+     7,
+     78,
+     87,
+     37,
+     123
+    ]
+   },
+   "vrijeme": "2026-12-31T10:30:28.855564"
+  },
+  {
+   "komanda": "FILTRIRAJ",
+   "korak": 9,
+   "opis": "slabi list ili unutrasnji",
+   "podaci": {
+    "listovi": [
+     146,
+     131,
+     48,
+     9
+    ],
+    "unutrasnji": [
+     121,
+     107,
+     113,
+     18,
+     86,
+     93,
+     52,
+     7,
+     78,
+     87,
+     37,
+     123
+    ]
+   },
+   "vrijeme": "2026-12-31T10:30:28.855661"
+  },
+  {
+   "komanda": "CENTRIRAJ",
+   "korak": 10,
+   "opis": "korjen iz mjerenja",
+   "podaci": {
+    "korjen": 90
+   },
+   "vrijeme": "2026-12-31T10:30:28.855748"
+  },
+  {
+   "komanda": "RAZRADI",
+   "korak": 11,
+   "opis": "grane po slojevima",
+   "podaci": {
+    "najveca_dubina": 18,
+    "prisilne": [
+     [
+      111,
+      112,
+      0.10715013673824059
+     ],
+     [
+      120,
+      121,
+      0.13296169418310397
+     ],
+     [
+      145,
+      146,
+      1
+     ]
+    ]
+   },
+   "vrijeme": "2026-12-31T10:30:28.855835"
+  },
+  {
+   "komanda": "SASTAVI",
+   "korak": 12,
+   "opis": "status cipova, bez prelaza",
+   "podaci": {
+    "ibm_fez": {
+     "operativan": true,
+     "pending_jobs": 2
+    },
+    "ibm_kingston": {
+     "operativan": true,
+     "pending_jobs": 7
+    }
+   },
+   "vrijeme": "2026-12-31T10:30:38.439003"
+  },
+  {
+   "komanda": "URAVNOTEZI",
+   "korak": 13,
+   "opis": "svako kolo 78 jedinica 78 nula",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.526900"
+  },
+  {
+   "komanda": "ZAMRZNI",
+   "korak": 14,
+   "opis": "kola prevedena, cz 155 swap 0 assert",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.526992"
+  },
+  {
+   "komanda": "PRIPREMI",
+   "korak": 15,
+   "opis": "mjerenje svih 156 u kolima",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527073"
+  },
+  {
+   "komanda": "OPTIMIZIRAJ",
+   "korak": 16,
+   "opis": "optimization_level 3 seed 418",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527153"
+  },
+  {
+   "komanda": "OSIGURAJ",
+   "korak": 17,
+   "opis": "XY4 i twirling tek pri slanju, ne sada",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527237"
+  },
+  {
+   "komanda": "POKRENI",
+   "korak": 18,
+   "opis": "nije poslano, POSALJI False",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527327"
+  },
+  {
+   "komanda": "IZMJERI",
+   "korak": 19,
+   "opis": "lokalna provjera kola, bez hardver mjerenja",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527406"
+  },
+  {
+   "komanda": "IZRACUNAJ",
+   "korak": 20,
+   "opis": "vaga i dubine izracunate",
+   "podaci": {
+    "P_A": {
+     "cz": 155,
+     "dubina": 63,
+     "jedinica": 78,
+     "nula": 78,
+     "swap": 0
+    },
+    "P_B_XX": {
+     "cz": 155,
+     "dubina": 61,
+     "jedinica": 78,
+     "nula": 78,
+     "swap": 0
+    },
+    "Pi_A": {
+     "cz": 155,
+     "dubina": 63,
+     "jedinica": 78,
+     "nula": 78,
+     "swap": 0
+    },
+    "Pi_B_XX": {
+     "cz": 155,
+     "dubina": 61,
+     "jedinica": 78,
+     "nula": 78,
+     "swap": 0
+    }
+   },
+   "vrijeme": "2026-12-31T10:30:40.527487"
+  },
+  {
+   "komanda": "PRIMIJETI",
+   "korak": 21,
+   "opis": "slabi unutrasnji imenovani",
+   "podaci": {
+    "unutrasnji": [
+     121,
+     107,
+     113,
+     18,
+     86,
+     93,
+     52,
+     7,
+     78,
+     87,
+     37,
+     123
+    ]
+   },
+   "vrijeme": "2026-12-31T10:30:40.527567"
+  },
+  {
+   "komanda": "OGLEDAJ",
+   "korak": 22,
+   "opis": "swap 0 u sva cetiri kola",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527647"
+  },
+  {
+   "komanda": "ELABORIRAJ",
+   "korak": 23,
+   "opis": "izvjestaj se sastavlja",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527727"
+  },
+  {
+   "komanda": "NADOGRADI",
+   "korak": 24,
+   "opis": "V4, log cijeli prije hasha",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527805"
+  },
+  {
+   "komanda": "VERIFIKUJ",
+   "korak": 25,
+   "opis": "hash se racuna poslije koraka 28",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527885"
+  },
+  {
+   "komanda": "SACUVAJ",
+   "korak": 26,
+   "opis": "fajl adi_hw_v4_418.json",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.527965"
+  },
+  {
+   "komanda": "OTKLJUCAJ",
+   "korak": 27,
+   "opis": "nista nije bilo zakljucano na cipu",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.528046"
+  },
+  {
+   "komanda": "ZATVORI I IZVJESTI",
+   "korak": 28,
+   "opis": "28 od 28, lokalno",
+   "podaci": {},
+   "vrijeme": "2026-12-31T10:30:40.528126"
+  }
+ ],
+ "korjen": 90,
+ "posalji": false,
+ "promatranje": "ibm_fez",
+ "qp": 1,
+ "seed": 418,
+ "sha256": "991bcef18927b0d8d700fcbabb05319828e4e697f396093bd763ce6e093a8215",
+ "shots": 20000,
+ "slabi_16": [
+  146,
+  121,
+  131,
+  107,
+  48,
+  113,
+  18,
+  86,
+  9,
+  93,
+  52,
+  7,
+  78,
+  87,
+  37,
+  123
+ ],
+ "slabi_listovi": [
+  146,
+  131,
+  48,
+  9
+ ],
+ "slabi_unutrasnji": [
+  121,
+  107,
+  113,
+  18,
+  86,
+  93,
+  52,
+  7,
+  78,
+  87,
+  37,
+  123
+ ],
+ "stablo_sha256": "905e335a1731583be773180ff6bd4b6ba391df601b76ba2c21953c7e6f830bb9",
+ "stanje": "LOKALNO_NIJE_POSLANO",
+ "statusi": {
+  "ibm_fez": {
+   "operativan": true,
+   "pending_jobs": 2
+  },
+  "ibm_kingston": {
+   "operativan": true,
+   "pending_jobs": 7
+  }
+ }
+}

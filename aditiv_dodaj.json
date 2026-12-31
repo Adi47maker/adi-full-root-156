@@ -1,0 +1,40 @@
+{
+ "aditiv": "limunska kiselina",
+ "fali": [
+  "doza kolicina",
+  "voda i rastvorljivost u tom trenutku",
+  "stanje tijela i ostali minerali",
+  "interakcije sa drugim molekulama",
+  "mjerenje poslije, ne obecanje prije"
+ ],
+ "formula": "C6H8O7",
+ "grupe": {
+  "hidroksilna OH": 1,
+  "karboksilna COOH": 3
+ },
+ "krug": [
+  "citrat",
+  "izocitrat",
+  "alfa-ketoglutarat",
+  "sukcinil-CoA",
+  "sukcinat",
+  "fumarat",
+  "malat",
+  "oksaloacetat",
+  "citrat"
+ ],
+ "pka": [
+  3.13,
+  4.76,
+  6.4
+ ],
+ "qp": 1,
+ "sastav": {
+  "C": 6,
+  "H": 8,
+  "O": 7
+ },
+ "seed": 418,
+ "sha256": "8184455441cf72b210de311ade939cb97de92a443bb4069ed0fa5681e5ff9a9e",
+ "stanje": "RACUN_NIJE_MEDICINSKI_SAVJET"
+}
