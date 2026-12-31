@@ -1,0 +1,75 @@
+{
+ "fali_jos": [
+  "stanja svih 118",
+  "evolucija covjeka linija",
+  "relativnost E mc2 gama racun",
+  "kvantno racunanje kubit kapije"
+ ],
+ "qp": 1,
+ "sha256": "0ece00524138c5119793654aede2feb897bb85cc57574a53f14f8b51ff53da67",
+ "tijela": [
+  {
+   "hawking_k": 1.7527152426318168e+21,
+   "ime": "covjek 70 kg",
+   "isparavanje_godina": 9.14244721197303e-19,
+   "masa_kg": 70,
+   "radijus_m": 1.039662437676613e-25
+  },
+  {
+   "hawking_k": 122690066.98422717,
+   "ime": "planina Everest okvirno",
+   "isparavanje_godina": 2.6654365049484057e+21,
+   "masa_kg": 1000000000000000.0,
+   "radijus_m": 1.4852320538237332e-12
+  },
+  {
+   "hawking_k": 1.6710714653258945,
+   "ime": "Mjesec",
+   "isparavanje_godina": 1.0549004604291946e+45,
+   "masa_kg": 7.342e+22,
+   "radijus_m": 0.00010904573739173847
+  },
+  {
+   "hawking_k": 0.0205435295174688,
+   "ime": "Zemlja",
+   "isparavanje_godina": 5.677686004466959e+50,
+   "masa_kg": 5.9722e+24,
+   "radijus_m": 0.0088701028718461
+  },
+  {
+   "hawking_k": 6.463495257835168e-05,
+   "ime": "Jupiter",
+   "isparavanje_godina": 1.8230318177950204e+58,
+   "masa_kg": 1.8982e+27,
+   "radijus_m": 2.8192674845682104
+  },
+  {
+   "hawking_k": 6.169980738457488e-08,
+   "ime": "Sunce",
+   "isparavanje_godina": 2.0957772771975296e+67,
+   "masa_kg": 1.9885e+30,
+   "radijus_m": 2953.383939028493
+  },
+  {
+   "hawking_k": 6.169980738457488e-09,
+   "ime": "crna rupa 10 Sunca",
+   "isparavanje_godina": 2.0957772771975296e+70,
+   "masa_kg": 1.9885e+31,
+   "radijus_m": 29533.83939028493
+  },
+  {
+   "hawking_k": 1.4348792415017415e-14,
+   "ime": "crna rupa centar galaksije",
+   "isparavanje_godina": 1.6662896397814401e+87,
+   "masa_kg": 8.55055e+36,
+   "radijus_m": 12699550937.82252
+  },
+  {
+   "hawking_k": 9.492278059165367e-18,
+   "ime": "crna rupa M87",
+   "isparavanje_godina": 5.755528347503714e+96,
+   "masa_kg": 1.292525e+40,
+   "radijus_m": 19196995603685.203
+  }
+ ]
+}
