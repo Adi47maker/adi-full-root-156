@@ -3,6 +3,8 @@
 
 Adi Karić 418, seed 418, vaga 78|0|78, qp = 1
 
+![FULL ROOT mapa stabla 156](plod_14_master51_mapa.png)
+
 156 kubita, dva korijena [128, 28], jedno kolo zakopčano, dubina 99, CZ 153, XY4 54, swap 0.
 
 ## Istina stanja
