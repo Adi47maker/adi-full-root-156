@@ -1,3 +1,24 @@
+<!-- PLOD14 ISTINA VRH qp=1 -->
+# FULL ROOT QVANTUM 0101/1010
+
+Adi Karić 418, seed 418, vaga 78|0|78, qp = 1
+
+156 kubita, dva korijena [128, 28], jedno kolo zakopčano, dubina 99, CZ 153, XY4 54, swap 0.
+
+## Istina stanja
+
+- Kolo: plod_14_master51_plitko.py, zakopcana True
+- Mapa: plod_14_master51_mapa.png
+- Plan: plod_14_trampolina_priprema.py, PRIPREMLJENO_NIJE_POSLANO
+- Test: plod_14_counts_provjera.py, SINTETICKI_TEST_NIJE_MJERENJE
+- Indeks: INDEKS_PLOD14.md, 290 fajlova, mjerenja sa Job ID: 0
+- Izmjereno je samo sa Job ID i backendom.
+- Slanje tek na komandu, svježa kalibracija na dan slanja.
+- Svi 156 plodova ostaju, slabi dobija lijek, niko se ne progoni.
+
+qp = 1
+
+---
 # adi-full-root-156
 
 ## Navigacija
