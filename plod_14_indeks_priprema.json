@@ -1,0 +1,1763 @@
+{
+ "backend": null,
+ "brojac_vrsta": {
+  "KOLO_QASM": 3,
+  "MAPA_SLIKA": 3,
+  "PLAN_NIJE_POSLANO": 2,
+  "SINTETICKI_TEST_NIJE_MJERENJE": 2,
+  "SKRIPTA": 140,
+  "TABELA_CSV": 3,
+  "ZAPIS_LOKALNO": 137
+ },
+ "greske": [],
+ "ibm_job_id": null,
+ "indeks": [
+  {
+   "fajl": "izvjestaj_418/plod_14_master49.qasm",
+   "sha256": "ceb921d29aeac573be9848fee07dc5e93284f191e348fd14042e3e9ca9f05af2",
+   "velicina_bajt": 45275,
+   "vrsta": "KOLO_QASM"
+  },
+  {
+   "fajl": "izvjestaj_418/plod_14_master49_cvorovi.csv",
+   "sha256": "2f83b5a62443718692a5cca8ff05550e62b55ee709e3b5be53942c1a446d1e69",
+   "velicina_bajt": 8662,
+   "vrsta": "TABELA_CSV"
+  },
+  {
+   "fajl": "izvjestaj_418/plod_14_master49_manifest.json",
+   "sha256": "d063ee3ab42e4d9df20840771b120ccf6fd795e49f8555d843e4d2d384c9d08c",
+   "velicina_bajt": 26367,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "izvjestaj_418/plod_14_master50.qasm",
+   "sha256": "ff51d02181cf36f1f6d413328af28bff50704f7fdd0d449c0300a16576cab2d2",
+   "velicina_bajt": 48281,
+   "vrsta": "KOLO_QASM"
+  },
+  {
+   "fajl": "izvjestaj_418/plod_14_master50_cvorovi.csv",
+   "sha256": "31cd470c5bcc3092f779f43446e097f7ab362d8118a14b3b9e50478940c5af37",
+   "velicina_bajt": 9013,
+   "vrsta": "TABELA_CSV"
+  },
+  {
+   "fajl": "izvjestaj_418/plod_14_master50_manifest.json",
+   "sha256": "1cf9e610544444bbbdce356128329be30f9616c597fced325d764cad49a1d785",
+   "velicina_bajt": 29116,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "izvjestaj_418/plod_14_master51.qasm",
+   "sha256": "ceb921d29aeac573be9848fee07dc5e93284f191e348fd14042e3e9ca9f05af2",
+   "velicina_bajt": 45275,
+   "vrsta": "KOLO_QASM"
+  },
+  {
+   "fajl": "izvjestaj_418/plod_14_master51_cvorovi.csv",
+   "sha256": "31cd470c5bcc3092f779f43446e097f7ab362d8118a14b3b9e50478940c5af37",
+   "velicina_bajt": 9013,
+   "vrsta": "TABELA_CSV"
+  },
+  {
+   "fajl": "izvjestaj_418/plod_14_master51_manifest.json",
+   "sha256": "84f55dd67d659b99c4dc3ed77c1c886d9d8121a8f8c4114bda1ebc6c5817f0a0",
+   "velicina_bajt": 29102,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_batch_traga.json",
+   "sha256": "462388b2833363b170936641d2c688ef169c23713bcd5e03405ba119dc388ead",
+   "velicina_bajt": 380,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_batch_traga.py",
+   "sha256": "7f6556c06fbc02ff33c4828befd60510f6e468415b1b89184897fd231c720553",
+   "velicina_bajt": 7796,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_batch_traga2.json",
+   "sha256": "48ffeb5cdaf67ca671d82247cb699711b25e7fd686822c1e9da9eb0a4f2f86b4",
+   "velicina_bajt": 21192,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_batch_traga2.py",
+   "sha256": "a6705a63abdd40eb56d7a5cbe57b2116d06dbb2183d01870f47b265a319f5ffc",
+   "velicina_bajt": 8080,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_bez111112.py",
+   "sha256": "d0d5b18f85d531878346a0e62468336df4dd3b5730eff30b1c0e9ba25e6bbaa6",
+   "velicina_bajt": 7502,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_bez111112b.json",
+   "sha256": "99975dbecd0361b1dc12e2fb772de889894845483501a55091cb252cd557cb27",
+   "velicina_bajt": 2171,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_bez111112b.py",
+   "sha256": "a3f215bdc78d20e9c8ce0de4cd5136ebd847e790b4db73538fefbc45c04828e2",
+   "velicina_bajt": 7689,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_bez111112c.json",
+   "sha256": "d9dfcbd746bf4f4ed52fc29ba76f8f69d5d301257d25c64c3438aee1690ecf6c",
+   "velicina_bajt": 1363,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_bez111112c.py",
+   "sha256": "59496bcc27d4b5e60416d0b83e7a2b50b4e478d9bdc59011cb2950e420a32850",
+   "velicina_bajt": 6218,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_bez112.json",
+   "sha256": "9cc659cb443e588380666c067cf09f23ec320b8e980b7ba243ee42a3f2179ec2",
+   "velicina_bajt": 2183,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_bez112.py",
+   "sha256": "f9b9513676c64e6aafc02c2c4c4230122069f57d33e44ba34a4aef1c23801599",
+   "velicina_bajt": 6116,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_bez120.json",
+   "sha256": "8d7a56b07275fc69661627360bf2c2ab12cd2b92c2649cecfcf8a905e88d7f29",
+   "velicina_bajt": 6913,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_bez120.py",
+   "sha256": "d9a9e775c59afa2f32c1f43b4e16276ea99a3aca9b3a3ef91ef791bb8d1ffca0",
+   "velicina_bajt": 9571,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_bez8485.json",
+   "sha256": "06bf2136e965342df3e7b213ef72f62754bf2ced819796a0c4d71f7799cd1bee",
+   "velicina_bajt": 2281,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_bez8485.py",
+   "sha256": "7dc0303a2ebbe2b8a6d672c0d7076e64b67001680fab9428798e7fdaa9bfd483",
+   "velicina_bajt": 6906,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_bez8586.json",
+   "sha256": "2043305dee16be6856b4a22409a0284fe77a954b5586d143fc55378b77f9fd62",
+   "velicina_bajt": 2339,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_bez8586.py",
+   "sha256": "07ea76695ba388cc73c93350cefd9d6724a66a64b0400154659a3db66919156e",
+   "velicina_bajt": 6934,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_counts_provjera.json",
+   "sha256": "22d4046d2b2a7af7124b44761693efe9b6b9603861478f924255a9e03d050ea6",
+   "velicina_bajt": 4252,
+   "vrsta": "SINTETICKI_TEST_NIJE_MJERENJE"
+  },
+  {
+   "fajl": "plod_14_counts_provjera.py",
+   "sha256": "a5df4199094d40e25b49988fefd57d6fc75ec1963b0faef34ef1b0c36194c971",
+   "velicina_bajt": 5777,
+   "vrsta": "SINTETICKI_TEST_NIJE_MJERENJE"
+  },
+  {
+   "fajl": "plod_14_cz_veze.json",
+   "sha256": "353645f970d75cd9b86427acf2358b4343232f1c8fe7480fe8c2745ce656b09b",
+   "velicina_bajt": 1204,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_cz_veze.py",
+   "sha256": "74f73b3907c30a296d23f32093f58a579bb4c0132f70232342721254c06a3b75",
+   "velicina_bajt": 6267,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_dubina_stabla.json",
+   "sha256": "e76d8907796b22d6d930b94c0239a2180842b63b6f1092586b87c1505d310326",
+   "velicina_bajt": 2612,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_dubina_stabla.py",
+   "sha256": "95dea8ef52efd75ca72d943b04708c3bb14208e272dba06b44f1a19374a1e676",
+   "velicina_bajt": 5467,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_flesh31.json",
+   "sha256": "7fcf50bed751a26f3af8bdae62cca3a6da24572e3e2f294554264133bb5d63cc",
+   "velicina_bajt": 1093,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_flesh31.py",
+   "sha256": "539bcecdbd2a06fd6b87b962efde1b9a0b8248d978f0b0c3b5608d186f92869d",
+   "velicina_bajt": 4508,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_flesh_hrana.json",
+   "sha256": "13d55b3ce8f7ee217ae3a44d0f60951aa66388b8becc4519222a9367d5e113a5",
+   "velicina_bajt": 20749,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_flesh_hrana.py",
+   "sha256": "9653710dee3e17c1c99272667e841fb1b8e584f18409c0439e6f9ea1ad3e03ef",
+   "velicina_bajt": 8935,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_flesh_hrana2.json",
+   "sha256": "87f4e4d787c0dca8f5f02fdc9a1876bb29cfbf980f97d8eee074aa1de8d766ad",
+   "velicina_bajt": 20603,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_flesh_hrana2.py",
+   "sha256": "699c2e2ebf3a7348f13e74eae1dfb73071724a07f146c55e24284e8d2c77b4ff",
+   "velicina_bajt": 9951,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_flesh_reanimacija.json",
+   "sha256": "9558025bd5a060dc3aa21018b15da4efcfc62ecd2e516579cc39b7fbbf396a58",
+   "velicina_bajt": 5387,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_flesh_reanimacija.py",
+   "sha256": "bb2871d00ed53e84daa657630ea7a709a7a59ae43c77481e933523c12d1c84dc",
+   "velicina_bajt": 9366,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_greedy_veze.json",
+   "sha256": "ceff3fa7738312f8ab01dcbc51fd13f3c3692520a4e45930b7c346b9198a2f41",
+   "velicina_bajt": 1942,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_greedy_veze.py",
+   "sha256": "8e500cf860f55279df307afcc174330a71546aa8a4c51ea9028a051bce21e413",
+   "velicina_bajt": 8787,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_grlo_max_traga.json",
+   "sha256": "1a5eaec7ef2356aa30bf6625aed21b70e7f4a4de5a751b729247bbb8f9ca4825",
+   "velicina_bajt": 1762,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_grlo_max_traga.py",
+   "sha256": "46695f0d0c0ffd86af04e6752ece82b72fc51caf5893248db12c4b39dcaafe0c",
+   "velicina_bajt": 6100,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_grlo_max_traga2.json",
+   "sha256": "2083bfcb3b0f197c9973e75dbd7d52382ec0a7adafa5da2fa016b9a79cc0bf63",
+   "velicina_bajt": 1975,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_grlo_max_traga2.py",
+   "sha256": "d46462013beb0cf959219887fcd5937f1c3dd54969d39c787c374324b9432855",
+   "velicina_bajt": 6736,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_grlo_max_traga3.json",
+   "sha256": "9e9db6df83fb1bdc69a174629c9926d25e547a79aebed69076fe47845671838e",
+   "velicina_bajt": 2549,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_grlo_max_traga3.py",
+   "sha256": "52a41e7ad8c7239d51046884208732eeb979eaeb3e39fa1ff8a2a6a56790c296",
+   "velicina_bajt": 7889,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_hibrid_flesh2.json",
+   "sha256": "0c74b1b88d605e7ecabfe99f0070493008685ebb1140a35138ddf6d60e3b7f95",
+   "velicina_bajt": 5824,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_hibrid_flesh2.py",
+   "sha256": "88ca8d0f8686befbaad875ada49aa41c025b893834ebb0c4926f08433fbdc2a4",
+   "velicina_bajt": 7578,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_indeks_priprema.py",
+   "sha256": "96401c9a2ab9b5be793c3a72ef3c80b311fcc782e08b7c737b49ed39f42d2793",
+   "velicina_bajt": 4801,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_komande.json",
+   "sha256": "c99d01840be3f01bfdda38d06e454b16a70f4bd884aecce9679842182e702b1e",
+   "velicina_bajt": 3949,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_komande.py",
+   "sha256": "4068d94f81969305ededdeedf24da675865d8def6987ee34ecf3fde67212c0e0",
+   "velicina_bajt": 6220,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_korijen_centar.json",
+   "sha256": "eee0795a476e8b68e14e57e4d8a64ea041329fb87a68860340919dddb80bec7a",
+   "velicina_bajt": 1895,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_korijen_centar.py",
+   "sha256": "96363f4cf5b74243e2674a5489f833ed94342d0ce5c4cad0ed612e5ac47cbe61",
+   "velicina_bajt": 7292,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_korijen_sirenje_traga.json",
+   "sha256": "5f11776f4fbcd6dd7985a83bdcb212585a9bbb87e2e8568a2ad642d937a000d0",
+   "velicina_bajt": 5818,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_korijen_sirenje_traga.py",
+   "sha256": "a004610dadb1ec14ee30c29c1dd137514bde79c4913425ad45e73c146e305c87",
+   "velicina_bajt": 10167,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_korijen_zima.json",
+   "sha256": "483c70d181e2ebf07f60f017a8926f4f91ab0b8ac5a3ac3b6dced6469b9da278",
+   "velicina_bajt": 28339,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_korijen_zima.py",
+   "sha256": "271f071d0b778a97ddef1bff2ba06477719daf8ba12d8cd04ad5e57bad84d8c5",
+   "velicina_bajt": 8123,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_lokalni_dokaz.json",
+   "sha256": "0587ea3e2acbc338bee70e810beaad5b13b122b3725343a54140b8145d0181c2",
+   "velicina_bajt": 2502,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_lokalni_dokaz.py",
+   "sha256": "8f3e4dc8e5d29ff366192e89a9254b170896bee04acb4467755ba9f018f6b5d4",
+   "velicina_bajt": 6453,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_lokalni_dokaz2.json",
+   "sha256": "41c67c93091c2050e65a23c3ab707881f237dfcca7a871480f684a3b53e9fc56",
+   "velicina_bajt": 2506,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_lokalni_dokaz2.py",
+   "sha256": "cc7374afe7cf7e3ffbf6c4502ef2a6576c3be5e2376306857453788639d83bc4",
+   "velicina_bajt": 6591,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master.json",
+   "sha256": "d5317020de39cc8250fe2499a7163cbfa728e6fd76c1e95d999adcb2aa6c45ac",
+   "velicina_bajt": 2258,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master.py",
+   "sha256": "08925c9dbbef8d69d919fb113e3cc8093f2101814421004c70a23a58c64dbb10",
+   "velicina_bajt": 10348,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master10.json",
+   "sha256": "51973b4de40bb5a18e41172e24013af33e1c2a4c8b023d76fe78cc22d4f45824",
+   "velicina_bajt": 3051,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master10.py",
+   "sha256": "103031eaf5578dfdac47b765bf63b2797e6e96a94dfa54bbc8229b62e0f57fd6",
+   "velicina_bajt": 6921,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master11.json",
+   "sha256": "a4b844b3b2409f20d0d96ecea3707b8cfb4cca244bfa986b4c5734b84132c091",
+   "velicina_bajt": 3061,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master11.py",
+   "sha256": "a32135ebc46d4ec0aeb1e064c6b82724b699c7d3c9204cad886cc98299fd19ca",
+   "velicina_bajt": 6931,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master12.json",
+   "sha256": "65f0ca913c8e758ae0de9e8c45f2f635a8a97d5ac753b4766dfda2b5d93a7d08",
+   "velicina_bajt": 3075,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master12.py",
+   "sha256": "067a24a9037020911c27c3828d2398cd04b7677f46abe9d9d6f51d8d0b2f0668",
+   "velicina_bajt": 6941,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master13.json",
+   "sha256": "223bdb9a0773a74ea377caf5f04264cacc58f2f45913ea1a6e56465557656407",
+   "velicina_bajt": 3084,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master13.py",
+   "sha256": "da4ddc630aaf7f048dd0750a4791259cbf63e46f7690e191270c5eec394478b5",
+   "velicina_bajt": 6950,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master14.json",
+   "sha256": "c05836bf0ab6889f51e9b9e83d2a7b5fe8671e770616182a9b01285f235ddaea",
+   "velicina_bajt": 3101,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master14.py",
+   "sha256": "4f7aa08839768aad210af79d6655e90d36bb442e202bdcb9cea64367222e45d1",
+   "velicina_bajt": 6958,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master15.json",
+   "sha256": "84b557aecc11b8293083d769bdeebcd9182bd66cdc4bd35f1be5c0244db70782",
+   "velicina_bajt": 3118,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master15.py",
+   "sha256": "a36b0e8e77879fea75ccfefd1faa01c5ddf3ce0c60e8750156580a868d5082f0",
+   "velicina_bajt": 6966,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master16.json",
+   "sha256": "b8e385a975cce445d5f4959576c260adeb0c4421e7e9ca89d191523435da3147",
+   "velicina_bajt": 3127,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master16.py",
+   "sha256": "91cc23870170ea5540f26cea8a17de7de7a129f2da1102be96121515a656d359",
+   "velicina_bajt": 6973,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master17.json",
+   "sha256": "8c178922aa71981eabfd089a0ea655770acf226973cccecfccc61a85b44befe3",
+   "velicina_bajt": 3144,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master17.py",
+   "sha256": "865d00a90ea2b6946919450cd16cd6b8f9b0dd50e7d71af83e9f207c3b59539b",
+   "velicina_bajt": 6981,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master18.json",
+   "sha256": "f6958d24e1e0a9799fae7d9afb80a28de6b3fb854ebc2aa3f554cadd1052680a",
+   "velicina_bajt": 3159,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master18.py",
+   "sha256": "4a279ad24782357431ed490ca41741b89605fe6ad57fe7b28ac67e4e25d33aed",
+   "velicina_bajt": 6991,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master19.json",
+   "sha256": "780e43527594ded78afa711d6d9ed1267d4399be3f4932c72da63646febdda94",
+   "velicina_bajt": 3169,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master19.py",
+   "sha256": "ec450c34ce982fe66836b9edd1d0d9fe21ce87611fa09a11796668759df96d3b",
+   "velicina_bajt": 6997,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master2.json",
+   "sha256": "cf8c4bc60193e3c14d65df3d2931e9fff81c5d17e89c85b83da97af5e5e42c66",
+   "velicina_bajt": 9373,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master2.py",
+   "sha256": "4948ce63c999e37545f3a7fa5f77ef9bc2d2c4a23da4411586c7997ab166b202",
+   "velicina_bajt": 7870,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master20.json",
+   "sha256": "bf96968dae0215c7fa55f61779437c67119cc2390e65ad24ad73377f31276220",
+   "velicina_bajt": 3189,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master20.py",
+   "sha256": "28e113776fd7a4e5145fa113964601862808ddbb900eb4c856475bf49bda6686",
+   "velicina_bajt": 7005,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master21.json",
+   "sha256": "2a1412870cbf2cbc861500302c3df65f772e46ef179f0ace9bb532e0f3155309",
+   "velicina_bajt": 3192,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master21.py",
+   "sha256": "a6dc5cd26b53bc483d4b3d3ed037f90d313c2b0ebad5ccf7ef003bb7f4b234bb",
+   "velicina_bajt": 7013,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master22.json",
+   "sha256": "7382a1df404e83e2106d698dc032a8a4c29abc4db78cf03a31a40150f2482931",
+   "velicina_bajt": 3214,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master22.py",
+   "sha256": "75b85694b84f7493e06fbce9cae53f293e7677bacd8d41d608cd5a87fad3f323",
+   "velicina_bajt": 7021,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master23.json",
+   "sha256": "6d7dcb33fbf0f6060c0b46714cff8e3bc60fdf6d1ed6362d7592ee3dcdde2f02",
+   "velicina_bajt": 3229,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master23.py",
+   "sha256": "fe6d558851f230d8117e87d8fc8ec8d03e8aafe69d483323ef6695279429be96",
+   "velicina_bajt": 7029,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master24.json",
+   "sha256": "103dc6e3c21df49a379bc0e95b8e5f2e192507fc0e4be967e2dd365d5417beb8",
+   "velicina_bajt": 3244,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master24.py",
+   "sha256": "c8ebd7c5fd04399342e83cbd3cb3a3e3e6df1c0156d164216281c2fc6340d02c",
+   "velicina_bajt": 7037,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master25.json",
+   "sha256": "4a41ec9938fe42ae72c850d48661cb46976bfaebdfebdfe998a36f86bc309b2e",
+   "velicina_bajt": 3258,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master25.py",
+   "sha256": "5f75c0a05d672079a74d93df94dd8ef63e958c7920b21ebc71057f25bcbde7de",
+   "velicina_bajt": 7044,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master26.json",
+   "sha256": "a2ede00460163f7b76216638c356b9f7c86669ffeda786a525c476d45897649a",
+   "velicina_bajt": 3264,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master26.py",
+   "sha256": "45d04314535e1468bd1cb57bdc9e63947a01968665010cc086fa3ec4342c0c76",
+   "velicina_bajt": 7052,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master27.json",
+   "sha256": "caa0b8d68ef72331798ddeb529af6530e9526421b99eabe67694fc75fdc1b023",
+   "velicina_bajt": 3282,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master27.py",
+   "sha256": "7ef96a5c9b61a76741ab873ddf897ac97574150b2a37d1a41cec04b4eea6a8d1",
+   "velicina_bajt": 7062,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master28.json",
+   "sha256": "704495dba95a168595362593469f66d2a18b69cde5b9a8b5d7ab9cd967caa490",
+   "velicina_bajt": 3303,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master28.py",
+   "sha256": "97f40e47486e70c4a30b1e900a291a9e7b9c1daac83e8b05760e4a8427e052e7",
+   "velicina_bajt": 7072,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master29.json",
+   "sha256": "92a39358375d3269242c8cb4c87d1aba79662783b7414671221d090edd3787d4",
+   "velicina_bajt": 3318,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master29.py",
+   "sha256": "6512e8c43a22424563751b7d2b5c1cedc4dfabb0c51946e2f54719ec860d375b",
+   "velicina_bajt": 7080,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master3.json",
+   "sha256": "31a8f5e5023a83cf5ec94b583be3d58ed72166d0f4b961011f6e8ce8a97519bb",
+   "velicina_bajt": 1766,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master3.py",
+   "sha256": "896b1c4e840799659376c2a84854d7c2823f056be37e275264e3b14353332eac",
+   "velicina_bajt": 7182,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master30.json",
+   "sha256": "805a69eacf2714bb5f724a2c8759b5974d258c5a6c79feebe17923f6db71b067",
+   "velicina_bajt": 3328,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master30.py",
+   "sha256": "5e546ba73a8aa470d47ced2524c5bc62e8a600912c4a1053780c77702c04ed56",
+   "velicina_bajt": 7090,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master31.json",
+   "sha256": "5782ed13f7ed47c8ec40baca589f8cf43cf036b7d38159b484126414431f79b2",
+   "velicina_bajt": 4701,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master31.py",
+   "sha256": "3ddfbc22cb38e9d2d0025c65daeb6798199f239cf4c9ec5144ae8bbf6fa00a41",
+   "velicina_bajt": 9429,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master32.json",
+   "sha256": "953b66982914aa68cde6611ff069f56756398afcaf72ab2714695ec5b098a94b",
+   "velicina_bajt": 5304,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master32.py",
+   "sha256": "3f93e63f5f0a9961c92320b2def83d38d1d5fddc48867feee5c6d0eb1eb976ca",
+   "velicina_bajt": 11082,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master33.json",
+   "sha256": "7e65af62e736933b016d6c17c7668f9b41bd17f7616303d7013e2477568aeaa9",
+   "velicina_bajt": 5390,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master33.py",
+   "sha256": "d2ba10083fe67e84473378b413d010a7cdaa537ccb5ae9710cd71fa55cc2e4a3",
+   "velicina_bajt": 11117,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master34.json",
+   "sha256": "3525fa979d72e6b6f70059e6a3bcb05b3efddbd0d7ade4875e89949712d15911",
+   "velicina_bajt": 5387,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master34.py",
+   "sha256": "ae7cc03c9417555b9bffeb9cf8e312044685e73b80db8372fe5a2726c8dbb95a",
+   "velicina_bajt": 11117,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master35.json",
+   "sha256": "471c906a3507c6b6498182c5a1f64f84d1143b25f8f7bcabdfab368a1335b2b1",
+   "velicina_bajt": 8990,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master35.py",
+   "sha256": "1bd74103a29c20a90caa8ce97665060b44d41a34c2179b0057fbf7a709c4b9df",
+   "velicina_bajt": 15217,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master36.json",
+   "sha256": "31a150809bb134c97d1479410f43dfdc84d4ddfe70e39de1b16c5b388bbbc3d8",
+   "velicina_bajt": 9377,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master36.py",
+   "sha256": "911b4a7465683cf705516f8062d3f5790f6b99d38845edc3845a39c1e27201ed",
+   "velicina_bajt": 15060,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master37.json",
+   "sha256": "ff4ac41e290a64fe81aed9d7a7dc2cc43f9e42e9eb0b7ac97246b0c63375ac93",
+   "velicina_bajt": 9638,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master37.py",
+   "sha256": "76da2264f5ffc8579488fe9335d23dee9cb14809fb3f8b869b3d6af632661f7e",
+   "velicina_bajt": 15729,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master38.json",
+   "sha256": "a13a6771421278477345b9f9ba8e0ba29dda84e1c8fba1ff18e11f1159a44a69",
+   "velicina_bajt": 10418,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master38.py",
+   "sha256": "9ac7afd60808dbad6133dd75795ac4f287e206eb4a6d0744a4c50adc7fc77c7c",
+   "velicina_bajt": 16781,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master39.json",
+   "sha256": "70c53052ec1995f6b6192a34ecad0741ac5ceac6e36bb266d85b33a504cf6458",
+   "velicina_bajt": 10418,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master39.py",
+   "sha256": "4c34623c579ec925df60812190474737c7135c632a748838e7b0c1fa73b81eb6",
+   "velicina_bajt": 16781,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master4.json",
+   "sha256": "74032cf7d696ccb6aca02ac4223726120dab74db2001807e3a39ebe1c067e9a7",
+   "velicina_bajt": 2958,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master4.py",
+   "sha256": "6cce9970a737ef5ecb1bd590355c2f45dbda41ca446a2cda4863c49c07c5b278",
+   "velicina_bajt": 7048,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master40.json",
+   "sha256": "47ea410864bd2aeb70b00a3ad671617ad47a760e76bfc14dfa16da5ae46f1585",
+   "velicina_bajt": 10424,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master40.py",
+   "sha256": "96a6f77ed31001540ba31f1d8c16d51e0ebc34e369f3624b6578fee767e600e9",
+   "velicina_bajt": 16778,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master41.json",
+   "sha256": "6b578d30d0fdb7f8e998e465aaf8e2b7880e5350983dbe85e0d8adedc7692c6a",
+   "velicina_bajt": 10419,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master41.py",
+   "sha256": "edc4cd2e6af0556feaf4456822f08eaceca7f6c4bb6b1dd49806a901d891055d",
+   "velicina_bajt": 16778,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master42.json",
+   "sha256": "32936ac6840fa8fe09d1f2bad805a85fc983b6eeafca868f886f29a2e5a8e84f",
+   "velicina_bajt": 4178,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master42.py",
+   "sha256": "ebeec0a5e8bae56de536dd5477c15b50f2b612a43f5adac37a26dc507dba63e8",
+   "velicina_bajt": 7252,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master42_ogledalo.json",
+   "sha256": "72a1811197132282df3425a77770b9d3b6bb8c328a8cea497ae55bb30e48f9b9",
+   "velicina_bajt": 824,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master42_ogledalo.py",
+   "sha256": "db201595bf2608ddc975a44a74b2210f2febce4ff6529d109e67c9b229de5aa7",
+   "velicina_bajt": 6200,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master43.json",
+   "sha256": "c565397c71bf0d2e02f5fe6abe60d42e541c115cb89b6ecbbc3ce24752d685ba",
+   "velicina_bajt": 19985,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master43.py",
+   "sha256": "0296aced14a633a010a6ae6d193814e1a4d425998c340860447e827e703ca1f9",
+   "velicina_bajt": 9860,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master44_sirenje.json",
+   "sha256": "933259ef900a7ea38e137376035e10d7a4c848a56f237dd0331da9048af1bc29",
+   "velicina_bajt": 23532,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master44_sirenje.py",
+   "sha256": "bc127b07eda1c4795e642039d467b1ee831165cfe56d3eb27e2c135d2385e08e",
+   "velicina_bajt": 10722,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master45_sirenje.json",
+   "sha256": "ca9758ddc23a37801889565509606a232e9354674f20ebed9aa5bbd21df68727",
+   "velicina_bajt": 30502,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master45_sirenje.py",
+   "sha256": "5ea19482ebce9560aef794fa2200af10491146a2ed14207f00b5210c5ef07725",
+   "velicina_bajt": 11410,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master46_sirenje.json",
+   "sha256": "e2e699d43360112e71611e8bb70fb4817975bdb56ff33660a96b26e0f9804065",
+   "velicina_bajt": 30994,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master46_sirenje.py",
+   "sha256": "438b8e5b1999fbeea14309e044268f20265ffbad7b5613503f2bb42e69f777de",
+   "velicina_bajt": 11235,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master47_svih156.json",
+   "sha256": "360c08fea00c59647093552c44f442f3de0ee475874c0db8f133748e9c1eedef",
+   "velicina_bajt": 99419,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master47_svih156.py",
+   "sha256": "1080e4d89339e4748892f426d5de4562b1f72c7e25cc697209b4ed166a565f92",
+   "velicina_bajt": 11448,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master49_mapa.png",
+   "sha256": "6481cf7ee9655db2a54e784c044aacb87bfc19016257cef28e05e90a2fbda7e6",
+   "velicina_bajt": 416875,
+   "vrsta": "MAPA_SLIKA"
+  },
+  {
+   "fajl": "plod_14_master49_najjaca.json",
+   "sha256": "d063ee3ab42e4d9df20840771b120ccf6fd795e49f8555d843e4d2d384c9d08c",
+   "velicina_bajt": 26367,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master49_najjaca.py",
+   "sha256": "604f81ab293c8da96d769149d81ed24bf1dc391e67b225088e535bdfb5853d03",
+   "velicina_bajt": 15744,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master5.json",
+   "sha256": "f093538f55a5658fcbc562c6f5a8783839ff15f2196d9d3c2b6296b9213e038b",
+   "velicina_bajt": 2972,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master5.py",
+   "sha256": "2a5c85c333715f0ef9a777e7c0b13bdd644ca3a01d9db63ed0078920fd7a56dc",
+   "velicina_bajt": 7005,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master50_jedno_kolo.json",
+   "sha256": "1cf9e610544444bbbdce356128329be30f9616c597fced325d764cad49a1d785",
+   "velicina_bajt": 29116,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master50_jedno_kolo.py",
+   "sha256": "e7e2baea3f71dee72a94e6ee1a3e4ad11606032fd701f526073295a29e06eee3",
+   "velicina_bajt": 17477,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master50_mapa.png",
+   "sha256": "3bd5a08b2c91d978a14c6b7d95c9d5dd9a2311576402a4b0d8e329acd0df652f",
+   "velicina_bajt": 418581,
+   "vrsta": "MAPA_SLIKA"
+  },
+  {
+   "fajl": "plod_14_master51_mapa.png",
+   "sha256": "b986a0e1cec54cce5b914dc42e97b2adfd52fc526b0836489b9bcf1fd3f1873f",
+   "velicina_bajt": 418645,
+   "vrsta": "MAPA_SLIKA"
+  },
+  {
+   "fajl": "plod_14_master51_plitko.json",
+   "sha256": "84f55dd67d659b99c4dc3ed77c1c886d9d8121a8f8c4114bda1ebc6c5817f0a0",
+   "velicina_bajt": 29102,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master51_plitko.py",
+   "sha256": "f67b0a7d547c741be7ba1121c5c2c46d4536f35bf7967b856db77def19c6810f",
+   "velicina_bajt": 17173,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master6.json",
+   "sha256": "76a8ce26f6e74d15c13a489ab9f926401993153cfdcf0a2e038842a693a2dd8b",
+   "velicina_bajt": 2983,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master6.py",
+   "sha256": "fbc9a1efebe6a9c75a96f68ba98049693aa8ad3c01a03144187544b8dcd89f16",
+   "velicina_bajt": 6874,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master7.json",
+   "sha256": "a5070be4f84850ddd89d4b71448034361d9cb7ad62f7bc575031e88847b9002f",
+   "velicina_bajt": 3002,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master7.py",
+   "sha256": "802e2704795ea81dd00bb843e49d83af016f4f1afd9c872429233176996630bf",
+   "velicina_bajt": 6882,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master8.json",
+   "sha256": "0dce42cb998e55c403273635cc7b15579234cb34a3f1343e86db0e309268dcb5",
+   "velicina_bajt": 3017,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master8.py",
+   "sha256": "05014b73abf4b0d8ca782b0b27a7cb9051707201f8a280170adb738b40c234fd",
+   "velicina_bajt": 6891,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master9.json",
+   "sha256": "7c839357d7378dd91ba4ea60efad2fce3c6c4727ea3264526a07f32c3d7abc08",
+   "velicina_bajt": 3030,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master9.py",
+   "sha256": "1e7da761fab8df4d75ad901df2a5a5afe233aedfef179e224f88646aa09aeaba",
+   "velicina_bajt": 6900,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master_kolo.json",
+   "sha256": "d40bfd9a83bd1afc75a952bcc3d63a6dddeab4516f82614c0d7a5dfecf0d4568",
+   "velicina_bajt": 1048,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master_kolo.py",
+   "sha256": "f8e655bf56d7bebf455619329b38cd38d082c12ffa038de4dce6e9e10caecb29",
+   "velicina_bajt": 7463,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_master_transpile.json",
+   "sha256": "3ec69fe8f76588a65817d0ccafe56c7f6cb48fef62d0106c8a35049093814361",
+   "velicina_bajt": 2012,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_master_transpile.py",
+   "sha256": "5a57e571e2750e5f0aba1727b9fbe921d16f72c734df20df4f989b0658277358",
+   "velicina_bajt": 6272,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_mrtve.json",
+   "sha256": "9e3a04d2dc838a93cfcf5e89964a561093cb02d3d226e1d7dfe5b2a98bc7ba43",
+   "velicina_bajt": 9232,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_mrtve.py",
+   "sha256": "81d878c704e5cc2f7e87f75138ab03afff7ef1b2e9359308e47f5ca39e03cbe2",
+   "velicina_bajt": 10471,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_napravi51.py",
+   "sha256": "039b6c6dcd0fc01abb9d3ac07fb8cde18c96e21da1dd6f295cefa55189316aa4",
+   "velicina_bajt": 1458,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_obilazak.json",
+   "sha256": "f5d8bd476b0e5a391efb70cbb657b2675d160747990f8e678183ccd533723908",
+   "velicina_bajt": 4672,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_obilazak.py",
+   "sha256": "3cac310140c52d6880ebada00d0286457a89f48184afbe93c29fe5610992c4f3",
+   "velicina_bajt": 8157,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_par40_traga.json",
+   "sha256": "ead0745851bf0c7149059ff711462f1c0a8c284cab5862d9490941bf654ca94f",
+   "velicina_bajt": 1818,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_par40_traga.py",
+   "sha256": "6eff315f91f3d53926eefef7918e9acd0bfaae6879362a0756f671b2af9ae0ba",
+   "velicina_bajt": 7712,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_puno_barrier.json",
+   "sha256": "6b9c128a1a2ef2a9135fcfbace3f1db3b952a438e4a4e677a0e33ad054c1ecd9",
+   "velicina_bajt": 1830,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_puno_barrier.py",
+   "sha256": "7eac423afa79a0fcf47408aaf363b8775d66d52e39edae4593b613c83cf89de5",
+   "velicina_bajt": 6099,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_puno_nivo1.json",
+   "sha256": "bef7effcf63964452e4f4c33956eac271bb16fc9e32fd4b812cd50ef0bcf6523",
+   "velicina_bajt": 1566,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_puno_nivo1.py",
+   "sha256": "dc897043d1342f7673429b16d02b5d9a2cc7274c618d9b7e500d18ae04b059eb",
+   "velicina_bajt": 6300,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par.json",
+   "sha256": "1da0a16e10953ecf0ddf4ae1e8b77c88f5cd00af72c1de26ee17fe0765614916",
+   "velicina_bajt": 5228,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par.py",
+   "sha256": "d3cb2b4d68cd9632b2d3fa1ab8f54b9b3bd3ebf48674059293fe0d30f7811666",
+   "velicina_bajt": 8254,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par10.json",
+   "sha256": "eb6236d43b38923b8558fc6131313a5ee7ff8b7796a6db9ccaa5ab721567885e",
+   "velicina_bajt": 7130,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par10.py",
+   "sha256": "68251c34dae0e30feba293e3a4fd60df88998f420c380da9c911add68f6770d2",
+   "velicina_bajt": 6875,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par11.json",
+   "sha256": "129bc221eccbb2a6e0264f9d60747e3520c27edbce9108738204a892d578986c",
+   "velicina_bajt": 7213,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par11.py",
+   "sha256": "85db51e01715e1fe0dc4348b3ee4d3a22b5a3a2bf337a566d3361a9f48b6172e",
+   "velicina_bajt": 6883,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par12.json",
+   "sha256": "67ce3109af1863acc15bc4c21ac5d6ac31e9c6adbe9defa92f0c68b1a1b1d7a7",
+   "velicina_bajt": 7305,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par12.py",
+   "sha256": "8b5d2c2168f39a3c24ee56fd66fc97169c0778396e6d56c4e4cb9b20615a8495",
+   "velicina_bajt": 6891,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par13.json",
+   "sha256": "9d727883a1a8cd52a327c39d4d0d692af8d91c696511cf9bc7c898e06ba5ea0b",
+   "velicina_bajt": 7396,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par13.py",
+   "sha256": "4eebb17cb8f54184934f14e721eb8336f19b5da2967c4136e0ac77dfc50a885b",
+   "velicina_bajt": 6898,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par14.json",
+   "sha256": "8ac40b37a11bd83e950f2ddf5293ad8fd611e80ebad7f909ede96e69318b1e43",
+   "velicina_bajt": 7497,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par14.py",
+   "sha256": "b4a02daec6a0b8dea32f4c5183a4d285f5f784e5ed29adf310ea1d641af459d8",
+   "velicina_bajt": 6906,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par15.json",
+   "sha256": "ee6e5e57cd812ed1ed52897003e26ad1cdf6d6c36b4be9cffdee0763742e6299",
+   "velicina_bajt": 7571,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par15.py",
+   "sha256": "c3663e37acd5d047869aa66943a4d9f362832e0dafea16d39fe07c3a46f1f769",
+   "velicina_bajt": 6916,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par16.json",
+   "sha256": "2ca9249e6b513af3c1fe5016c9cbd088f9418a2628a0905af05ea88b46a3da89",
+   "velicina_bajt": 7668,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par16.py",
+   "sha256": "7d2126470c6b333ab0185f21ed3f8eb96d1736958336ddf16edf926443631dbe",
+   "velicina_bajt": 6922,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par17.json",
+   "sha256": "a127e61dd266b37adf3009cdbe52868a19dcfa72630d94b2a83035cc79f8fdb4",
+   "velicina_bajt": 7756,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par17.py",
+   "sha256": "53425efc4e815a146158f92e350fa0acbb390914228e50ee3f454bdefd122d42",
+   "velicina_bajt": 6930,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par18.json",
+   "sha256": "1a446266ebd5da56a128e92d5823fe3a6fb77b54f2281a4b119b008cda8eb8ff",
+   "velicina_bajt": 7846,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par18.py",
+   "sha256": "68b23dca864e0e7fce3450a3bcb7b91950e82035eaa924949af84b8f4ff7f2fd",
+   "velicina_bajt": 6938,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par19.json",
+   "sha256": "1f985b84da4007b316aa8602f97a0d7048af62295a9de2efda30df17531b21d5",
+   "velicina_bajt": 7930,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par19.py",
+   "sha256": "3d3adcf1b42b821fd3747ea92c0baee5815a29afbb409c08c941965532bf25ff",
+   "velicina_bajt": 6946,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par2.json",
+   "sha256": "b0134ac97faa6813a2195666b321b777b507ddd8289287842a7766082ffa9da3",
+   "velicina_bajt": 5333,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par2.py",
+   "sha256": "f289c86c3ab561d3e630818ecc23f05b639dc6883ba3aaba5bb9c3a5ba6308e9",
+   "velicina_bajt": 6159,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par20.json",
+   "sha256": "0e2b608ac454cccf7f4f646858b7848bd2ef1665fe66420bcb08228095e6cc74",
+   "velicina_bajt": 8031,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par20.py",
+   "sha256": "1223723ab44f726a3bf0969c6d31b89bdba4f566002f05c273367ebfb6983a3d",
+   "velicina_bajt": 6954,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par21.json",
+   "sha256": "a7832b28bc5ddd7fe27a16c7a53a9bd10d31608e27b1231c69962b4de13f978b",
+   "velicina_bajt": 8111,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par21.py",
+   "sha256": "da22eee9814c9dfafc8ea8ebe699103b32c86009f5700c98d494c65bef621fbc",
+   "velicina_bajt": 6962,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par22.json",
+   "sha256": "302543d75d765039e3b25bbc623db48f0de276973668c9a4c949042dc5558c4e",
+   "velicina_bajt": 8203,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par22.py",
+   "sha256": "4b603d632cfa1bf530be6862d1734aa960e16774224c1a96a6e8d64150153617",
+   "velicina_bajt": 6969,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par23.json",
+   "sha256": "78e2e7094afd06b891e025655994b4afd49a7ebf503471b4c9cb07dacfa8fe2a",
+   "velicina_bajt": 8293,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par23.py",
+   "sha256": "567b495acb15f1e4e81ba5a0df5389414fb7bb11f5eb70f3cfc885a50fa42a4a",
+   "velicina_bajt": 6977,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par24.json",
+   "sha256": "28be1618ab370aae7eda22222d326bd3d50e2c0dadc59d66beafcd41118c4460",
+   "velicina_bajt": 8406,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par24.py",
+   "sha256": "db16d34bebe5ac67c48ebf288a6416e2406a2cbf15a43950a83741a2b7b8cbf6",
+   "velicina_bajt": 6987,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par25.json",
+   "sha256": "df20e87872942ae400da95e46af02cd3097b4bb65997e3769b65df63e3aafae2",
+   "velicina_bajt": 8491,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par25.py",
+   "sha256": "54f574b4fdec06bed1efd0a0fb57e74038536c89b14a3822d9f4f27b38210331",
+   "velicina_bajt": 6997,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par26.json",
+   "sha256": "0479e831a2ae72c3c2bb9c28d20ac35b03a26884e14f6b68bbb48973f5b1c07c",
+   "velicina_bajt": 8579,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par26.py",
+   "sha256": "cf7826d72b36f429a1811fae2caaf6a249d69f0efe08c0108da025acbd2775d1",
+   "velicina_bajt": 7005,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par27.json",
+   "sha256": "28deafe7b7dc88bd8dde89c2d3bf83536476658f4d4a7c9086cdfc4f50d3cdc7",
+   "velicina_bajt": 11341,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par27.py",
+   "sha256": "53815f517c75579e5d5c4e63d09dc762543720dfc0d9cf99a2af84b1d7fc4e0a",
+   "velicina_bajt": 11376,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par28.json",
+   "sha256": "3d785c55acc1dbd98e1f6b85d0ed237c45cd17ea0e547fba45b05e01112b37d8",
+   "velicina_bajt": 12090,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par28.py",
+   "sha256": "2d34dd292f08f93fc51bcb8c396d65996a40e4289ecdb4a8cee4f1dcf47e3311",
+   "velicina_bajt": 13407,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par29.json",
+   "sha256": "76e75aa4ef0360dbdb1e67fa061d80e205deda0d99e25c1e165e0b32f104e67b",
+   "velicina_bajt": 12185,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par29.py",
+   "sha256": "14c0ba2fa5ac8f53c7a810c3bd8f192d30b91ab6f6ce20ed642accb50ac3ab9a",
+   "velicina_bajt": 13296,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par3.json",
+   "sha256": "79271aeb44903dc9e620b16a9775ea2f81eec00d1bb4e33bd1c823192fef863d",
+   "velicina_bajt": 5432,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par3.py",
+   "sha256": "e1c85daa80b73120863541417c28822222622adbed1810ceb0e0712fd309da04",
+   "velicina_bajt": 6148,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par30.json",
+   "sha256": "57ca130a27a39719c9be10a2bf5f6e1a6d5a9d113b7aa6431992f1fd3f0d04fd",
+   "velicina_bajt": 12406,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par30.py",
+   "sha256": "5a11310ad82ca305804f0efbaa245071a450ebd3c481a9213c6f37ebc0761c9b",
+   "velicina_bajt": 13627,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par31.json",
+   "sha256": "74135fb5b25617073d9b3d767192829641a7074d8d5f0eca970ccfd7b6429a2c",
+   "velicina_bajt": 12502,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par31.py",
+   "sha256": "48a4f31967be3031ceb84ba9e6e71ddec5f67e87d4ff8d5913bf23566967b126",
+   "velicina_bajt": 13635,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par32.json",
+   "sha256": "f6dd25a9bd922d2324175db87d5e75dc63ba8439b3625ba26aad10107e3addae",
+   "velicina_bajt": 16646,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par32.py",
+   "sha256": "d2212f762dff80f5f9415dd5284443c9e099f5fc41c1e338fd0a1fc1fa4016a4",
+   "velicina_bajt": 18129,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par33.json",
+   "sha256": "5a85e6b97b661de1c8aa9f1dc02c3ea199be7522416ff05e0a78d2382e18c7d4",
+   "velicina_bajt": 16953,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par33.py",
+   "sha256": "8439621e48c518db40feab54063464211d0d07089818341a25760f24d91e9b10",
+   "velicina_bajt": 18802,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par34.json",
+   "sha256": "0d0f441ed100ca84fa9e13e980418b0901bc14ca79c2922b342789cd522080b3",
+   "velicina_bajt": 18005,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par34.py",
+   "sha256": "a4dc20482d1f3f7966399805a71e2455a8aac1b09fe0e98c3085a2049bfb14f3",
+   "velicina_bajt": 19547,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par35.json",
+   "sha256": "3374df7b124cbff98ad483545e4f6482c10990d36f25fcbb00153db2fa55ff6e",
+   "velicina_bajt": 18107,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par35.py",
+   "sha256": "f7d91af09414b2eaae3047f0ce1f4b6c57eee7b26179f027e09e7e76eb0c6906",
+   "velicina_bajt": 19557,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par36.json",
+   "sha256": "899eee1ce65d715832a242443e51d34bc15414989412fa195041179683a26762",
+   "velicina_bajt": 18246,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par36.py",
+   "sha256": "c8a6f8611001371c8f8f310f7db44d76a75bac9adf95847c0bb950511dfdeae8",
+   "velicina_bajt": 19765,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par37.json",
+   "sha256": "e95161a1d499e3b838561c28fcf86201e7dab5f3f9a4d027b314aefb69e87db3",
+   "velicina_bajt": 18293,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par37.py",
+   "sha256": "a6003e6ed1591a94636b7d3cc92eb560bfcec3e2b7a66266b703166d3257efaa",
+   "velicina_bajt": 19615,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par38_batch2.py",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "velicina_bajt": 0,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par38_batch2_mind.py",
+   "sha256": "e2efc6b55dbc4dcfa6e42b46d93bc4706093d6191efa47f3fb849bf22653fbeb",
+   "velicina_bajt": 24380,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par38_batch2_mind2.py",
+   "sha256": "2bcd585fc6269a41d4bc933cd3eac91c02697e06b82a2b3b3ab32e9f989a7b83",
+   "velicina_bajt": 25451,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par4.json",
+   "sha256": "f98516dada9e0a7e4011d9063ad5dc39675fd3cf2d1399de44a4125a0629886e",
+   "velicina_bajt": 3635,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par4.py",
+   "sha256": "a47d2c5549cb58130652ab11bf57574f8ae08ec9961c93c7321cf5e11c5659b0",
+   "velicina_bajt": 6156,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par5.json",
+   "sha256": "0b9c3a3abd8f131ab40aeb0310df602a1ac014b6eaf95b90d461e09afe1396f4",
+   "velicina_bajt": 799,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par5.py",
+   "sha256": "6ae631e4a4c092c542ab0fefb100e2c65621a7ba9007f1c6d91ee483c6c66b83",
+   "velicina_bajt": 6165,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par5b.json",
+   "sha256": "0e85ff87112a7c6f1b8ce356bdc4487c2af8e423544327a1b6f5759ed40a273f",
+   "velicina_bajt": 6708,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par5b.py",
+   "sha256": "6399250e97f851f857e687bd4257ce7a9c1d4268739aacc75c0837a8ea76b3d7",
+   "velicina_bajt": 6901,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par6.json",
+   "sha256": "4b378d6dea7e658ce4958e6b73ffd8f1360dd98310b480066253381f58b87750",
+   "velicina_bajt": 6758,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par6.py",
+   "sha256": "abe4ce669d1a7300fa475bdd3f4571a02338e0d52e80537a7295359d96f8b36c",
+   "velicina_bajt": 6824,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par7.json",
+   "sha256": "718fa9c2bb0a8752a6c5fca05c210aa6106c75b057bcb5badfe9f3521f59d580",
+   "velicina_bajt": 6853,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par7.py",
+   "sha256": "9f4733600081a9330aa5f0139ec04f7c9bf6ff7dd1dd12b8b4b6344478240846",
+   "velicina_bajt": 6840,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par8.json",
+   "sha256": "9fc0727f395ec6978de6ce702708127a51b321734155ce88f41ebb5d892f306c",
+   "velicina_bajt": 6947,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par8.py",
+   "sha256": "70c0dd68f7c93e4345b4829122045c4f1b5d992ecacba4ceb9e8288999da4c6c",
+   "velicina_bajt": 6850,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_readout_par9.json",
+   "sha256": "cf385727bcba1a001617696e001b78d7324f77d9ff2b0f7b2367dc87d74c04c3",
+   "velicina_bajt": 7043,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_readout_par9.py",
+   "sha256": "a3d0f2eb241da50e0667b2064264df693a556e0feee6174972bb994c3f8a4980",
+   "velicina_bajt": 6860,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_roditelji_djeca.json",
+   "sha256": "f8752e62226f497507b112c33b4a4555bacf8df774622f1d2e0760dcf0d88c8d",
+   "velicina_bajt": 5195,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_roditelji_djeca.py",
+   "sha256": "697564e79649b7f87ef719c047e1a4a495aa9a17dfc85a02e550b582c995d831",
+   "velicina_bajt": 7572,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_sirenje2_traga.json",
+   "sha256": "ab532f1a14420ea75906f0ac7ff8ee359d93c0f4719cb206699f9a723dd5bba6",
+   "velicina_bajt": 9549,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_sirenje2_traga.py",
+   "sha256": "39ecec0937bece0187658e2e4acf15a4533868206a5589952bfaa55be56e2861",
+   "velicina_bajt": 8509,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_sirenje3_traga.json",
+   "sha256": "f4b1cfea8d15f981986a51e9bdb3e77e77602d1f5de257970da822789a8c3dff",
+   "velicina_bajt": 13502,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_sirenje3_traga.py",
+   "sha256": "8a048ab95c4c0acc7aeda2ba98b4a2189bfda34c36dbd301414ec05caf3fea92",
+   "velicina_bajt": 9435,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_slabetacke35.json",
+   "sha256": "4042541917bf08b6c95536fb848389d9b5976043de35ec5e9a63c6865f5f652c",
+   "velicina_bajt": 618,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_slabetacke35.py",
+   "sha256": "d79a9cc57e54bec34e90c9efb9d26fd84ca9d0f78795d941c7337b4c49be55f1",
+   "velicina_bajt": 5960,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_slabosti.json",
+   "sha256": "a5a0e144bb642130c7b81a4e5871cbffdbee723f112aa53f5714feeefa68ecbd",
+   "velicina_bajt": 10347,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_slabosti.py",
+   "sha256": "84d3768a8a1c86b085a36180c116776126d1d626361f708442fec0cef9db958c",
+   "velicina_bajt": 7886,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_stablo.json",
+   "sha256": "185bc7b3cf50f6f4a86bd4e34d6c2cf4c6eeab2da7512d6a79f919c17e51e0bb",
+   "velicina_bajt": 6939,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_stablo.py",
+   "sha256": "da155b79fb3c361b3236e9ed38ccab42081a404913c921bb71d69fe899845c8c",
+   "velicina_bajt": 7209,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_suma_greske.json",
+   "sha256": "850aa25d2d5b94931844049ec809d24d29f5e172c0757a99e120db6db057d4e6",
+   "velicina_bajt": 2684,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_suma_greske.py",
+   "sha256": "5fe2d9aa1967c1818f72c7dc3e90a764811e689e2d66b28fe206fa1ceb023322",
+   "velicina_bajt": 6761,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_tezinsko_stablo.json",
+   "sha256": "ef82eb84fa6d5dc54429529c33ab1ff01666e10c8f108081c3151c860364d33a",
+   "velicina_bajt": 3993,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_tezinsko_stablo.py",
+   "sha256": "658a62dd53c599199c910071c186dbf975792ad52c2bad15a9a5f72644cb867e",
+   "velicina_bajt": 6348,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_tezinsko_stablo2.json",
+   "sha256": "15a39df58eeecf16a4df93afbd01681cb530ea2f72e59333b47965a255916a1d",
+   "velicina_bajt": 4300,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_tezinsko_stablo2.py",
+   "sha256": "e34c22ec44b59bdbe3817bc50cbcb5d91a9386f3ea4e18f6f6c13ffd417f60d7",
+   "velicina_bajt": 7222,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_tijelo_sirenje_traga.json",
+   "sha256": "20242847394b67494c5124a551b0af87d947053a8fb8ef103628c8879afa2b1b",
+   "velicina_bajt": 8048,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_tijelo_sirenje_traga.py",
+   "sha256": "246dc6c0d6614df54f4ed90ba872c8ddf599161c444538740072ad3f9add0115",
+   "velicina_bajt": 8740,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_trampolina_priprema.json",
+   "sha256": "dae08eb1086dfb36b329f4e6ff99f5b40b26d7dcb287e0999e4e5ec23173db4e",
+   "velicina_bajt": 1536,
+   "vrsta": "PLAN_NIJE_POSLANO"
+  },
+  {
+   "fajl": "plod_14_trampolina_priprema.py",
+   "sha256": "411f6d4f9249dac27eb1f6c5cb30335b4d251f2916c9ae3a733dbb09d55fbdc3",
+   "velicina_bajt": 4374,
+   "vrsta": "PLAN_NIJE_POSLANO"
+  },
+  {
+   "fajl": "plod_14_uzroci36.json",
+   "sha256": "62dfbf9afdcd1f6fd52282db1d84fd9ce58b3787616a5556f32a6f698c286cab",
+   "velicina_bajt": 1090,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_uzroci36.py",
+   "sha256": "ec671dd996a0f7c13e7233612b664ac20f5c3f64d1dce9021ec935155dadf593",
+   "velicina_bajt": 7656,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_vaga7575.json",
+   "sha256": "2a6adfff8f9f5c0201360923509488543673c119872a010b56cf97c0e15ab5f8",
+   "velicina_bajt": 4656,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_vaga7575.py",
+   "sha256": "6c85664ae242ea602836400e2075240d15d772092a5e135865c31c0342dba669",
+   "velicina_bajt": 7006,
+   "vrsta": "SKRIPTA"
+  },
+  {
+   "fajl": "plod_14_veza32.json",
+   "sha256": "66ea5443b083527a10999ffd1f8bf2b052343ee8bbec7db092568338782d4c0b",
+   "velicina_bajt": 1312,
+   "vrsta": "ZAPIS_LOKALNO"
+  },
+  {
+   "fajl": "plod_14_veza32.py",
+   "sha256": "8b3ec0d1a7ef3a904815ab2cf211651ec4f0a01b9006425a72f78ea9fb7f2ded",
+   "velicina_bajt": 3065,
+   "vrsta": "SKRIPTA"
+  }
+ ],
+ "mjerenja_sa_job_id": 0,
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "19523b8d4f244b524c0e154fca0ddebe5420214ed44d883fc35aca3efe5277b4",
+ "tacno": true,
+ "vrsta": "INDEKS_PRIPREMA_BEZ_BRISANJA"
+}
