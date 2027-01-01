@@ -1,0 +1,55 @@
+{
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "flesh": {
+  "cip_zivo": 96,
+  "grane": [
+   49,
+   47
+  ],
+  "grlo": [
+   [
+    56,
+    63
+   ],
+   [
+    65,
+    66
+   ],
+   [
+    78,
+    89
+   ],
+   [
+    79,
+    93
+   ]
+  ],
+  "prezivljavanje": 0.2489041271843561,
+  "suma_ukupno": 1.3789554167315992,
+  "vaga": [
+   48,
+   48
+  ]
+ },
+ "koza_postotak_bola": 81.76939318568047,
+ "master31_sha256": "a626952d73ada6d629b2ea126b28dca04ddb4ce85c8c071a5a3f387078e71dc3",
+ "nadogradnja": [
+  "READOUT prvo: koza bol veci od zivci bola",
+  "GRANE: razlika A B pratiti, vaga mora ostati jednaka",
+  "STABLO A: najveci skok veci, pratiti dubinu A",
+  "MASTER A slabija grana od B po sumi",
+  "GRLO se ne dira, korijeni se ne diraju",
+  "sljedeci par samo siguran 0 1, suma mora pasti"
+ ],
+ "plod": 14,
+ "qp": 1,
+ "sha256": "13f0eb8facdd11ac1078dc81e070fb4c42a9dfdcbbbae3014c99c2b300b483b5",
+ "zivci_postotak_bola": 18.23060681431953
+}
