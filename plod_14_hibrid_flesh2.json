@@ -1,0 +1,296 @@
+{
+ "greske": [],
+ "lijecenje": [
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 0,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 125,
+   "readout": 0.061767578125,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 0,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 127,
+   "readout": 0.0450439453125,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 0,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 83,
+   "readout": 0.03466796875,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 92,
+   "readout": 0.030517578125,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 0,
+   "grana": "B",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 8,
+   "readout": 0.0257568359375,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 1,
+   "grana": "B",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 43,
+   "readout": 0.0235595703125,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 1,
+   "grana": "B",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 27,
+   "readout": 0.02001953125,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 96,
+   "readout": 0.018798828125,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 104,
+   "readout": 0.018310546875,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 124,
+   "readout": 0.01806640625,
+   "siguran": true
+  },
+  {
+   "akcija": "ne diraj, grlo ili korijen ili most",
+   "bit": 0,
+   "grana": "A",
+   "grlo": true,
+   "korijen": false,
+   "kubit": 63,
+   "readout": 0.01708984375,
+   "siguran": false
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 90,
+   "readout": 0.0164794921875,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 76,
+   "readout": 0.01611328125,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 0,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 103,
+   "readout": 0.0157470703125,
+   "siguran": true
+  },
+  {
+   "akcija": "lijeci u paru 0+1",
+   "bit": 0,
+   "grana": "B",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 54,
+   "readout": 0.0157470703125,
+   "siguran": true
+  }
+ ],
+ "najslabije": [
+  [
+   "koza_readout",
+   {
+    "fali_do_100": 79.88,
+    "od_10": 2.01,
+    "postotak": 20.12
+   }
+  ],
+  [
+   "zivot_prezivljavanje",
+   {
+    "fali_do_100": 64.82,
+    "od_10": 3.52,
+    "postotak": 35.18
+   }
+  ],
+  [
+   "grana_A_zivot",
+   {
+    "fali_do_100": 44.44,
+    "od_10": 5.56,
+    "postotak": 55.56
+   }
+  ],
+  [
+   "grana_B_zivot",
+   {
+    "fali_do_100": 36.08,
+    "od_10": 6.39,
+    "postotak": 63.92
+   }
+  ]
+ ],
+ "natpis": [
+  "FULL ROOT QVANTUM 0101/1010",
+  "156 qubits ibm_kingston + ibm_fez BFS",
+  "seed 418 | vaga 78|0|78",
+  "Heron r2 | Python | Qiskit | SHA-256",
+  "qp = 1"
+ ],
+ "ocjena_ukupna": {
+  "fali_do_100": 22.11,
+  "od_10": 7.79,
+  "postotak": 77.89
+ },
+ "ocjene": {
+  "balans_grana": {
+   "fali_do_100": 20.0,
+   "od_10": 8.0,
+   "postotak": 80.0
+  },
+  "disanje": {
+   "fali_do_100": 0.0,
+   "od_10": 10.0,
+   "postotak": 100.0
+  },
+  "dokaz_sha256": {
+   "fali_do_100": 0.0,
+   "od_10": 10.0,
+   "postotak": 100.0
+  },
+  "grana_A_zivot": {
+   "fali_do_100": 44.44,
+   "od_10": 5.56,
+   "postotak": 55.56
+  },
+  "grana_B_zivot": {
+   "fali_do_100": 36.08,
+   "od_10": 6.39,
+   "postotak": 63.92
+  },
+  "grlo": {
+   "fali_do_100": 0.0,
+   "od_10": 10.0,
+   "postotak": 100.0
+  },
+  "koza_readout": {
+   "fali_do_100": 79.88,
+   "od_10": 2.01,
+   "postotak": 20.12
+  },
+  "mozak_korijeni": {
+   "fali_do_100": 0.0,
+   "od_10": 10.0,
+   "postotak": 100.0
+  },
+  "novcic_360": {
+   "fali_do_100": 0.0,
+   "od_10": 10.0,
+   "postotak": 100.0
+  },
+  "ogledalo_kljuc": {
+   "fali_do_100": 0.0,
+   "od_10": 10.0,
+   "postotak": 100.0
+  },
+  "zivci_cz": {
+   "fali_do_100": 20.12,
+   "od_10": 7.99,
+   "postotak": 79.88
+  },
+  "zivot_prezivljavanje": {
+   "fali_do_100": 64.82,
+   "od_10": 3.52,
+   "postotak": 35.18
+  }
+ },
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "cf657d893e12f081ce00093b0e9d3b32ea07aa35339c90e41691b792e4a7ccee",
+ "sha256_lanac": {
+  "hibrid_flesh_json": null,
+  "kalibracija_json": "f4b96fe1ef7aa03cb8ae877022f9451b0a295c355d54d225313dce83f4432a81",
+  "master41_json": "6b578d30d0fdb7f8e998e465aaf8e2b7880e5350983dbe85e0d8adedc7692c6a"
+ },
+ "sta_fali": [
+  "koza_readout fali 79.88 do 100",
+  "zivot_prezivljavanje fali 64.82 do 100",
+  "grana_A_zivot fali 44.44 do 100",
+  "grana_B_zivot fali 36.08 do 100",
+  "batch2 par38 par39 mjerenje",
+  "master42 poslije batcha",
+  "indeks 23 samo izmjereni",
+  "USB ili drugi disk",
+  "RU dolazak",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "sve_posteno": true,
+ "uzroci": {
+  "A_zivot": 0.5555508088886921,
+  "B_zivot": 0.6392286185930558,
+  "disanje_dubina": 78,
+  "glavni_uzrok_bola": "koza readout",
+  "grana_slabija": "A",
+  "koza_bol": 79.8791335588003,
+  "zakljucak": "lijeciti readout parove, grlo i korijene ne dirati",
+  "zivci_bol": 20.120866441199706
+ }
+}
