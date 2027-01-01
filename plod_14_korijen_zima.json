@@ -1,0 +1,1462 @@
+{
+ "deblo_top15": [
+  {
+   "generacija": 0,
+   "kubit": 28,
+   "plodova_nosi": 78,
+   "porodica": 28,
+   "pritisak_nosi": 1.0671213022584125,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 0,
+   "kubit": 128,
+   "plodova_nosi": 77,
+   "porodica": 128,
+   "pritisak_nosi": 2.168861598502607,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 1,
+   "kubit": 127,
+   "plodova_nosi": 49,
+   "porodica": 128,
+   "pritisak_nosi": 1.3453740397999845,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 1,
+   "kubit": 29,
+   "plodova_nosi": 40,
+   "porodica": 28,
+   "pritisak_nosi": 0.5575717299894659,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 1,
+   "kubit": 27,
+   "plodova_nosi": 37,
+   "porodica": 28,
+   "pritisak_nosi": 0.49943718383576374,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 126,
+   "plodova_nosi": 30,
+   "porodica": 128,
+   "pritisak_nosi": 0.9202199633836823,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 26,
+   "plodova_nosi": 30,
+   "porodica": 28,
+   "pritisak_nosi": 0.3784201433166894,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 125,
+   "plodova_nosi": 29,
+   "porodica": 128,
+   "pritisak_nosi": 0.9091232294737686,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 3,
+   "kubit": 25,
+   "plodova_nosi": 29,
+   "porodica": 28,
+   "pritisak_nosi": 0.36309327087440035,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 1,
+   "kubit": 129,
+   "plodova_nosi": 27,
+   "porodica": 128,
+   "pritisak_nosi": 0.8169139034110015,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 118,
+   "plodova_nosi": 25,
+   "porodica": 128,
+   "pritisak_nosi": 0.7627055219756979,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 109,
+   "plodova_nosi": 24,
+   "porodica": 128,
+   "pritisak_nosi": 0.7543547720483557,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 38,
+   "plodova_nosi": 21,
+   "porodica": 28,
+   "pritisak_nosi": 0.2643321955551364,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 49,
+   "plodova_nosi": 20,
+   "porodica": 28,
+   "pritisak_nosi": 0.25064820014914035,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 137,
+   "plodova_nosi": 18,
+   "porodica": 128,
+   "pritisak_nosi": 0.37771778811597717,
+   "stanje": "zdrav"
+  }
+ ],
+ "dubina_potrebna": 7,
+ "dubina_stabla": 17,
+ "grane_top10": [
+  {
+   "grana": [
+    128,
+    127
+   ],
+   "plodova_nosi": 49,
+   "pritisak_nosi": 1.3453740397999845
+  },
+  {
+   "grana": [
+    28,
+    29
+   ],
+   "plodova_nosi": 40,
+   "pritisak_nosi": 0.5575717299894659
+  },
+  {
+   "grana": [
+    28,
+    27
+   ],
+   "plodova_nosi": 37,
+   "pritisak_nosi": 0.49943718383576374
+  },
+  {
+   "grana": [
+    27,
+    26
+   ],
+   "plodova_nosi": 30,
+   "pritisak_nosi": 0.3784201433166894
+  },
+  {
+   "grana": [
+    127,
+    126
+   ],
+   "plodova_nosi": 30,
+   "pritisak_nosi": 0.9202199633836823
+  },
+  {
+   "grana": [
+    26,
+    25
+   ],
+   "plodova_nosi": 29,
+   "pritisak_nosi": 0.36309327087440035
+  },
+  {
+   "grana": [
+    126,
+    125
+   ],
+   "plodova_nosi": 29,
+   "pritisak_nosi": 0.9091232294737686
+  },
+  {
+   "grana": [
+    128,
+    129
+   ],
+   "plodova_nosi": 27,
+   "pritisak_nosi": 0.8169139034110015
+  },
+  {
+   "grana": [
+    129,
+    118
+   ],
+   "plodova_nosi": 25,
+   "pritisak_nosi": 0.7627055219756979
+  },
+  {
+   "grana": [
+    118,
+    109
+   ],
+   "plodova_nosi": 24,
+   "pritisak_nosi": 0.7543547720483557
+  }
+ ],
+ "greske": [],
+ "opterecenje": [
+  {
+   "generacija": 10,
+   "kubit": 0,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.015018717295600476,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 1,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.02483096592290908,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 2,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.040611844401375635,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 3,
+   "plodova_nosi": 7,
+   "porodica": 28,
+   "pritisak_nosi": 0.0898929236715839,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 4,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.03209947163786425,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 5,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.02112009625519233,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 6,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.009593688994501054,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 7,
+   "plodova_nosi": 5,
+   "porodica": 28,
+   "pritisak_nosi": 0.08568075881781173,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 8,
+   "plodova_nosi": 4,
+   "porodica": 28,
+   "pritisak_nosi": 0.06847804499946754,
+   "stanje": "bolestan"
+  },
+  {
+   "generacija": 5,
+   "kubit": 9,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.03821160078283775,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 10,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.026792949397388716,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 11,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.019178843842846877,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 12,
+   "kubit": 12,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.031449971957763306,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 11,
+   "kubit": 13,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.03781405285435338,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 14,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.06178129720383098,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 15,
+   "plodova_nosi": 4,
+   "porodica": 28,
+   "pritisak_nosi": 0.06945231980871125,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 16,
+   "plodova_nosi": 8,
+   "porodica": 28,
+   "pritisak_nosi": 0.10730014372284892,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 17,
+   "plodova_nosi": 6,
+   "porodica": 28,
+   "pritisak_nosi": 0.09676918693801181,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 18,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.020874311651920052,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 19,
+   "plodova_nosi": 5,
+   "porodica": 28,
+   "pritisak_nosi": 0.08390454422748819,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 20,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.01044417097006095,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 21,
+   "plodova_nosi": 5,
+   "porodica": 28,
+   "pritisak_nosi": 0.050016950772287405,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 22,
+   "plodova_nosi": 6,
+   "porodica": 28,
+   "pritisak_nosi": 0.06408837104057086,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 23,
+   "plodova_nosi": 15,
+   "porodica": 28,
+   "pritisak_nosi": 0.18169818577387267,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 24,
+   "plodova_nosi": 16,
+   "porodica": 28,
+   "pritisak_nosi": 0.19884906589698395,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 25,
+   "plodova_nosi": 29,
+   "porodica": 28,
+   "pritisak_nosi": 0.36309327087440035,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 26,
+   "plodova_nosi": 30,
+   "porodica": 28,
+   "pritisak_nosi": 0.3784201433166894,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 1,
+   "kubit": 27,
+   "plodova_nosi": 37,
+   "porodica": 28,
+   "pritisak_nosi": 0.49943718383576374,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 0,
+   "kubit": 28,
+   "plodova_nosi": 78,
+   "porodica": 28,
+   "pritisak_nosi": 1.0671213022584125,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 1,
+   "kubit": 29,
+   "plodova_nosi": 40,
+   "porodica": 28,
+   "pritisak_nosi": 0.5575717299894659,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 30,
+   "plodova_nosi": 18,
+   "porodica": 28,
+   "pritisak_nosi": 0.28229457375967026,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 31,
+   "plodova_nosi": 17,
+   "porodica": 28,
+   "pritisak_nosi": 0.27460732124323556,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 32,
+   "plodova_nosi": 15,
+   "porodica": 28,
+   "pritisak_nosi": 0.232492276867684,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 33,
+   "plodova_nosi": 14,
+   "porodica": 28,
+   "pritisak_nosi": 0.20837772695883294,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 34,
+   "plodova_nosi": 7,
+   "porodica": 28,
+   "pritisak_nosi": 0.12121123651680972,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 35,
+   "plodova_nosi": 6,
+   "porodica": 28,
+   "pritisak_nosi": 0.1048520385875423,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 36,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.030860965889056804,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 37,
+   "plodova_nosi": 12,
+   "porodica": 28,
+   "pritisak_nosi": 0.1545254390802257,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 38,
+   "plodova_nosi": 21,
+   "porodica": 28,
+   "pritisak_nosi": 0.2643321955551364,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 39,
+   "plodova_nosi": 6,
+   "porodica": 28,
+   "pritisak_nosi": 0.07674040124112919,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 40,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.005757020031414289,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 41,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.017697733750506567,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 42,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.008298453875860895,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 43,
+   "plodova_nosi": 8,
+   "porodica": 28,
+   "pritisak_nosi": 0.1161793018378158,
+   "stanje": "bolestan"
+  },
+  {
+   "generacija": 6,
+   "kubit": 44,
+   "plodova_nosi": 9,
+   "porodica": 28,
+   "pritisak_nosi": 0.12378548695852068,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 45,
+   "plodova_nosi": 11,
+   "porodica": 28,
+   "pritisak_nosi": 0.14115560160360013,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 46,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.006360004068127409,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 47,
+   "plodova_nosi": 9,
+   "porodica": 28,
+   "pritisak_nosi": 0.10084471549918883,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 48,
+   "plodova_nosi": 10,
+   "porodica": 28,
+   "pritisak_nosi": 0.10711095857197571,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 49,
+   "plodova_nosi": 20,
+   "porodica": 28,
+   "pritisak_nosi": 0.25064820014914035,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 50,
+   "plodova_nosi": 9,
+   "porodica": 28,
+   "pritisak_nosi": 0.13280917449468105,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 51,
+   "plodova_nosi": 8,
+   "porodica": 28,
+   "pritisak_nosi": 0.126175492671352,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 52,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.015156995359139433,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 53,
+   "plodova_nosi": 5,
+   "porodica": 28,
+   "pritisak_nosi": 0.059613809940977924,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 54,
+   "plodova_nosi": 4,
+   "porodica": 28,
+   "pritisak_nosi": 0.05038691709897933,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 55,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.03256946207905642,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 56,
+   "plodova_nosi": 6,
+   "porodica": 28,
+   "pritisak_nosi": 0.07762034306239361,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 57,
+   "plodova_nosi": 8,
+   "porodica": 28,
+   "pritisak_nosi": 0.08410360023165593,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 58,
+   "plodova_nosi": 6,
+   "porodica": 28,
+   "pritisak_nosi": 0.09697586980494276,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 59,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.01992488057767572,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 12,
+   "kubit": 60,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.010030322866603728,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 11,
+   "kubit": 61,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.023396538027833716,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 62,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.03404355217193809,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 63,
+   "plodova_nosi": 5,
+   "porodica": 28,
+   "pritisak_nosi": 0.06533964911394051,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 64,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.008611347438638853,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 65,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.039588913003876666,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 66,
+   "plodova_nosi": 4,
+   "porodica": 28,
+   "pritisak_nosi": 0.04756518165979742,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 67,
+   "plodova_nosi": 7,
+   "porodica": 28,
+   "pritisak_nosi": 0.07550199041093988,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 68,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.01725148546528192,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 69,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.009656628946058704,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 70,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.014162117269338123,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 71,
+   "plodova_nosi": 5,
+   "porodica": 28,
+   "pritisak_nosi": 0.08256400852978986,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 72,
+   "plodova_nosi": 3,
+   "porodica": 28,
+   "pritisak_nosi": 0.05872610085261375,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 9,
+   "kubit": 73,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.021002371217692828,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 74,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.0074902526042559675,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 11,
+   "kubit": 75,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.014194481348934154,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 12,
+   "kubit": 76,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.01956143016904527,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 77,
+   "plodova_nosi": 2,
+   "porodica": 28,
+   "pritisak_nosi": 0.02455848080435155,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 78,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.012684976420738917,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 79,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.008613423641091897,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 12,
+   "kubit": 80,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.012172573095773354,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 11,
+   "kubit": 81,
+   "plodova_nosi": 3,
+   "porodica": 128,
+   "pritisak_nosi": 0.048050859667116294,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 82,
+   "plodova_nosi": 4,
+   "porodica": 128,
+   "pritisak_nosi": 0.06258194184922442,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 83,
+   "plodova_nosi": 6,
+   "porodica": 128,
+   "pritisak_nosi": 0.10948857903253267,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 10,
+   "kubit": 84,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.009917979146899306,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 11,
+   "kubit": 85,
+   "plodova_nosi": 1,
+   "porodica": 28,
+   "pritisak_nosi": 0.017508712323711803,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 86,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.02582271504162348,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 87,
+   "plodova_nosi": 5,
+   "porodica": 128,
+   "pritisak_nosi": 0.09311410761692505,
+   "stanje": "bolestan"
+  },
+  {
+   "generacija": 8,
+   "kubit": 88,
+   "plodova_nosi": 3,
+   "porodica": 128,
+   "pritisak_nosi": 0.025914161427284324,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 89,
+   "plodova_nosi": 2,
+   "porodica": 128,
+   "pritisak_nosi": 0.02056235624664357,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 90,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.018054257919591046,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 91,
+   "plodova_nosi": 11,
+   "porodica": 128,
+   "pritisak_nosi": 0.3516938459398807,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 92,
+   "plodova_nosi": 9,
+   "porodica": 128,
+   "pritisak_nosi": 0.32630125529407294,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 9,
+   "kubit": 93,
+   "plodova_nosi": 8,
+   "porodica": 128,
+   "pritisak_nosi": 0.29315198870638515,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 94,
+   "plodova_nosi": 6,
+   "porodica": 128,
+   "pritisak_nosi": 0.27215637173830765,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 11,
+   "kubit": 95,
+   "plodova_nosi": 5,
+   "porodica": 128,
+   "pritisak_nosi": 0.25795356232484207,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 96,
+   "plodova_nosi": 7,
+   "porodica": 128,
+   "pritisak_nosi": 0.12970363955507153,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 97,
+   "plodova_nosi": 6,
+   "porodica": 128,
+   "pritisak_nosi": 0.10245767962903823,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 98,
+   "plodova_nosi": 12,
+   "porodica": 128,
+   "pritisak_nosi": 0.3592989786867541,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 12,
+   "kubit": 99,
+   "plodova_nosi": 4,
+   "porodica": 128,
+   "pritisak_nosi": 0.25032576632305237,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 10,
+   "kubit": 100,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.030513401652545152,
+   "stanje": "bolestan"
+  },
+  {
+   "generacija": 9,
+   "kubit": 101,
+   "plodova_nosi": 2,
+   "porodica": 128,
+   "pritisak_nosi": 0.04882473239342147,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 102,
+   "plodova_nosi": 3,
+   "porodica": 128,
+   "pritisak_nosi": 0.09439470860110781,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 7,
+   "kubit": 103,
+   "plodova_nosi": 11,
+   "porodica": 128,
+   "pritisak_nosi": 0.2460459109848262,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 104,
+   "plodova_nosi": 12,
+   "porodica": 128,
+   "pritisak_nosi": 0.266473626155244,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 105,
+   "plodova_nosi": 14,
+   "porodica": 128,
+   "pritisak_nosi": 0.3010612633197711,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 106,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.020232421644295312,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 107,
+   "plodova_nosi": 7,
+   "porodica": 128,
+   "pritisak_nosi": 0.12175552907892753,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 108,
+   "plodova_nosi": 8,
+   "porodica": 128,
+   "pritisak_nosi": 0.12958049113344028,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 109,
+   "plodova_nosi": 24,
+   "porodica": 128,
+   "pritisak_nosi": 0.7543547720483557,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 110,
+   "plodova_nosi": 15,
+   "porodica": 128,
+   "pritisak_nosi": 0.6178124800819524,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 111,
+   "plodova_nosi": 14,
+   "porodica": 128,
+   "pritisak_nosi": 0.6050549122124002,
+   "stanje": "bolestan"
+  },
+  {
+   "generacija": 6,
+   "kubit": 112,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.1594798732798373,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 15,
+   "kubit": 113,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.16002826862443895,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 14,
+   "kubit": 114,
+   "plodova_nosi": 2,
+   "porodica": 128,
+   "pritisak_nosi": 0.18806814511948156,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 13,
+   "kubit": 115,
+   "plodova_nosi": 3,
+   "porodica": 128,
+   "pritisak_nosi": 0.2102302794166368,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 116,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.07661539578650416,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 4,
+   "kubit": 117,
+   "plodova_nosi": 15,
+   "porodica": 128,
+   "pritisak_nosi": 0.30733720966368805,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 118,
+   "plodova_nosi": 25,
+   "porodica": 128,
+   "pritisak_nosi": 0.7627055219756979,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 16,
+   "kubit": 119,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.03319907142275025,
+   "stanje": "bolestan"
+  },
+  {
+   "generacija": 8,
+   "kubit": 120,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.06371721256838853,
+   "stanje": "bolestan"
+  },
+  {
+   "generacija": 7,
+   "kubit": 121,
+   "plodova_nosi": 3,
+   "porodica": 128,
+   "pritisak_nosi": 0.3990901532627423,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 6,
+   "kubit": 122,
+   "plodova_nosi": 4,
+   "porodica": 128,
+   "pritisak_nosi": 0.41826237926355714,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 123,
+   "plodova_nosi": 12,
+   "porodica": 128,
+   "pritisak_nosi": 0.5113469875713434,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 124,
+   "plodova_nosi": 13,
+   "porodica": 128,
+   "pritisak_nosi": 0.5328053259412282,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 125,
+   "plodova_nosi": 29,
+   "porodica": 128,
+   "pritisak_nosi": 0.9091232294737686,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 2,
+   "kubit": 126,
+   "plodova_nosi": 30,
+   "porodica": 128,
+   "pritisak_nosi": 0.9202199633836823,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 1,
+   "kubit": 127,
+   "plodova_nosi": 49,
+   "porodica": 128,
+   "pritisak_nosi": 1.3453740397999845,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 0,
+   "kubit": 128,
+   "plodova_nosi": 77,
+   "porodica": 128,
+   "pritisak_nosi": 2.168861598502607,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 1,
+   "kubit": 129,
+   "plodova_nosi": 27,
+   "porodica": 128,
+   "pritisak_nosi": 0.8169139034110015,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 130,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.03858094315240783,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 17,
+   "kubit": 131,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.10693518829580477,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 16,
+   "kubit": 132,
+   "plodova_nosi": 2,
+   "porodica": 128,
+   "pritisak_nosi": 0.1254026409486016,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 15,
+   "kubit": 133,
+   "plodova_nosi": 4,
+   "porodica": 128,
+   "pritisak_nosi": 0.19184866292183417,
+   "stanje": "bolestan"
+  },
+  {
+   "generacija": 14,
+   "kubit": 134,
+   "plodova_nosi": 5,
+   "porodica": 128,
+   "pritisak_nosi": 0.19753356265633323,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 13,
+   "kubit": 135,
+   "plodova_nosi": 6,
+   "porodica": 128,
+   "pritisak_nosi": 0.21248679677599003,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 136,
+   "plodova_nosi": 7,
+   "porodica": 128,
+   "pritisak_nosi": 0.0835444154842492,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 2,
+   "kubit": 137,
+   "plodova_nosi": 18,
+   "porodica": 128,
+   "pritisak_nosi": 0.37771778811597717,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 138,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.03635339702421736,
+   "stanje": "otrov"
+  },
+  {
+   "generacija": 12,
+   "kubit": 139,
+   "plodova_nosi": 7,
+   "porodica": 128,
+   "pritisak_nosi": 0.23104634166322024,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 140,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.010475634642311174,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 141,
+   "plodova_nosi": 2,
+   "porodica": 128,
+   "pritisak_nosi": 0.017764049812359392,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 142,
+   "plodova_nosi": 3,
+   "porodica": 128,
+   "pritisak_nosi": 0.03701049242040548,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 143,
+   "plodova_nosi": 6,
+   "porodica": 128,
+   "pritisak_nosi": 0.07411597220967832,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 144,
+   "plodova_nosi": 2,
+   "porodica": 128,
+   "pritisak_nosi": 0.02386357957744109,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 145,
+   "plodova_nosi": 1,
+   "porodica": 128,
+   "pritisak_nosi": 0.01574883288192161,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 3,
+   "kubit": 147,
+   "plodova_nosi": 17,
+   "porodica": 128,
+   "pritisak_nosi": 0.36830878068188344,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 4,
+   "kubit": 148,
+   "plodova_nosi": 16,
+   "porodica": 128,
+   "pritisak_nosi": 0.35937299573401127,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 5,
+   "kubit": 149,
+   "plodova_nosi": 15,
+   "porodica": 128,
+   "pritisak_nosi": 0.35101847499458566,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 6,
+   "kubit": 150,
+   "plodova_nosi": 14,
+   "porodica": 128,
+   "pritisak_nosi": 0.3420315612582846,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 7,
+   "kubit": 151,
+   "plodova_nosi": 13,
+   "porodica": 128,
+   "pritisak_nosi": 0.33173879054618083,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 8,
+   "kubit": 152,
+   "plodova_nosi": 11,
+   "porodica": 128,
+   "pritisak_nosi": 0.28513927178582943,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 9,
+   "kubit": 153,
+   "plodova_nosi": 10,
+   "porodica": 128,
+   "pritisak_nosi": 0.27778947458319475,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 10,
+   "kubit": 154,
+   "plodova_nosi": 9,
+   "porodica": 128,
+   "pritisak_nosi": 0.2531752720211859,
+   "stanje": "zdrav"
+  },
+  {
+   "generacija": 11,
+   "kubit": 155,
+   "plodova_nosi": 8,
+   "porodica": 128,
+   "pritisak_nosi": 0.2480423774935288,
+   "stanje": "zdrav"
+  }
+ ],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "b6b34f873b410d37f695358133e4cb184413b1f7788508eda7497ae8ec13310e",
+ "sha256_lanac": {
+  "master47_svih156_json": "360c08fea00c59647093552c44f442f3de0ee475874c0db8f133748e9c1eedef"
+ },
+ "sirina_max": 24,
+ "siroce": [
+  146
+ ]
+}

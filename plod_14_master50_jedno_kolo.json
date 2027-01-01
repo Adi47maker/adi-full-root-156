@@ -1,0 +1,1426 @@
+{
+ "analiza_counts": null,
+ "cz_ocekivano": 153,
+ "cz_stablo": 153,
+ "datoteke_sha256": {
+  "izvjestaj_418/plod_14_master50.qasm": "ff51d02181cf36f1f6d413328af28bff50704f7fdd0d449c0300a16576cab2d2",
+  "izvjestaj_418/plod_14_master50_cvorovi.csv": "31cd470c5bcc3092f779f43446e097f7ab362d8118a14b3b9e50478940c5af37",
+  "plod_14_master50_mapa.png": "3bd5a08b2c91d978a14c6b7d95c9d5dd9a2311576402a4b0d8e329acd0df652f"
+ },
+ "deblo": [
+  25,
+  26,
+  27,
+  28,
+  29,
+  38,
+  49,
+  109,
+  118,
+  125,
+  126,
+  127,
+  128,
+  129
+ ],
+ "dubina": 152,
+ "glas": {
+  "cz": "bum",
+  "debelo": "skrip",
+  "grlo": "glu-glu",
+  "hrana": "sus",
+  "korijen": "mmm",
+  "list_xy4": "sss",
+  "mjerenje": "tras",
+  "otkucaj": "tik-tak",
+  "siroce": "tisina"
+ },
+ "greske": [],
+ "grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "hamming": 78,
+ "hrana": [
+  {
+   "bolest": 0.214884,
+   "kubit": 0,
+   "kut_hrane": 0.01596134474527622,
+   "udio_hrane": 0.00508065382920912
+  },
+  {
+   "bolest": 0.134133,
+   "kubit": 1,
+   "kut_hrane": -0.007803111053030814,
+   "udio_hrane": 0.0024838073911697175
+  },
+  {
+   "bolest": 0.231051,
+   "kubit": 2,
+   "kut_hrane": 0.016994525522375976,
+   "udio_hrane": 0.005409525484775023
+  },
+  {
+   "bolest": 0.241396,
+   "kubit": 3,
+   "kut_hrane": -0.014955791264455067,
+   "udio_hrane": 0.004760576215177223
+  },
+  {
+   "bolest": 0.142753,
+   "kubit": 4,
+   "kut_hrane": 0.010975689865543948,
+   "udio_hrane": 0.003493670591889879
+  },
+  {
+   "bolest": 0.147002,
+   "kubit": 5,
+   "kut_hrane": -0.00927029153025129,
+   "udio_hrane": 0.002950825441884847
+  },
+  {
+   "bolest": 0.130117,
+   "kubit": 6,
+   "kut_hrane": 0.009484421939785857,
+   "udio_hrane": 0.0030189852681722835
+  },
+  {
+   "bolest": 0.217804,
+   "kubit": 7,
+   "kut_hrane": -0.01468958806423859,
+   "udio_hrane": 0.0046758411048145555
+  },
+  {
+   "bolest": 0.931449,
+   "kubit": 8,
+   "kut_hrane": 0.051138321591642825,
+   "udio_hrane": 0.016277833325465913
+  },
+  {
+   "bolest": 0.15508,
+   "kubit": 9,
+   "kut_hrane": -0.009248304802397272,
+   "udio_hrane": 0.0029438268490440803
+  },
+  {
+   "bolest": 0.098724,
+   "kubit": 10,
+   "kut_hrane": 0.007318285149605046,
+   "udio_hrane": 0.002329482513031308
+  },
+  {
+   "bolest": 0.284562,
+   "kubit": 11,
+   "kut_hrane": -0.017274788943183572,
+   "udio_hrane": 0.005498736102353768
+  },
+  {
+   "bolest": 1.467698,
+   "kubit": 12,
+   "kut_hrane": 0.06789129530177161,
+   "udio_hrane": 0.021610470480377047
+  },
+  {
+   "bolest": 0.088665,
+   "kubit": 13,
+   "kut_hrane": -0.004858086113337479,
+   "udio_hrane": 0.001546376837807507
+  },
+  {
+   "bolest": 0.351367,
+   "kubit": 14,
+   "kut_hrane": 0.028333043995941058,
+   "udio_hrane": 0.009018688009588332
+  },
+  {
+   "bolest": 0.102345,
+   "kubit": 15,
+   "kut_hrane": -0.005929335919963481,
+   "udio_hrane": 0.0018873662418290376
+  },
+  {
+   "bolest": 0.252808,
+   "kubit": 16,
+   "kut_hrane": 0.01907724953620495,
+   "udio_hrane": 0.006072477128569171
+  },
+  {
+   "bolest": 0.137129,
+   "kubit": 17,
+   "kut_hrane": 0.011030153187308283,
+   "udio_hrane": 0.0035110068056418754
+  },
+  {
+   "bolest": 0.30701,
+   "kubit": 18,
+   "kut_hrane": 0.023866728711515912,
+   "udio_hrane": 0.00759701569974204
+  },
+  {
+   "bolest": 0.201895,
+   "kubit": 19,
+   "kut_hrane": 0.015195082008070309,
+   "udio_hrane": 0.004836744824542226
+  },
+  {
+   "bolest": 0.152049,
+   "kubit": 20,
+   "kut_hrane": 0.010525597217850183,
+   "udio_hrane": 0.0033504016524303157
+  },
+  {
+   "bolest": 0.10726,
+   "kubit": 21,
+   "kut_hrane": -0.006763842057499127,
+   "udio_hrane": 0.0021529977954876838
+  },
+  {
+   "bolest": 0.20236,
+   "kubit": 22,
+   "kut_hrane": 0.014800428083866831,
+   "udio_hrane": 0.00471112257884703
+  },
+  {
+   "bolest": 0.134835,
+   "kubit": 23,
+   "kut_hrane": -0.008203756944026077,
+   "udio_hrane": 0.0026113369391324234
+  },
+  {
+   "bolest": 0.236206,
+   "kubit": 24,
+   "kut_hrane": 0.01854723102504413,
+   "udio_hrane": 0.005903766996606268
+  },
+  {
+   "bolest": 0.114888,
+   "kubit": 25,
+   "kut_hrane": -0.007597620879441313,
+   "udio_hrane": 0.0024183978374025562
+  },
+  {
+   "bolest": 0.212473,
+   "kubit": 26,
+   "kut_hrane": 0.016256514746102457,
+   "udio_hrane": 0.005174609358576988
+  },
+  {
+   "bolest": 0.342576,
+   "kubit": 27,
+   "kut_hrane": -0.022826926306551403,
+   "udio_hrane": 0.007266036314564155
+  },
+  {
+   "bolest": 0.140186,
+   "kubit": 28,
+   "kut_hrane": 0.010086285809807905,
+   "udio_hrane": 0.0032105644881371374
+  },
+  {
+   "bolest": 0.132033,
+   "kubit": 29,
+   "kut_hrane": -0.00868777468526875,
+   "udio_hrane": 0.002765404571258314
+  },
+  {
+   "bolest": 0.108,
+   "kubit": 30,
+   "kut_hrane": 0.007450968558085541,
+   "udio_hrane": 0.0023717169536832117
+  },
+  {
+   "bolest": 0.30335,
+   "kubit": 31,
+   "kut_hrane": -0.019411799943295144,
+   "udio_hrane": 0.006178967830572792
+  },
+  {
+   "bolest": 0.348567,
+   "kubit": 32,
+   "kut_hrane": 0.02844811608604708,
+   "udio_hrane": 0.009055316593492912
+  },
+  {
+   "bolest": 0.134778,
+   "kubit": 33,
+   "kut_hrane": -0.008295978162119102,
+   "udio_hrane": 0.002640691864567344
+  },
+  {
+   "bolest": 0.23012,
+   "kubit": 34,
+   "kut_hrane": 0.017603997959330174,
+   "udio_hrane": 0.0056035265868140715
+  },
+  {
+   "bolest": 0.299807,
+   "kubit": 35,
+   "kut_hrane": -0.019091770717806683,
+   "udio_hrane": 0.006077099364232073
+  },
+  {
+   "bolest": 0.174357,
+   "kubit": 36,
+   "kut_hrane": 0.01352273396507833,
+   "udio_hrane": 0.004304419909317764
+  },
+  {
+   "bolest": 0.169099,
+   "kubit": 37,
+   "kut_hrane": 0.013673485678267228,
+   "udio_hrane": 0.004352405669984933
+  },
+  {
+   "bolest": 0.17163,
+   "kubit": 38,
+   "kut_hrane": 0.01402507609173145,
+   "udio_hrane": 0.004464320374478041
+  },
+  {
+   "bolest": 0.24817,
+   "kubit": 39,
+   "kut_hrane": 0.01870021058205204,
+   "udio_hrane": 0.0059524619019859035
+  },
+  {
+   "bolest": 0.07405,
+   "kubit": 40,
+   "kut_hrane": 0.005409088199910905,
+   "udio_hrane": 0.0017217662492717254
+  },
+  {
+   "bolest": 0.146873,
+   "kubit": 41,
+   "kut_hrane": -0.009602423836784484,
+   "udio_hrane": 0.0030565464385753876
+  },
+  {
+   "bolest": 0.098243,
+   "kubit": 42,
+   "kut_hrane": 0.007972553666194605,
+   "udio_hrane": 0.002537742650080568
+  },
+  {
+   "bolest": 0.920403,
+   "kubit": 43,
+   "kut_hrane": -0.04074776587436848,
+   "udio_hrane": 0.01297041671771398
+  },
+  {
+   "bolest": 0.100476,
+   "kubit": 44,
+   "kut_hrane": 0.007322329867517847,
+   "udio_hrane": 0.002330769986729777
+  },
+  {
+   "bolest": 0.133905,
+   "kubit": 45,
+   "kut_hrane": -0.008753940843718696,
+   "udio_hrane": 0.0027864659136237345
+  },
+  {
+   "bolest": 0.087404,
+   "kubit": 46,
+   "kut_hrane": 0.006049927115824805,
+   "udio_hrane": 0.0019257516116584225
+  },
+  {
+   "bolest": 0.235771,
+   "kubit": 47,
+   "kut_hrane": -0.01450633299149488,
+   "udio_hrane": 0.004617509203466903
+  },
+  {
+   "bolest": 0.082194,
+   "kubit": 48,
+   "kut_hrane": 0.005932178114363254,
+   "udio_hrane": 0.0018882709404049413
+  },
+  {
+   "bolest": 0.14146,
+   "kubit": 49,
+   "kut_hrane": -0.00858652490840016,
+   "udio_hrane": 0.002733175766307139
+  },
+  {
+   "bolest": 0.091972,
+   "kubit": 50,
+   "kut_hrane": 0.006336770270627251,
+   "udio_hrane": 0.0020170566236161888
+  },
+  {
+   "bolest": 0.197189,
+   "kubit": 51,
+   "kut_hrane": -0.011788168911712568,
+   "udio_hrane": 0.003752290704602527
+  },
+  {
+   "bolest": 0.219929,
+   "kubit": 52,
+   "kut_hrane": 0.01617519392306597,
+   "udio_hrane": 0.005148724136651871
+  },
+  {
+   "bolest": 0.126449,
+   "kubit": 53,
+   "kut_hrane": -0.0072878976881949045,
+   "udio_hrane": 0.0023198098836484313
+  },
+  {
+   "bolest": 0.25691,
+   "kubit": 54,
+   "kut_hrane": 0.019590777654736182,
+   "udio_hrane": 0.006235938205531024
+  },
+  {
+   "bolest": 0.177105,
+   "kubit": 55,
+   "kut_hrane": -0.010436501044863218,
+   "udio_hrane": 0.0033220414597474237
+  },
+  {
+   "bolest": 0.16248,
+   "kubit": 56,
+   "kut_hrane": 0.012488498358348922,
+   "udio_hrane": 0.003975212491052502
+  },
+  {
+   "bolest": 0.120196,
+   "kubit": 57,
+   "kut_hrane": 0.008428990786776567,
+   "udio_hrane": 0.002683031097983069
+  },
+  {
+   "bolest": 0.204543,
+   "kubit": 58,
+   "kut_hrane": 0.015186028277547954,
+   "udio_hrane": 0.004833862932610116
+  },
+  {
+   "bolest": 0.075004,
+   "kubit": 59,
+   "kut_hrane": 0.005388858535549106,
+   "udio_hrane": 0.0017153269471111847
+  },
+  {
+   "bolest": 0.138145,
+   "kubit": 60,
+   "kut_hrane": -0.00800474983782908,
+   "udio_hrane": 0.002547991009809092
+  },
+  {
+   "bolest": 0.167842,
+   "kubit": 61,
+   "kut_hrane": 0.013655083524506942,
+   "udio_hrane": 0.00434654808251596
+  },
+  {
+   "bolest": 0.14126,
+   "kubit": 62,
+   "kut_hrane": -0.00852015868415569,
+   "udio_hrane": 0.0027120507410214336
+  },
+  {
+   "bolest": 0.312297,
+   "kubit": 63,
+   "kut_hrane": 0.02604161697694829,
+   "udio_hrane": 0.008289304135974281
+  },
+  {
+   "bolest": 0.116021,
+   "kubit": 64,
+   "kut_hrane": -0.0067387405381514765,
+   "udio_hrane": 0.002145007733721093
+  },
+  {
+   "bolest": 0.213171,
+   "kubit": 65,
+   "kut_hrane": 0.015951271688592516,
+   "udio_hrane": 0.005077447475682606
+  },
+  {
+   "bolest": 0.10967,
+   "kubit": 66,
+   "kut_hrane": 0.007742753647479912,
+   "udio_hrane": 0.002464595032278461
+  },
+  {
+   "bolest": 0.144085,
+   "kubit": 67,
+   "kut_hrane": -0.00857198128916997,
+   "udio_hrane": 0.0027285463885252767
+  },
+  {
+   "bolest": 0.100973,
+   "kubit": 68,
+   "kut_hrane": 0.007314726043608167,
+   "udio_hrane": 0.002328349614406525
+  },
+  {
+   "bolest": 0.130136,
+   "kubit": 69,
+   "kut_hrane": -0.007652291580322065,
+   "udio_hrane": 0.002435800061977496
+  },
+  {
+   "bolest": 0.201436,
+   "kubit": 70,
+   "kut_hrane": 0.014884376615845036,
+   "udio_hrane": 0.004737844226506309
+  },
+  {
+   "bolest": 0.126055,
+   "kubit": 71,
+   "kut_hrane": -0.007639788083577345,
+   "udio_hrane": 0.002431820075351785
+  },
+  {
+   "bolest": 1.556681,
+   "kubit": 72,
+   "kut_hrane": 0.08437095999173708,
+   "udio_hrane": 0.026856110672186986
+  },
+  {
+   "bolest": 0.193105,
+   "kubit": 73,
+   "kut_hrane": -0.011304135927844522,
+   "udio_hrane": 0.003598218220598289
+  },
+  {
+   "bolest": 0.103589,
+   "kubit": 74,
+   "kut_hrane": 0.007231121359012746,
+   "udio_hrane": 0.002301737416768525
+  },
+  {
+   "bolest": 0.20359,
+   "kubit": 75,
+   "kut_hrane": -0.011979352808527539,
+   "udio_hrane": 0.003813146429037874
+  },
+  {
+   "bolest": 0.276181,
+   "kubit": 76,
+   "kut_hrane": -0.017504436497106948,
+   "udio_hrane": 0.0055718351891055045
+  },
+  {
+   "bolest": 0.088808,
+   "kubit": 77,
+   "kut_hrane": -0.005382219610471026,
+   "udio_hrane": 0.0017132137116251985
+  },
+  {
+   "bolest": 0.181781,
+   "kubit": 78,
+   "kut_hrane": 0.013113798030089422,
+   "udio_hrane": 0.0041742515583949825
+  },
+  {
+   "bolest": 0.121535,
+   "kubit": 79,
+   "kut_hrane": 0.00845065675906572,
+   "udio_hrane": 0.002689927591156491
+  },
+  {
+   "bolest": 0.179099,
+   "kubit": 80,
+   "kut_hrane": -0.010063937212451976,
+   "udio_hrane": 0.0032034507086564044
+  },
+  {
+   "bolest": 0.231528,
+   "kubit": 81,
+   "kut_hrane": 0.017578532041973054,
+   "udio_hrane": 0.0055954205335585604
+  },
+  {
+   "bolest": 0.212449,
+   "kubit": 82,
+   "kut_hrane": -0.01235368988569978,
+   "udio_hrane": 0.003932301621466943
+  },
+  {
+   "bolest": 1.543226,
+   "kubit": 83,
+   "kut_hrane": 0.08229157094447453,
+   "udio_hrane": 0.026194220581221023
+  },
+  {
+   "bolest": 0.143125,
+   "kubit": 84,
+   "kut_hrane": -0.007949726179509165,
+   "udio_hrane": 0.0025304764353918634
+  },
+  {
+   "bolest": 0.24955,
+   "kubit": 85,
+   "kut_hrane": 0.01913857811102562,
+   "udio_hrane": 0.006091998620240152
+  },
+  {
+   "bolest": 0.29851,
+   "kubit": 86,
+   "kut_hrane": -0.023511614789212973,
+   "udio_hrane": 0.0074839794275515115
+  },
+  {
+   "bolest": 1.023025,
+   "kubit": 87,
+   "kut_hrane": 0.07322586291288322,
+   "udio_hrane": 0.023308516089509717
+  },
+  {
+   "bolest": 0.069998,
+   "kubit": 88,
+   "kut_hrane": -0.004015304799933523,
+   "udio_hrane": 0.001278111213860068
+  },
+  {
+   "bolest": 0.105629,
+   "kubit": 89,
+   "kut_hrane": 0.007618913290585817,
+   "udio_hrane": 0.0024251754223705417
+  },
+  {
+   "bolest": 0.26294,
+   "kubit": 90,
+   "kut_hrane": -0.015988128029250277,
+   "udio_hrane": 0.005089179213282529
+  },
+  {
+   "bolest": 0.096577,
+   "kubit": 91,
+   "kut_hrane": 0.0070394439412908945,
+   "udio_hrane": 0.0022407245997494796
+  },
+  {
+   "bolest": 1.484081,
+   "kubit": 92,
+   "kut_hrane": -0.05773975459993361,
+   "udio_hrane": 0.018379134714984872
+  },
+  {
+   "bolest": 0.165936,
+   "kubit": 93,
+   "kut_hrane": 0.012629149825769358,
+   "udio_hrane": 0.004019983243638684
+  },
+  {
+   "bolest": 0.198791,
+   "kubit": 94,
+   "kut_hrane": -0.011938588674935807,
+   "udio_hrane": 0.003800170802313909
+  },
+  {
+   "bolest": 0.102523,
+   "kubit": 95,
+   "kut_hrane": 0.007356793246710216,
+   "udio_hrane": 0.0023417400210380087
+  },
+  {
+   "bolest": 0.296145,
+   "kubit": 96,
+   "kut_hrane": -0.01837231534930087,
+   "udio_hrane": 0.00584808960776867
+  },
+  {
+   "bolest": 0.133109,
+   "kubit": 97,
+   "kut_hrane": -0.0074236909290305835,
+   "udio_hrane": 0.0023630342146833644
+  },
+  {
+   "bolest": 0.105348,
+   "kubit": 98,
+   "kut_hrane": -0.005894420101195529,
+   "udio_hrane": 0.001876252191530997
+  },
+  {
+   "bolest": 1.585281,
+   "kubit": 99,
+   "kut_hrane": -0.07268394693335785,
+   "udio_hrane": 0.02313601887574582
+  },
+  {
+   "bolest": 0.952839,
+   "kubit": 100,
+   "kut_hrane": -0.041782297971948434,
+   "udio_hrane": 0.013299718511948133
+  },
+  {
+   "bolest": 0.262459,
+   "kubit": 101,
+   "kut_hrane": 0.020222694110161695,
+   "udio_hrane": 0.0064370834605351835
+  },
+  {
+   "bolest": 1.658336,
+   "kubit": 102,
+   "kut_hrane": -0.08494228330199331,
+   "udio_hrane": 0.027037968530048796
+  },
+  {
+   "bolest": 0.298211,
+   "kubit": 103,
+   "kut_hrane": 0.024924899085850997,
+   "udio_hrane": 0.007933841791159699
+  },
+  {
+   "bolest": 0.29583,
+   "kubit": 104,
+   "kut_hrane": -0.018561073064190577,
+   "udio_hrane": 0.005908173054511526
+  },
+  {
+   "bolest": 0.171018,
+   "kubit": 105,
+   "kut_hrane": 0.014705341377771925,
+   "udio_hrane": 0.004680855540252369
+  },
+  {
+   "bolest": 0.233452,
+   "kubit": 106,
+   "kut_hrane": -0.0174986835389301,
+   "udio_hrane": 0.005570003965643011
+  },
+  {
+   "bolest": 0.249741,
+   "kubit": 107,
+   "kut_hrane": 0.021097488308049122,
+   "udio_hrane": 0.00671553910209897
+  },
+  {
+   "bolest": 0.110598,
+   "kubit": 108,
+   "kut_hrane": -0.006093606188889595,
+   "udio_hrane": 0.0019396550924342894
+  },
+  {
+   "bolest": 0.092811,
+   "kubit": 109,
+   "kut_hrane": 0.006655312851263318,
+   "udio_hrane": 0.002118451876203146
+  },
+  {
+   "bolest": 0.183728,
+   "kubit": 110,
+   "kut_hrane": -0.010589002831220882,
+   "udio_hrane": 0.0033705842860057562
+  },
+  {
+   "bolest": 1.037842,
+   "kubit": 111,
+   "kut_hrane": 0.15380223158811362,
+   "udio_hrane": 0.04895677083162547
+  },
+  {
+   "bolest": 1.912598,
+   "kubit": 112,
+   "kut_hrane": -0.3257029448653456,
+   "udio_hrane": 0.10367446730981361
+  },
+  {
+   "bolest": 2.0,
+   "kubit": 113,
+   "kut_hrane": 0.4199714660449409,
+   "udio_hrane": 0.13368106955720485
+  },
+  {
+   "bolest": 0.401859,
+   "kubit": 114,
+   "kut_hrane": -0.02756231469405733,
+   "udio_hrane": 0.00877335725322721
+  },
+  {
+   "bolest": 0.307071,
+   "kubit": 115,
+   "kut_hrane": 0.025340348559742067,
+   "udio_hrane": 0.008066083465909082
+  },
+  {
+   "bolest": 1.796021,
+   "kubit": 116,
+   "kut_hrane": -0.15020754041567674,
+   "udio_hrane": 0.0478125450936612
+  },
+  {
+   "bolest": 0.08168,
+   "kubit": 117,
+   "kut_hrane": -0.0047600693290424465,
+   "udio_hrane": 0.001515177126354454
+  },
+  {
+   "bolest": 0.115856,
+   "kubit": 118,
+   "kut_hrane": -0.006533845905606226,
+   "udio_hrane": 0.0020797877465559447
+  },
+  {
+   "bolest": 0.919881,
+   "kubit": 119,
+   "kut_hrane": -0.04469258797948318,
+   "udio_hrane": 0.014226092593008343
+  },
+  {
+   "bolest": 1.097656,
+   "kubit": 120,
+   "kut_hrane": -0.09371870815912037,
+   "udio_hrane": 0.0298315913274215
+  },
+  {
+   "bolest": 2.0,
+   "kubit": 121,
+   "kut_hrane": 0.6790724315100376,
+   "udio_hrane": 0.21615546838451005
+  },
+  {
+   "bolest": 0.232005,
+   "kubit": 122,
+   "kut_hrane": -0.016562285494822315,
+   "udio_hrane": 0.005271939210800338
+  },
+  {
+   "bolest": 0.129582,
+   "kubit": 123,
+   "kut_hrane": 0.00942707015147853,
+   "udio_hrane": 0.0030007296269637415
+  },
+  {
+   "bolest": 0.304915,
+   "kubit": 124,
+   "kut_hrane": -0.019634216208433114,
+   "udio_hrane": 0.006249765126614283
+  },
+  {
+   "bolest": 1.808838,
+   "kubit": 125,
+   "kut_hrane": 0.1694946808506961,
+   "udio_hrane": 0.05395183257034301
+  },
+  {
+   "bolest": 0.148809,
+   "kubit": 126,
+   "kut_hrane": -0.008938780189787032,
+   "udio_hrane": 0.002845302104833033
+  },
+  {
+   "bolest": 1.699583,
+   "kubit": 127,
+   "kut_hrane": 0.11202351808729254,
+   "udio_hrane": 0.035658193292273904
+  },
+  {
+   "bolest": 0.08893,
+   "kubit": 128,
+   "kut_hrane": -0.005019288351773225,
+   "udio_hrane": 0.0015976891039765617
+  },
+  {
+   "bolest": 0.213037,
+   "kubit": 129,
+   "kut_hrane": 0.016583021483056386,
+   "udio_hrane": 0.005278539680855034
+  },
+  {
+   "bolest": 1.565253,
+   "kubit": 130,
+   "kut_hrane": -0.06939661718890967,
+   "udio_hrane": 0.02208962931894193
+  },
+  {
+   "bolest": 2.0,
+   "kubit": 131,
+   "kut_hrane": 0.28063621625362306,
+   "udio_hrane": 0.08932928205474043
+  },
+  {
+   "bolest": 0.239606,
+   "kubit": 132,
+   "kut_hrane": -0.016051880588951954,
+   "udio_hrane": 0.005109472283305096
+  },
+  {
+   "bolest": 0.922191,
+   "kubit": 133,
+   "kut_hrane": 0.055904939263316404,
+   "udio_hrane": 0.017795094854017975
+  },
+  {
+   "bolest": 0.07577,
+   "kubit": 134,
+   "kut_hrane": -0.0042882243121683105,
+   "udio_hrane": 0.0013649841927368589
+  },
+  {
+   "bolest": 0.21423,
+   "kubit": 135,
+   "kut_hrane": 0.01588319671979432,
+   "udio_hrane": 0.005055778540112488
+  },
+  {
+   "bolest": 0.133347,
+   "kubit": 136,
+   "kut_hrane": -0.007492696619650071,
+   "udio_hrane": 0.002384999408210487
+  },
+  {
+   "bolest": 0.130711,
+   "kubit": 137,
+   "kut_hrane": -0.007459860140328528,
+   "udio_hrane": 0.0023745472322149706
+  },
+  {
+   "bolest": 1.541757,
+   "kubit": 138,
+   "kut_hrane": -0.06479094050538713,
+   "udio_hrane": 0.020623596898010528
+  },
+  {
+   "bolest": 0.257617,
+   "kubit": 139,
+   "kut_hrane": -0.016366317728852064,
+   "udio_hrane": 0.005209560733518656
+  },
+  {
+   "bolest": 0.154195,
+   "kubit": 140,
+   "kut_hrane": -0.008478026860622252,
+   "udio_hrane": 0.002698639765067789
+  },
+  {
+   "bolest": 0.102791,
+   "kubit": 141,
+   "kut_hrane": 0.0070311787601227945,
+   "udio_hrane": 0.002238093710872573
+  },
+  {
+   "bolest": 0.281576,
+   "kubit": 142,
+   "kut_hrane": -0.017295379314938773,
+   "udio_hrane": 0.005505290221243649
+  },
+  {
+   "bolest": 0.188571,
+   "kubit": 143,
+   "kut_hrane": 0.013768203090731733,
+   "udio_hrane": 0.004382555158766133
+  },
+  {
+   "bolest": 0.106782,
+   "kubit": 144,
+   "kut_hrane": -0.006297559965999147,
+   "udio_hrane": 0.0020045755960127853
+  },
+  {
+   "bolest": 0.224017,
+   "kubit": 145,
+   "kut_hrane": 0.01686310899886828,
+   "udio_hrane": 0.0053676943061346195
+  },
+  {
+   "bolest": 3.0,
+   "kubit": 146,
+   "kut_hrane": -1.378754470843723,
+   "udio_hrane": 0.438871178689658
+  },
+  {
+   "bolest": 0.119875,
+   "kubit": 147,
+   "kut_hrane": 0.008753950387818545,
+   "udio_hrane": 0.002786468951605071
+  },
+  {
+   "bolest": 0.113452,
+   "kubit": 148,
+   "kut_hrane": -0.006522713414995929,
+   "udio_hrane": 0.002076244164736839
+  },
+  {
+   "bolest": 0.12588,
+   "kubit": 149,
+   "kut_hrane": 0.008851247820918137,
+   "udio_hrane": 0.0028174396864609776
+  },
+  {
+   "bolest": 0.140159,
+   "kubit": 150,
+   "kut_hrane": -0.008228733067955718,
+   "udio_hrane": 0.0026192870862977793
+  },
+  {
+   "bolest": 0.137251,
+   "kubit": 151,
+   "kut_hrane": 0.010193367027558957,
+   "udio_hrane": 0.0032446494983718963
+  },
+  {
+   "bolest": 0.104626,
+   "kubit": 152,
+   "kut_hrane": -0.005692799308802796,
+   "udio_hrane": 0.0018120743000521803
+  },
+  {
+   "bolest": 0.356005,
+   "kubit": 153,
+   "kut_hrane": 0.02919771628711451,
+   "udio_hrane": 0.009293921748178032
+  },
+  {
+   "bolest": 0.062926,
+   "kubit": 154,
+   "kut_hrane": -0.0038256094108166344,
+   "udio_hrane": 0.0012177292961406815
+  },
+  {
+   "bolest": 0.235268,
+   "kubit": 155,
+   "kut_hrane": 0.01836583389110422,
+   "udio_hrane": 0.005846026495547789
+  }
+ ],
+ "komande_11": [
+  "STVORI",
+  "PROMATRAJ",
+  "ISTRAŽI",
+  "PROUČI",
+  "IZMJERI",
+  "IZRAČUNAJ",
+  "PRIMIJETI",
+  "RAZRADI",
+  "ELABORIRAJ",
+  "NADOGRADI",
+  "IZVJESTI"
+ ],
+ "komande_stanja": [
+  "ZAMRZNI",
+  "ZAKLJUČAJ",
+  "OTKLJUČAJ",
+  "OGLEDAJ",
+  "ZATVORI"
+ ],
+ "korijeni": [
+  128,
+  28
+ ],
+ "listovi": [
+  0,
+  6,
+  11,
+  12,
+  18,
+  20,
+  40,
+  42,
+  46,
+  52,
+  60,
+  64,
+  69,
+  70,
+  74,
+  75,
+  76,
+  78,
+  79,
+  80,
+  84,
+  85,
+  86,
+  90,
+  100,
+  106,
+  112,
+  113,
+  116,
+  119,
+  120,
+  130,
+  131,
+  138,
+  140,
+  145,
+  146
+ ],
+ "master": 50,
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "segmenti": [
+  "korijen_zima",
+  "tezinsko_stablo",
+  "vaga_78_0_78",
+  "grlo",
+  "hrana",
+  "lijek_pamcenje",
+  "uloge",
+  "glas",
+  "komande_11",
+  "komande_stanja",
+  "superpozicija_0101_1010",
+  "cz_stablo",
+  "xy4_stit",
+  "twirling_418",
+  "ogledalo",
+  "siroce_146",
+  "mjerenje",
+  "counts_analiza",
+  "mapa",
+  "csv_qasm",
+  "sha256_backup"
+ ],
+ "sha256": "7bcf16ff34e3bcd0b4fff5c5c8fb12e2ad1aea0203cd6420b948f5f621eb186e",
+ "sha256_lanac": {
+  "korijen_zima_json": "483c70d181e2ebf07f60f017a8926f4f91ab0b8ac5a3ac3b6dced6469b9da278",
+  "lijek_pamcenje_json": null,
+  "master47_json": "360c08fea00c59647093552c44f442f3de0ee475874c0db8f133748e9c1eedef",
+  "master49_json": "d063ee3ab42e4d9df20840771b120ccf6fd795e49f8555d843e4d2d384c9d08c"
+ },
+ "siroce": [
+  146
+ ],
+ "stit_deblo": [
+  125,
+  127
+ ],
+ "swap": 0,
+ "twirl": {
+  "0": "z",
+  "1": "z",
+  "10": "xz",
+  "100": "z",
+  "101": "i",
+  "102": "i",
+  "103": "i",
+  "104": "xz",
+  "105": "xz",
+  "106": "x",
+  "107": "xz",
+  "108": "i",
+  "109": "xz",
+  "11": "z",
+  "110": "i",
+  "111": "z",
+  "112": "i",
+  "113": "i",
+  "114": "xz",
+  "115": "x",
+  "116": "z",
+  "117": "z",
+  "118": "i",
+  "119": "x",
+  "12": "z",
+  "120": "xz",
+  "121": "z",
+  "122": "i",
+  "123": "x",
+  "124": "z",
+  "125": "x",
+  "126": "xz",
+  "127": "x",
+  "129": "xz",
+  "13": "x",
+  "130": "xz",
+  "131": "x",
+  "132": "xz",
+  "133": "i",
+  "134": "i",
+  "135": "x",
+  "136": "z",
+  "137": "i",
+  "138": "x",
+  "139": "i",
+  "14": "z",
+  "140": "i",
+  "141": "xz",
+  "142": "xz",
+  "143": "x",
+  "144": "x",
+  "145": "z",
+  "147": "i",
+  "148": "x",
+  "149": "z",
+  "15": "z",
+  "150": "x",
+  "151": "z",
+  "152": "xz",
+  "153": "z",
+  "154": "i",
+  "155": "x",
+  "16": "xz",
+  "17": "i",
+  "18": "i",
+  "19": "z",
+  "2": "i",
+  "20": "i",
+  "21": "xz",
+  "22": "z",
+  "23": "i",
+  "24": "xz",
+  "25": "i",
+  "26": "i",
+  "27": "z",
+  "29": "x",
+  "3": "z",
+  "30": "i",
+  "31": "i",
+  "32": "z",
+  "33": "x",
+  "34": "x",
+  "35": "x",
+  "36": "xz",
+  "37": "xz",
+  "38": "z",
+  "39": "xz",
+  "4": "x",
+  "40": "x",
+  "41": "i",
+  "42": "x",
+  "43": "x",
+  "44": "xz",
+  "45": "i",
+  "46": "x",
+  "47": "i",
+  "48": "x",
+  "49": "z",
+  "5": "z",
+  "50": "xz",
+  "51": "x",
+  "52": "i",
+  "53": "x",
+  "54": "i",
+  "55": "z",
+  "56": "x",
+  "57": "xz",
+  "58": "i",
+  "59": "z",
+  "6": "x",
+  "60": "z",
+  "61": "xz",
+  "62": "x",
+  "63": "i",
+  "64": "x",
+  "65": "x",
+  "66": "z",
+  "67": "x",
+  "68": "i",
+  "69": "xz",
+  "7": "z",
+  "70": "xz",
+  "71": "xz",
+  "72": "z",
+  "73": "xz",
+  "74": "i",
+  "75": "x",
+  "76": "x",
+  "77": "z",
+  "78": "i",
+  "79": "z",
+  "8": "i",
+  "80": "xz",
+  "81": "z",
+  "82": "x",
+  "83": "z",
+  "84": "z",
+  "85": "z",
+  "86": "xz",
+  "87": "xz",
+  "88": "xz",
+  "89": "z",
+  "9": "x",
+  "90": "i",
+  "91": "z",
+  "92": "z",
+  "93": "z",
+  "94": "z",
+  "95": "i",
+  "96": "xz",
+  "97": "i",
+  "98": "i",
+  "99": "x"
+ },
+ "uloge": {
+  "0": "LIST",
+  "1": "GRANA_RODITELJ",
+  "10": "GRANA_RODITELJ",
+  "100": "LIST",
+  "101": "GRANA_RODITELJ",
+  "102": "GRANA_RODITELJ",
+  "103": "GRANA_RODITELJ",
+  "104": "GRANA_RODITELJ",
+  "105": "GRANA_RODITELJ",
+  "106": "LIST",
+  "107": "GRANA_RODITELJ",
+  "108": "GRANA_RODITELJ",
+  "109": "DEBLO_RODITELJ",
+  "11": "LIST",
+  "110": "GRANA_RODITELJ",
+  "111": "GRANA_RODITELJ",
+  "112": "LIST",
+  "113": "LIST",
+  "114": "GRANA_RODITELJ",
+  "115": "GRANA_RODITELJ",
+  "116": "LIST",
+  "117": "GRANA_RODITELJ",
+  "118": "DEBLO_RODITELJ",
+  "119": "LIST",
+  "12": "LIST",
+  "120": "LIST",
+  "121": "GRANA_RODITELJ",
+  "122": "GRANA_RODITELJ",
+  "123": "GRANA_RODITELJ",
+  "124": "GRANA_RODITELJ",
+  "125": "DEBLO_RODITELJ",
+  "126": "DEBLO_RODITELJ",
+  "127": "DEBLO_RODITELJ",
+  "128": "KORIJEN",
+  "129": "DEBLO_RODITELJ",
+  "13": "GRANA_RODITELJ",
+  "130": "LIST",
+  "131": "LIST",
+  "132": "GRANA_RODITELJ",
+  "133": "GRANA_RODITELJ",
+  "134": "GRANA_RODITELJ",
+  "135": "GRANA_RODITELJ",
+  "136": "GRANA_RODITELJ",
+  "137": "GRANA_RODITELJ",
+  "138": "LIST",
+  "139": "GRANA_RODITELJ",
+  "14": "GRANA_RODITELJ",
+  "140": "LIST",
+  "141": "GRANA_RODITELJ",
+  "142": "GRANA_RODITELJ",
+  "143": "GRANA_RODITELJ",
+  "144": "GRANA_RODITELJ",
+  "145": "LIST",
+  "146": "SIROCE",
+  "147": "GRANA_RODITELJ",
+  "148": "GRANA_RODITELJ",
+  "149": "GRANA_RODITELJ",
+  "15": "GRANA_RODITELJ",
+  "150": "GRANA_RODITELJ",
+  "151": "GRANA_RODITELJ",
+  "152": "GRANA_RODITELJ",
+  "153": "GRANA_RODITELJ",
+  "154": "GRANA_RODITELJ",
+  "155": "GRANA_RODITELJ",
+  "16": "GRANA_RODITELJ",
+  "17": "GRANA_RODITELJ",
+  "18": "LIST",
+  "19": "GRANA_RODITELJ",
+  "2": "GRANA_RODITELJ",
+  "20": "LIST",
+  "21": "GRANA_RODITELJ",
+  "22": "GRANA_RODITELJ",
+  "23": "GRANA_RODITELJ",
+  "24": "GRANA_RODITELJ",
+  "25": "DEBLO_RODITELJ",
+  "26": "DEBLO_RODITELJ",
+  "27": "DEBLO_RODITELJ",
+  "28": "KORIJEN",
+  "29": "DEBLO_RODITELJ",
+  "3": "GRANA_RODITELJ",
+  "30": "GRANA_RODITELJ",
+  "31": "GRANA_RODITELJ",
+  "32": "GRANA_RODITELJ",
+  "33": "GRANA_RODITELJ",
+  "34": "GRANA_RODITELJ",
+  "35": "GRANA_RODITELJ",
+  "36": "GRANA_RODITELJ",
+  "37": "GRANA_RODITELJ",
+  "38": "DEBLO_RODITELJ",
+  "39": "GRANA_RODITELJ",
+  "4": "GRANA_RODITELJ",
+  "40": "LIST",
+  "41": "GRANA_RODITELJ",
+  "42": "LIST",
+  "43": "GRANA_RODITELJ",
+  "44": "GRANA_RODITELJ",
+  "45": "GRANA_RODITELJ",
+  "46": "LIST",
+  "47": "GRANA_RODITELJ",
+  "48": "GRANA_RODITELJ",
+  "49": "DEBLO_RODITELJ",
+  "5": "GRANA_RODITELJ",
+  "50": "GRANA_RODITELJ",
+  "51": "GRANA_RODITELJ",
+  "52": "LIST",
+  "53": "GRANA_RODITELJ",
+  "54": "GRANA_RODITELJ",
+  "55": "GRANA_RODITELJ",
+  "56": "GRANA_RODITELJ",
+  "57": "GRANA_RODITELJ",
+  "58": "GRANA_RODITELJ",
+  "59": "GRANA_RODITELJ",
+  "6": "LIST",
+  "60": "LIST",
+  "61": "GRANA_RODITELJ",
+  "62": "GRANA_RODITELJ",
+  "63": "GRANA_RODITELJ",
+  "64": "LIST",
+  "65": "GRANA_RODITELJ",
+  "66": "GRANA_RODITELJ",
+  "67": "GRANA_RODITELJ",
+  "68": "GRANA_RODITELJ",
+  "69": "LIST",
+  "7": "GRANA_RODITELJ",
+  "70": "LIST",
+  "71": "GRANA_RODITELJ",
+  "72": "GRANA_RODITELJ",
+  "73": "GRANA_RODITELJ",
+  "74": "LIST",
+  "75": "LIST",
+  "76": "LIST",
+  "77": "GRANA_RODITELJ",
+  "78": "LIST",
+  "79": "LIST",
+  "8": "GRANA_RODITELJ",
+  "80": "LIST",
+  "81": "GRANA_RODITELJ",
+  "82": "GRANA_RODITELJ",
+  "83": "GRANA_RODITELJ",
+  "84": "LIST",
+  "85": "LIST",
+  "86": "LIST",
+  "87": "GRANA_RODITELJ",
+  "88": "GRANA_RODITELJ",
+  "89": "GRANA_RODITELJ",
+  "9": "GRANA_RODITELJ",
+  "90": "LIST",
+  "91": "GRANA_RODITELJ",
+  "92": "GRANA_RODITELJ",
+  "93": "GRANA_RODITELJ",
+  "94": "GRANA_RODITELJ",
+  "95": "GRANA_RODITELJ",
+  "96": "GRANA_RODITELJ",
+  "97": "GRANA_RODITELJ",
+  "98": "GRANA_RODITELJ",
+  "99": "GRANA_RODITELJ"
+ },
+ "vrata": {
+  "barrier": 22,
+  "cz": 153,
+  "h": 309,
+  "measure": 156,
+  "rz": 312,
+  "x": 328,
+  "y": 108,
+  "z": 150
+ },
+ "xy4_ukupno": 54,
+ "zakopcana": true
+}

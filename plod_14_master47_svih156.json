@@ -1,0 +1,5658 @@
+{
+ "aktivni": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155
+ ],
+ "cz_broj": 166,
+ "cz_veze": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   16
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   17
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   15,
+   19
+  ],
+  [
+   16,
+   23
+  ],
+  [
+   17,
+   27
+  ],
+  [
+   18,
+   31
+  ],
+  [
+   19,
+   35
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   21,
+   22
+  ],
+  [
+   21,
+   36
+  ],
+  [
+   22,
+   23
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   24,
+   25
+  ],
+  [
+   25,
+   26
+  ],
+  [
+   25,
+   37
+  ],
+  [
+   26,
+   27
+  ],
+  [
+   27,
+   28
+  ],
+  [
+   28,
+   29
+  ],
+  [
+   29,
+   30
+  ],
+  [
+   29,
+   38
+  ],
+  [
+   30,
+   31
+  ],
+  [
+   31,
+   32
+  ],
+  [
+   32,
+   33
+  ],
+  [
+   33,
+   34
+  ],
+  [
+   33,
+   39
+  ],
+  [
+   34,
+   35
+  ],
+  [
+   36,
+   41
+  ],
+  [
+   37,
+   45
+  ],
+  [
+   38,
+   49
+  ],
+  [
+   39,
+   53
+  ],
+  [
+   40,
+   41
+  ],
+  [
+   41,
+   42
+  ],
+  [
+   42,
+   43
+  ],
+  [
+   43,
+   44
+  ],
+  [
+   43,
+   56
+  ],
+  [
+   44,
+   45
+  ],
+  [
+   45,
+   46
+  ],
+  [
+   46,
+   47
+  ],
+  [
+   47,
+   48
+  ],
+  [
+   47,
+   57
+  ],
+  [
+   48,
+   49
+  ],
+  [
+   49,
+   50
+  ],
+  [
+   50,
+   51
+  ],
+  [
+   51,
+   52
+  ],
+  [
+   51,
+   58
+  ],
+  [
+   52,
+   53
+  ],
+  [
+   53,
+   54
+  ],
+  [
+   54,
+   55
+  ],
+  [
+   55,
+   59
+  ],
+  [
+   56,
+   63
+  ],
+  [
+   57,
+   67
+  ],
+  [
+   58,
+   71
+  ],
+  [
+   59,
+   75
+  ],
+  [
+   60,
+   61
+  ],
+  [
+   61,
+   62
+  ],
+  [
+   61,
+   76
+  ],
+  [
+   62,
+   63
+  ],
+  [
+   63,
+   64
+  ],
+  [
+   64,
+   65
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   65,
+   77
+  ],
+  [
+   66,
+   67
+  ],
+  [
+   67,
+   68
+  ],
+  [
+   68,
+   69
+  ],
+  [
+   69,
+   70
+  ],
+  [
+   69,
+   78
+  ],
+  [
+   70,
+   71
+  ],
+  [
+   71,
+   72
+  ],
+  [
+   72,
+   73
+  ],
+  [
+   73,
+   74
+  ],
+  [
+   73,
+   79
+  ],
+  [
+   74,
+   75
+  ],
+  [
+   76,
+   81
+  ],
+  [
+   77,
+   85
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ],
+  [
+   80,
+   81
+  ],
+  [
+   81,
+   82
+  ],
+  [
+   82,
+   83
+  ],
+  [
+   83,
+   84
+  ],
+  [
+   83,
+   96
+  ],
+  [
+   86,
+   87
+  ],
+  [
+   87,
+   88
+  ],
+  [
+   87,
+   97
+  ],
+  [
+   88,
+   89
+  ],
+  [
+   89,
+   90
+  ],
+  [
+   90,
+   91
+  ],
+  [
+   91,
+   92
+  ],
+  [
+   91,
+   98
+  ],
+  [
+   92,
+   93
+  ],
+  [
+   93,
+   94
+  ],
+  [
+   94,
+   95
+  ],
+  [
+   95,
+   99
+  ],
+  [
+   96,
+   103
+  ],
+  [
+   97,
+   107
+  ],
+  [
+   98,
+   111
+  ],
+  [
+   99,
+   115
+  ],
+  [
+   100,
+   101
+  ],
+  [
+   101,
+   102
+  ],
+  [
+   101,
+   116
+  ],
+  [
+   102,
+   103
+  ],
+  [
+   103,
+   104
+  ],
+  [
+   104,
+   105
+  ],
+  [
+   105,
+   106
+  ],
+  [
+   105,
+   117
+  ],
+  [
+   106,
+   107
+  ],
+  [
+   107,
+   108
+  ],
+  [
+   108,
+   109
+  ],
+  [
+   109,
+   110
+  ],
+  [
+   109,
+   118
+  ],
+  [
+   110,
+   111
+  ],
+  [
+   111,
+   112
+  ],
+  [
+   113,
+   114
+  ],
+  [
+   113,
+   119
+  ],
+  [
+   114,
+   115
+  ],
+  [
+   116,
+   121
+  ],
+  [
+   117,
+   125
+  ],
+  [
+   118,
+   129
+  ],
+  [
+   119,
+   133
+  ],
+  [
+   120,
+   121
+  ],
+  [
+   121,
+   122
+  ],
+  [
+   122,
+   123
+  ],
+  [
+   123,
+   124
+  ],
+  [
+   123,
+   136
+  ],
+  [
+   124,
+   125
+  ],
+  [
+   125,
+   126
+  ],
+  [
+   126,
+   127
+  ],
+  [
+   127,
+   128
+  ],
+  [
+   127,
+   137
+  ],
+  [
+   128,
+   129
+  ],
+  [
+   129,
+   130
+  ],
+  [
+   131,
+   132
+  ],
+  [
+   132,
+   133
+  ],
+  [
+   133,
+   134
+  ],
+  [
+   134,
+   135
+  ],
+  [
+   135,
+   139
+  ],
+  [
+   136,
+   143
+  ],
+  [
+   137,
+   147
+  ],
+  [
+   138,
+   151
+  ],
+  [
+   139,
+   155
+  ],
+  [
+   140,
+   141
+  ],
+  [
+   141,
+   142
+  ],
+  [
+   142,
+   143
+  ],
+  [
+   143,
+   144
+  ],
+  [
+   144,
+   145
+  ],
+  [
+   147,
+   148
+  ],
+  [
+   148,
+   149
+  ],
+  [
+   149,
+   150
+  ],
+  [
+   150,
+   151
+  ],
+  [
+   151,
+   152
+  ],
+  [
+   152,
+   153
+  ],
+  [
+   153,
+   154
+  ],
+  [
+   154,
+   155
+  ]
+ ],
+ "djeca": {
+  "0": [],
+  "1": [
+   0
+  ],
+  "10": [
+   11
+  ],
+  "100": [],
+  "101": [
+   100
+  ],
+  "102": [
+   101
+  ],
+  "103": [
+   96,
+   102
+  ],
+  "104": [
+   103
+  ],
+  "105": [
+   104,
+   106
+  ],
+  "106": [],
+  "107": [
+   97
+  ],
+  "108": [
+   107
+  ],
+  "109": [
+   108,
+   110
+  ],
+  "11": [],
+  "110": [
+   111
+  ],
+  "111": [
+   98,
+   112
+  ],
+  "112": [],
+  "113": [],
+  "114": [
+   113
+  ],
+  "115": [
+   114
+  ],
+  "116": [],
+  "117": [
+   105
+  ],
+  "118": [
+   109
+  ],
+  "119": [],
+  "12": [],
+  "120": [],
+  "121": [
+   116,
+   120
+  ],
+  "122": [
+   121
+  ],
+  "123": [
+   122,
+   136
+  ],
+  "124": [
+   123
+  ],
+  "125": [
+   117,
+   124
+  ],
+  "126": [
+   125
+  ],
+  "127": [
+   126,
+   137
+  ],
+  "128": [
+   127,
+   129
+  ],
+  "129": [
+   118,
+   130
+  ],
+  "13": [
+   12
+  ],
+  "130": [],
+  "131": [],
+  "132": [
+   131
+  ],
+  "133": [
+   119,
+   132
+  ],
+  "134": [
+   133
+  ],
+  "135": [
+   134
+  ],
+  "136": [
+   143
+  ],
+  "137": [
+   147
+  ],
+  "138": [],
+  "139": [
+   135
+  ],
+  "14": [
+   13
+  ],
+  "140": [],
+  "141": [
+   140
+  ],
+  "142": [
+   141
+  ],
+  "143": [
+   142,
+   144
+  ],
+  "144": [
+   145
+  ],
+  "145": [],
+  "146": [],
+  "147": [
+   148
+  ],
+  "148": [
+   149
+  ],
+  "149": [
+   150
+  ],
+  "15": [
+   14
+  ],
+  "150": [
+   151
+  ],
+  "151": [
+   138,
+   152
+  ],
+  "152": [
+   153
+  ],
+  "153": [
+   154
+  ],
+  "154": [
+   155
+  ],
+  "155": [
+   139
+  ],
+  "16": [
+   3
+  ],
+  "17": [
+   7
+  ],
+  "18": [],
+  "19": [
+   15
+  ],
+  "2": [
+   1
+  ],
+  "20": [],
+  "21": [
+   20,
+   36
+  ],
+  "22": [
+   21
+  ],
+  "23": [
+   16,
+   22
+  ],
+  "24": [
+   23
+  ],
+  "25": [
+   24,
+   37
+  ],
+  "26": [
+   25
+  ],
+  "27": [
+   17,
+   26
+  ],
+  "28": [
+   27,
+   29
+  ],
+  "29": [
+   30,
+   38
+  ],
+  "3": [
+   2,
+   4
+  ],
+  "30": [
+   31
+  ],
+  "31": [
+   18,
+   32
+  ],
+  "32": [
+   33
+  ],
+  "33": [
+   34,
+   39
+  ],
+  "34": [
+   35
+  ],
+  "35": [
+   19
+  ],
+  "36": [
+   41
+  ],
+  "37": [
+   45
+  ],
+  "38": [
+   49
+  ],
+  "39": [
+   53
+  ],
+  "4": [
+   5
+  ],
+  "40": [],
+  "41": [
+   40
+  ],
+  "42": [],
+  "43": [
+   42,
+   56
+  ],
+  "44": [
+   43
+  ],
+  "45": [
+   44,
+   46
+  ],
+  "46": [],
+  "47": [
+   57
+  ],
+  "48": [
+   47
+  ],
+  "49": [
+   48,
+   50
+  ],
+  "5": [
+   6
+  ],
+  "50": [
+   51
+  ],
+  "51": [
+   52,
+   58
+  ],
+  "52": [],
+  "53": [
+   54
+  ],
+  "54": [
+   55
+  ],
+  "55": [
+   59
+  ],
+  "56": [
+   63
+  ],
+  "57": [
+   67
+  ],
+  "58": [
+   71
+  ],
+  "59": [
+   75
+  ],
+  "6": [],
+  "60": [],
+  "61": [
+   60
+  ],
+  "62": [
+   61
+  ],
+  "63": [
+   62,
+   64
+  ],
+  "64": [],
+  "65": [
+   77
+  ],
+  "66": [
+   65
+  ],
+  "67": [
+   66,
+   68
+  ],
+  "68": [
+   69
+  ],
+  "69": [],
+  "7": [
+   8
+  ],
+  "70": [],
+  "71": [
+   70,
+   72
+  ],
+  "72": [
+   73
+  ],
+  "73": [
+   74
+  ],
+  "74": [],
+  "75": [],
+  "76": [],
+  "77": [
+   85
+  ],
+  "78": [],
+  "79": [],
+  "8": [
+   9
+  ],
+  "80": [],
+  "81": [
+   76,
+   80
+  ],
+  "82": [
+   81
+  ],
+  "83": [
+   82,
+   84
+  ],
+  "84": [],
+  "85": [],
+  "86": [],
+  "87": [
+   86,
+   88
+  ],
+  "88": [
+   89
+  ],
+  "89": [
+   78
+  ],
+  "9": [
+   10
+  ],
+  "90": [],
+  "91": [
+   90,
+   92
+  ],
+  "92": [
+   93
+  ],
+  "93": [
+   79,
+   94
+  ],
+  "94": [
+   95
+  ],
+  "95": [
+   99
+  ],
+  "96": [
+   83
+  ],
+  "97": [
+   87
+  ],
+  "98": [
+   91
+  ],
+  "99": [
+   115
+  ]
+ },
+ "dubina": 40,
+ "grane": [
+  83,
+  72,
+  1
+ ],
+ "greske": [
+  "ima plodova bez roditelja"
+ ],
+ "grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "hamming": [
+  78,
+  78,
+  78
+ ],
+ "hrana": [
+  {
+   "bit": 0,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 0,
+   "kut_hrane": 0.026188691340452947,
+   "porodica": 28,
+   "pritisak": 0.015018717295600476,
+   "roditelj": 1,
+   "udio_hrane": 0.008336119359882002,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 1,
+   "kut_hrane": -0.016005933447198736,
+   "porodica": 28,
+   "pritisak": 0.009812248627308603,
+   "roditelj": 2,
+   "udio_hrane": 0.005094846853843159,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 2,
+   "kut_hrane": 0.027517699908688086,
+   "porodica": 28,
+   "pritisak": 0.015780878478466556,
+   "roditelj": 3,
+   "udio_hrane": 0.008759155925974212,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 3,
+   "kut_hrane": -0.028026977171552964,
+   "porodica": 28,
+   "pritisak": 0.017181607632344012,
+   "roditelj": 16,
+   "udio_hrane": 0.008921263913552724,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 4,
+   "kut_hrane": 0.019145141848564654,
+   "porodica": 28,
+   "pritisak": 0.010979375382671921,
+   "roditelj": 3,
+   "udio_hrane": 0.006094087922789143,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 5,
+   "kut_hrane": -0.01880210281122247,
+   "porodica": 28,
+   "pritisak": 0.011526407260691277,
+   "roditelj": 4,
+   "udio_hrane": 0.005984895205856155,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 6,
+   "kut_hrane": 0.016728869380002752,
+   "porodica": 28,
+   "pritisak": 0.009593688994501054,
+   "roditelj": 5,
+   "udio_hrane": 0.0053249645083321764,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 3,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 7,
+   "kut_hrane": -0.02806140599834633,
+   "porodica": 28,
+   "pritisak": 0.017202713818344192,
+   "roditelj": 17,
+   "udio_hrane": 0.008932222949490762,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 8,
+   "kut_hrane": 0.05277671521219373,
+   "porodica": 28,
+   "pritisak": 0.030266444216629787,
+   "roditelj": 7,
+   "udio_hrane": 0.01679935021234772,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 9,
+   "kut_hrane": -0.01862632930270457,
+   "porodica": 28,
+   "pritisak": 0.011418651385449036,
+   "roditelj": 8,
+   "udio_hrane": 0.005928944760365697,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 10,
+   "kut_hrane": 0.013276996715287865,
+   "porodica": 28,
+   "pritisak": 0.007614105554541839,
+   "roditelj": 9,
+   "udio_hrane": 0.004226199313305843,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 11,
+   "kut_hrane": -0.031284908261341574,
+   "porodica": 28,
+   "pritisak": 0.019178843842846877,
+   "roditelj": 10,
+   "udio_hrane": 0.009958295587937968,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 12,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 12,
+   "kut_hrane": 0.05484047619093516,
+   "porodica": 28,
+   "pritisak": 0.031449971957763306,
+   "roditelj": 13,
+   "udio_hrane": 0.017456265734601455,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 11,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 13,
+   "kut_hrane": -0.010381214250922376,
+   "porodica": 28,
+   "pritisak": 0.006364080896590074,
+   "roditelj": 14,
+   "udio_hrane": 0.0033044431266606475,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 14,
+   "kut_hrane": 0.041792568046643455,
+   "porodica": 28,
+   "pritisak": 0.0239672443494776,
+   "roditelj": 15,
+   "udio_hrane": 0.013302987578255406,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 15,
+   "kut_hrane": -0.012513123336882719,
+   "porodica": 28,
+   "pritisak": 0.0076710226048802704,
+   "roditelj": 19,
+   "udio_hrane": 0.003983050865166873,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 16,
+   "kut_hrane": 0.030353611699679883,
+   "porodica": 28,
+   "pritisak": 0.01740722005126502,
+   "roditelj": 23,
+   "udio_hrane": 0.00966185468539208,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 2,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 17,
+   "kut_hrane": 0.0193353011295968,
+   "porodica": 28,
+   "pritisak": 0.011088428120200083,
+   "roditelj": 27,
+   "udio_hrane": 0.006154617501891277,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 18,
+   "kut_hrane": 0.036399307213585703,
+   "porodica": 28,
+   "pritisak": 0.020874311651920052,
+   "roditelj": 31,
+   "udio_hrane": 0.011586259336325297,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 19,
+   "kut_hrane": 0.025200876815037875,
+   "porodica": 28,
+   "pritisak": 0.014452224418776943,
+   "roditelj": 35,
+   "udio_hrane": 0.008021688230726435,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 20,
+   "kut_hrane": 0.01821188617232771,
+   "porodica": 28,
+   "pritisak": 0.01044417097006095,
+   "roditelj": 21,
+   "udio_hrane": 0.005797023414705785,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 21,
+   "kut_hrane": -0.014210882642179904,
+   "porodica": 28,
+   "pritisak": 0.00871181391316965,
+   "roditelj": 22,
+   "udio_hrane": 0.004523464436403492,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 22,
+   "kut_hrane": 0.024536854571183615,
+   "porodica": 28,
+   "pritisak": 0.014071420268283452,
+   "roditelj": 23,
+   "udio_hrane": 0.00781032338586168,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 23,
+   "kut_hrane": -0.01681733864718482,
+   "porodica": 28,
+   "pritisak": 0.010309671010452895,
+   "roditelj": 24,
+   "udio_hrane": 0.005353125150699665,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 24,
+   "kut_hrane": 0.02990662231140377,
+   "porodica": 28,
+   "pritisak": 0.01715088012311128,
+   "roditelj": 25,
+   "udio_hrane": 0.00951957354408455,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 3,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 25,
+   "kut_hrane": -0.0158534425744578,
+   "porodica": 28,
+   "pritisak": 0.009718765897190715,
+   "roditelj": 26,
+   "udio_hrane": 0.005046307501496924,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 2,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 26,
+   "kut_hrane": 0.026726032836584798,
+   "porodica": 28,
+   "pritisak": 0.015326872442289058,
+   "roditelj": 27,
+   "udio_hrane": 0.00850716047035756,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 1,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 27,
+   "kut_hrane": -0.03955357690139993,
+   "porodica": 28,
+   "pritisak": 0.024247853581062545,
+   "roditelj": 28,
+   "udio_hrane": 0.012590294561646422,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 0,
+   "grlo": false,
+   "korijen": true,
+   "kubit": 28,
+   "kut_hrane": 0.017633344724384038,
+   "porodica": 28,
+   "pritisak": 0.010112388433182837,
+   "roditelj": null,
+   "udio_hrane": 0.0056128679522582286,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 1,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 29,
+   "kut_hrane": -0.01785363567462464,
+   "porodica": 28,
+   "pritisak": 0.010944960674659263,
+   "roditelj": 28,
+   "udio_hrane": 0.005682988739556635,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 2,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 30,
+   "kut_hrane": 0.013404545770896269,
+   "porodica": 28,
+   "pritisak": 0.007687252516434678,
+   "roditelj": 29,
+   "udio_hrane": 0.004266799438679404,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 3,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 31,
+   "kut_hrane": -0.034648302061770574,
+   "porodica": 28,
+   "pritisak": 0.0212407327236315,
+   "roditelj": 30,
+   "udio_hrane": 0.011028897085743792,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 32,
+   "kut_hrane": 0.042049430184150666,
+   "porodica": 28,
+   "pritisak": 0.024114549908851063,
+   "roditelj": 31,
+   "udio_hrane": 0.01338474933601025,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 33,
+   "kut_hrane": -0.017007242295066147,
+   "porodica": 28,
+   "pritisak": 0.010426089200894051,
+   "roditelj": 32,
+   "udio_hrane": 0.005413573359242657,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 34,
+   "kut_hrane": 0.028526136867391656,
+   "porodica": 28,
+   "pritisak": 0.01635919792926742,
+   "roditelj": 33,
+   "udio_hrane": 0.009080151379522674,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 35,
+   "kut_hrane": -0.03416996586077761,
+   "porodica": 28,
+   "pritisak": 0.02094749436005411,
+   "roditelj": 34,
+   "udio_hrane": 0.010876637944048135,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 36,
+   "kut_hrane": 0.022953213429232455,
+   "porodica": 28,
+   "pritisak": 0.013163232138550238,
+   "roditelj": 21,
+   "udio_hrane": 0.007306234754211239,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 37,
+   "kut_hrane": 0.023313478778239947,
+   "porodica": 28,
+   "pritisak": 0.013369837476625554,
+   "roditelj": 25,
+   "udio_hrane": 0.007420910776449777,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 2,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 38,
+   "kut_hrane": 0.023861287547957542,
+   "porodica": 28,
+   "pritisak": 0.013683995405996033,
+   "roditelj": 29,
+   "udio_hrane": 0.0075952837235890676,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 39,
+   "kut_hrane": 0.029864268994871934,
+   "porodica": 28,
+   "pritisak": 0.01712659130015126,
+   "roditelj": 33,
+   "udio_hrane": 0.009506092064719794,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 40,
+   "kut_hrane": 0.010038728186706012,
+   "porodica": 28,
+   "pritisak": 0.005757020031414289,
+   "roditelj": 41,
+   "udio_hrane": 0.003195426426540402,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 41,
+   "kut_hrane": -0.019477927675816215,
+   "porodica": 28,
+   "pritisak": 0.011940713719092277,
+   "roditelj": 36,
+   "udio_hrane": 0.006200016941585166,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 42,
+   "kut_hrane": 0.014470320126577584,
+   "porodica": 28,
+   "pritisak": 0.008298453875860895,
+   "roditelj": 43,
+   "udio_hrane": 0.004606045952533926,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 43,
+   "kut_hrane": -0.04936153229474994,
+   "porodica": 28,
+   "pritisak": 0.030260504899561294,
+   "roditelj": 44,
+   "udio_hrane": 0.01571226372659936,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 44,
+   "kut_hrane": 0.01326318556264706,
+   "porodica": 28,
+   "pritisak": 0.007606185120704878,
+   "roditelj": 45,
+   "udio_hrane": 0.004221803086880681,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 45,
+   "kut_hrane": -0.01795990947992625,
+   "porodica": 28,
+   "pritisak": 0.011010110576952031,
+   "roditelj": 37,
+   "udio_hrane": 0.005716816742426508,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 46,
+   "kut_hrane": 0.011090173693661928,
+   "porodica": 28,
+   "pritisak": 0.006360004068127409,
+   "roditelj": 45,
+   "udio_hrane": 0.0035301119261879977,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 47,
+   "kut_hrane": -0.027308437340066882,
+   "porodica": 28,
+   "pritisak": 0.0167411152675329,
+   "roditelj": 48,
+   "udio_hrane": 0.008692545581573868,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 48,
+   "kut_hrane": 0.010926679187545477,
+   "porodica": 28,
+   "pritisak": 0.006266243072786878,
+   "roditelj": 49,
+   "udio_hrane": 0.0034780700085543952,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 3,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 49,
+   "kut_hrane": -0.017499834570173803,
+   "porodica": 28,
+   "pritisak": 0.01072806708248357,
+   "roditelj": 38,
+   "udio_hrane": 0.005570370350267189,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 50,
+   "kut_hrane": 0.011567395690498078,
+   "porodica": 28,
+   "pritisak": 0.00663368182332906,
+   "roditelj": 49,
+   "udio_hrane": 0.003682016405685314,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 51,
+   "kut_hrane": -0.022906610894429986,
+   "porodica": 28,
+   "pritisak": 0.014042627507269811,
+   "roditelj": 50,
+   "udio_hrane": 0.007291400706662388,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 52,
+   "kut_hrane": 0.02642981190047828,
+   "porodica": 28,
+   "pritisak": 0.015156995359139433,
+   "roditelj": 51,
+   "udio_hrane": 0.008412870417900238,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 53,
+   "kut_hrane": -0.015051089547653707,
+   "porodica": 28,
+   "pritisak": 0.009226892841998596,
+   "roditelj": 39,
+   "udio_hrane": 0.004790910600855693,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 54,
+   "kut_hrane": 0.0310689535467755,
+   "porodica": 28,
+   "pritisak": 0.017817455019922906,
+   "roditelj": 53,
+   "udio_hrane": 0.009889555067323589,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 55,
+   "kut_hrane": -0.02062609068175363,
+   "porodica": 28,
+   "pritisak": 0.012644581501380703,
+   "roditelj": 54,
+   "udio_hrane": 0.006565488577325544,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": true,
+   "korijen": false,
+   "kubit": 56,
+   "kut_hrane": 0.021414299033168393,
+   "porodica": 28,
+   "pritisak": 0.012280693948453103,
+   "roditelj": 43,
+   "udio_hrane": 0.0068163830879534905,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 57,
+   "kut_hrane": 0.014998944330068029,
+   "porodica": 28,
+   "pritisak": 0.008601609820716047,
+   "roditelj": 47,
+   "udio_hrane": 0.004774312262580967,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 58,
+   "kut_hrane": 0.02513049411263425,
+   "porodica": 28,
+   "pritisak": 0.014411861275152898,
+   "roditelj": 51,
+   "udio_hrane": 0.00799928472073503,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 59,
+   "kut_hrane": 0.0099923085111299,
+   "porodica": 28,
+   "pritisak": 0.0057303992287415645,
+   "roditelj": 55,
+   "udio_hrane": 0.0031806505848910815,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 12,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 60,
+   "kut_hrane": -0.016361660446511807,
+   "porodica": 28,
+   "pritisak": 0.010030322866603728,
+   "roditelj": 61,
+   "udio_hrane": 0.005208078274507003,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 11,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 61,
+   "kut_hrane": 0.02330716241326915,
+   "porodica": 28,
+   "pritisak": 0.013366215161229988,
+   "roditelj": 62,
+   "udio_hrane": 0.007418900215034828,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 62,
+   "kut_hrane": -0.01736761941881832,
+   "porodica": 28,
+   "pritisak": 0.010647014144104378,
+   "roditelj": 63,
+   "udio_hrane": 0.005528284960487452,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": true,
+   "korijen": false,
+   "kubit": 63,
+   "kut_hrane": 0.03955623447636972,
+   "porodica": 28,
+   "pritisak": 0.022684749503363563,
+   "roditelj": 56,
+   "udio_hrane": 0.012591140494032581,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 64,
+   "kut_hrane": -0.014046999747841168,
+   "porodica": 28,
+   "pritisak": 0.008611347438638853,
+   "roditelj": 63,
+   "udio_hrane": 0.0044712988909590586,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": true,
+   "korijen": false,
+   "kubit": 65,
+   "kut_hrane": 0.02620911905055142,
+   "porodica": 28,
+   "pritisak": 0.015030432199525115,
+   "roditelj": 66,
+   "udio_hrane": 0.008342621701958442,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": true,
+   "korijen": false,
+   "kubit": 66,
+   "kut_hrane": 0.013908513874192776,
+   "porodica": 28,
+   "pritisak": 0.007976268655920757,
+   "roditelj": 67,
+   "udio_hrane": 0.004427217468279976,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 67,
+   "kut_hrane": -0.01743011004626348,
+   "porodica": 28,
+   "pritisak": 0.01068532328586054,
+   "roditelj": 57,
+   "udio_hrane": 0.005548176344997075,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 68,
+   "kut_hrane": 0.013243431462367861,
+   "porodica": 28,
+   "pritisak": 0.007594856519223217,
+   "roditelj": 67,
+   "udio_hrane": 0.004215515161469147,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 69,
+   "kut_hrane": -0.015752083554501577,
+   "porodica": 28,
+   "pritisak": 0.009656628946058704,
+   "roditelj": 68,
+   "udio_hrane": 0.005014043923390958,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 70,
+   "kut_hrane": 0.02469500627744293,
+   "porodica": 28,
+   "pritisak": 0.014162117269338123,
+   "roditelj": 71,
+   "udio_hrane": 0.007860664637480856,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 71,
+   "kut_hrane": -0.015783340108798078,
+   "porodica": 28,
+   "pritisak": 0.00967579040783799,
+   "roditelj": 58,
+   "udio_hrane": 0.005023993193631575,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 72,
+   "kut_hrane": 0.06578025887131145,
+   "porodica": 28,
+   "pritisak": 0.03772372963492092,
+   "roditelj": 71,
+   "udio_hrane": 0.020938506714467432,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 73,
+   "kut_hrane": -0.022041234325780368,
+   "porodica": 28,
+   "pritisak": 0.01351211861343686,
+   "roditelj": 72,
+   "udio_hrane": 0.007015942789589409,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 74,
+   "kut_hrane": 0.013061029757337913,
+   "porodica": 28,
+   "pritisak": 0.0074902526042559675,
+   "roditelj": 73,
+   "udio_hrane": 0.004157454895501334,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 11,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 75,
+   "kut_hrane": -0.023154317875337133,
+   "porodica": 28,
+   "pritisak": 0.014194481348934154,
+   "roditelj": 59,
+   "udio_hrane": 0.007370248287561873,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 12,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 76,
+   "kut_hrane": -0.03190899062080166,
+   "porodica": 128,
+   "pritisak": 0.01956143016904527,
+   "roditelj": 81,
+   "udio_hrane": 0.01015694717274702,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 77,
+   "kut_hrane": -0.011499721358999999,
+   "porodica": 28,
+   "pritisak": 0.007049768480639748,
+   "roditelj": 65,
+   "udio_hrane": 0.0036604749969285965,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 10,
+   "grlo": true,
+   "korijen": false,
+   "kubit": 78,
+   "kut_hrane": 0.022119261292771607,
+   "porodica": 128,
+   "pritisak": 0.012684976420738917,
+   "roditelj": 89,
+   "udio_hrane": 0.007040779544571657,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 10,
+   "grlo": true,
+   "korijen": false,
+   "kubit": 79,
+   "kut_hrane": 0.015019544524431187,
+   "porodica": 128,
+   "pritisak": 0.008613423641091897,
+   "roditelj": 93,
+   "udio_hrane": 0.004780869508104068,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 12,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 80,
+   "kut_hrane": -0.019856141263060408,
+   "porodica": 128,
+   "pritisak": 0.012172573095773354,
+   "roditelj": 81,
+   "udio_hrane": 0.006320406065494028,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 11,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 81,
+   "kut_hrane": 0.028452304384971937,
+   "porodica": 128,
+   "pritisak": 0.016316856402297672,
+   "roditelj": 82,
+   "udio_hrane": 0.009056649770446986,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 82,
+   "kut_hrane": -0.023703387791794386,
+   "porodica": 128,
+   "pritisak": 0.014531082182108121,
+   "roditelj": 83,
+   "udio_hrane": 0.007545022670176325,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 83,
+   "kut_hrane": 0.06449848741056209,
+   "porodica": 128,
+   "pritisak": 0.03698865803640895,
+   "roditelj": 96,
+   "udio_hrane": 0.020530506186682677,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 84,
+   "kut_hrane": -0.016178403155640144,
+   "porodica": 128,
+   "pritisak": 0.009917979146899306,
+   "roditelj": 83,
+   "udio_hrane": 0.005149745667107295,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 11,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 85,
+   "kut_hrane": 0.03053058751886842,
+   "porodica": 28,
+   "pritisak": 0.017508712323711803,
+   "roditelj": 77,
+   "udio_hrane": 0.009718187838255267,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 86,
+   "kut_hrane": -0.04212252197033572,
+   "porodica": 128,
+   "pritisak": 0.02582271504162348,
+   "roditelj": 87,
+   "udio_hrane": 0.013408015174151786,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 87,
+   "kut_hrane": 0.07215100422560251,
+   "porodica": 128,
+   "pritisak": 0.04137723114801725,
+   "roditelj": 97,
+   "udio_hrane": 0.022966377943097735,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 88,
+   "kut_hrane": -0.008729970142145198,
+   "porodica": 128,
+   "pritisak": 0.0053518051806407535,
+   "roditelj": 87,
+   "udio_hrane": 0.002778835802334129,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": true,
+   "korijen": false,
+   "kubit": 89,
+   "kut_hrane": 0.01373607777360322,
+   "porodica": 128,
+   "pritisak": 0.007877379825904654,
+   "roditelj": 88,
+   "udio_hrane": 0.004372329352727338,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 90,
+   "kut_hrane": -0.02945046152777703,
+   "porodica": 128,
+   "pritisak": 0.018054257919591046,
+   "roditelj": 91,
+   "udio_hrane": 0.009374373056966813,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 91,
+   "kut_hrane": 0.012796121462165766,
+   "porodica": 128,
+   "pritisak": 0.007338332726216687,
+   "roditelj": 98,
+   "udio_hrane": 0.0040731319662159465,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 92,
+   "kut_hrane": -0.054073737323502104,
+   "porodica": 128,
+   "pritisak": 0.033149266587687784,
+   "roditelj": 91,
+   "udio_hrane": 0.01721220517297615,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": true,
+   "korijen": false,
+   "kubit": 93,
+   "kut_hrane": 0.021591287243500745,
+   "porodica": 128,
+   "pritisak": 0.012382193326985619,
+   "roditelj": 92,
+   "udio_hrane": 0.006872720185040254,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 94,
+   "kut_hrane": -0.023167902778420665,
+   "porodica": 128,
+   "pritisak": 0.01420280941346555,
+   "roditelj": 93,
+   "udio_hrane": 0.0073745724965162095,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 11,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 95,
+   "kut_hrane": 0.013300869253150467,
+   "porodica": 128,
+   "pritisak": 0.0076277960017896995,
+   "roditelj": 94,
+   "udio_hrane": 0.004233798178115806,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 96,
+   "kut_hrane": -0.0329752053422642,
+   "porodica": 128,
+   "pritisak": 0.02021506052253884,
+   "roditelj": 103,
+   "udio_hrane": 0.010496333859383243,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 97,
+   "kut_hrane": -0.01524141891072455,
+   "porodica": 128,
+   "pritisak": 0.00934357201211318,
+   "roditelj": 107,
+   "udio_hrane": 0.0048514943187522065,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 98,
+   "kut_hrane": -0.012405642501229181,
+   "porodica": 128,
+   "pritisak": 0.007605132746873397,
+   "roditelj": 111,
+   "udio_hrane": 0.003948838652603057,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 12,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 99,
+   "kut_hrane": -0.0654045488789398,
+   "porodica": 128,
+   "pritisak": 0.04009548690641554,
+   "roditelj": 95,
+   "udio_hrane": 0.020818914509557505,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 100,
+   "kut_hrane": -0.049774062465052255,
+   "porodica": 128,
+   "pritisak": 0.030513401652545152,
+   "roditelj": 101,
+   "udio_hrane": 0.01584357615815567,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 101,
+   "kut_hrane": 0.031930142858886824,
+   "porodica": 128,
+   "pritisak": 0.01831133074087632,
+   "roditelj": 102,
+   "udio_hrane": 0.010163680139244442,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 102,
+   "kut_hrane": -0.07433464377784743,
+   "porodica": 128,
+   "pritisak": 0.04556997620768634,
+   "roditelj": 103,
+   "udio_hrane": 0.02366145200043924,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 103,
+   "kut_hrane": 0.038270774879223805,
+   "porodica": 128,
+   "pritisak": 0.02194756282864685,
+   "roditelj": 104,
+   "udio_hrane": 0.012181965995971204,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 104,
+   "kut_hrane": -0.033322091797191054,
+   "porodica": 128,
+   "pritisak": 0.02042771517041779,
+   "roditelj": 105,
+   "udio_hrane": 0.010606751247369709,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 105,
+   "kut_hrane": 0.02503171882029889,
+   "porodica": 128,
+   "pritisak": 0.01435521552023182,
+   "roditelj": 117,
+   "udio_hrane": 0.00796784356867399,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 106,
+   "kut_hrane": -0.033003525146414844,
+   "porodica": 128,
+   "pritisak": 0.020232421644295312,
+   "roditelj": 105,
+   "udio_hrane": 0.010505348333019183,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 107,
+   "kut_hrane": 0.033650371921290924,
+   "porodica": 128,
+   "pritisak": 0.0192978494498893,
+   "roditelj": 108,
+   "udio_hrane": 0.010711246056308339,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 108,
+   "kut_hrane": -0.012764232402633269,
+   "porodica": 128,
+   "pritisak": 0.007824962054512732,
+   "roditelj": 109,
+   "udio_hrane": 0.004062981363305649,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 3,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 109,
+   "kut_hrane": 0.012139548910850256,
+   "porodica": 128,
+   "pritisak": 0.006961800832962939,
+   "roditelj": 118,
+   "udio_hrane": 0.003864138432135305,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 110,
+   "kut_hrane": -0.02081039627347731,
+   "porodica": 128,
+   "pritisak": 0.012757567869552344,
+   "roditelj": 109,
+   "udio_hrane": 0.006624154869250144,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 111,
+   "kut_hrane": 0.15044274869663368,
+   "porodica": 128,
+   "pritisak": 0.08627606024580874,
+   "roditelj": 110,
+   "udio_hrane": 0.04788741421480209,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 112,
+   "kut_hrane": -0.26014671405497414,
+   "porodica": 128,
+   "pritisak": 0.1594798732798373,
+   "roditelj": 111,
+   "udio_hrane": 0.08280727094192596,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 15,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 113,
+   "kut_hrane": 0.2790471949279049,
+   "porodica": 128,
+   "pritisak": 0.16002826862443895,
+   "roditelj": 114,
+   "udio_hrane": 0.08882348085740746,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 14,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 114,
+   "kut_hrane": -0.04573919945304388,
+   "porodica": 128,
+   "pritisak": 0.02803987649504261,
+   "roditelj": 115,
+   "udio_hrane": 0.014559239372036098,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 13,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 115,
+   "kut_hrane": 0.03864493106371233,
+   "porodica": 128,
+   "pritisak": 0.02216213429715523,
+   "roditelj": 99,
+   "udio_hrane": 0.012301063608470709,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 116,
+   "kut_hrane": -0.12497654437502136,
+   "porodica": 128,
+   "pritisak": 0.07661539578650416,
+   "roditelj": 121,
+   "udio_hrane": 0.03978126961565651,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 117,
+   "kut_hrane": -0.010237447430689205,
+   "porodica": 128,
+   "pritisak": 0.006275946343916899,
+   "roditelj": 125,
+   "udio_hrane": 0.003258680726475221,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 2,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 118,
+   "kut_hrane": -0.013621907948728853,
+   "porodica": 128,
+   "pritisak": 0.008350749927342194,
+   "roditelj": 129,
+   "udio_hrane": 0.004335987968765955,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 16,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 119,
+   "kut_hrane": -0.05415497995255044,
+   "porodica": 128,
+   "pritisak": 0.03319907142275025,
+   "roditelj": 133,
+   "udio_hrane": 0.017238065504981796,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 120,
+   "kut_hrane": -0.1039367735721936,
+   "porodica": 128,
+   "pritisak": 0.06371721256838853,
+   "roditelj": 121,
+   "udio_hrane": 0.033084102566075364,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 121,
+   "kut_hrane": 0.45120507578834,
+   "porodica": 128,
+   "pritisak": 0.2587575449078496,
+   "roditelj": 122,
+   "udio_hrane": 0.14362303631973516,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 122,
+   "kut_hrane": -0.031274113106922664,
+   "porodica": 128,
+   "pritisak": 0.019172226000814863,
+   "roditelj": 123,
+   "udio_hrane": 0.009954859383563549,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 123,
+   "kut_hrane": 0.016635586133391392,
+   "porodica": 128,
+   "pritisak": 0.009540192823537075,
+   "roditelj": 124,
+   "udio_hrane": 0.0052952715287204605,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 124,
+   "kut_hrane": -0.035003264682873576,
+   "porodica": 128,
+   "pritisak": 0.021458338369884727,
+   "roditelj": 125,
+   "udio_hrane": 0.01114188519726659,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 3,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 125,
+   "kut_hrane": 0.12028418037476755,
+   "porodica": 128,
+   "pritisak": 0.06898069386885232,
+   "roditelj": 126,
+   "udio_hrane": 0.03828764376480281,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 2,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 126,
+   "kut_hrane": -0.018101211168766482,
+   "porodica": 128,
+   "pritisak": 0.011096733909913697,
+   "roditelj": 127,
+   "udio_hrane": 0.005761794466918819,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 1,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 127,
+   "kut_hrane": 0.08271640568118717,
+   "porodica": 128,
+   "pritisak": 0.04743628830032501,
+   "roditelj": 128,
+   "udio_hrane": 0.026329449677910944,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 0,
+   "grlo": false,
+   "korijen": true,
+   "kubit": 128,
+   "kut_hrane": -0.010723076136664492,
+   "porodica": 128,
+   "pritisak": 0.006573655291621017,
+   "roditelj": null,
+   "udio_hrane": 0.003413261144601796,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 1,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 129,
+   "kut_hrane": 0.027250140579756662,
+   "porodica": 128,
+   "pritisak": 0.015627438282895784,
+   "roditelj": 128,
+   "udio_hrane": 0.008673989146434639,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 2,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 130,
+   "kut_hrane": -0.06293399524232988,
+   "porodica": 128,
+   "pritisak": 0.03858094315240783,
+   "roditelj": 129,
+   "udio_hrane": 0.020032512862677248,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 17,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 131,
+   "kut_hrane": 0.18646683232611438,
+   "porodica": 128,
+   "pritisak": 0.10693518829580477,
+   "roditelj": 132,
+   "udio_hrane": 0.05935423617477745,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 16,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 132,
+   "kut_hrane": -0.03012447292431041,
+   "porodica": 128,
+   "pritisak": 0.01846745265279684,
+   "roditelj": 133,
+   "udio_hrane": 0.00958891754788393,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 15,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 133,
+   "kut_hrane": 0.05797393404781254,
+   "porodica": 128,
+   "pritisak": 0.03324695055048231,
+   "roditelj": 134,
+   "udio_hrane": 0.018453676348385798,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 14,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 134,
+   "kut_hrane": -0.009273320546642937,
+   "porodica": 128,
+   "pritisak": 0.005684899734499066,
+   "roditelj": 135,
+   "udio_hrane": 0.002951789607747721,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 13,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 135,
+   "kut_hrane": 0.026074505911096474,
+   "porodica": 128,
+   "pritisak": 0.014953234119656794,
+   "roditelj": 139,
+   "udio_hrane": 0.008299773008859696,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 136,
+   "kut_hrane": -0.015379862587609877,
+   "porodica": 128,
+   "pritisak": 0.009428443274570875,
+   "roditelj": 123,
+   "udio_hrane": 0.00489556230978444,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 2,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 137,
+   "kut_hrane": -0.015348158461370987,
+   "porodica": 128,
+   "pritisak": 0.00940900743409373,
+   "roditelj": 127,
+   "udio_hrane": 0.004885470572969783,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 138,
+   "kut_hrane": -0.0593003780733608,
+   "porodica": 128,
+   "pritisak": 0.03635339702421736,
+   "roditelj": 151,
+   "udio_hrane": 0.018875896595187232,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 12,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 139,
+   "kut_hrane": -0.030274695593071763,
+   "porodica": 128,
+   "pritisak": 0.018559544887230203,
+   "roditelj": 155,
+   "udio_hrane": 0.009636734908479582,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 140,
+   "kut_hrane": -0.017088061796085262,
+   "porodica": 128,
+   "pritisak": 0.010475634642311174,
+   "roditelj": 141,
+   "udio_hrane": 0.005439299005413482,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 141,
+   "kut_hrane": 0.012709078378176916,
+   "porodica": 128,
+   "pritisak": 0.007288415170048218,
+   "roditelj": 142,
+   "udio_hrane": 0.004045425292058369,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 142,
+   "kut_hrane": -0.03139517670010494,
+   "porodica": 128,
+   "pritisak": 0.019246442608046088,
+   "roditelj": 143,
+   "udio_hrane": 0.009993395122130402,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 143,
+   "kut_hrane": 0.023090389850425302,
+   "porodica": 128,
+   "pritisak": 0.013241900211831747,
+   "roditelj": 136,
+   "udio_hrane": 0.007349899365228233,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 144,
+   "kut_hrane": -0.013236934823265536,
+   "porodica": 128,
+   "pritisak": 0.008114746695519481,
+   "roditelj": 143,
+   "udio_hrane": 0.004213447217015908,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 145,
+   "kut_hrane": 0.02746182081993381,
+   "porodica": 128,
+   "pritisak": 0.01574883288192161,
+   "roditelj": 144,
+   "udio_hrane": 0.008741369059592784,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": -1,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 146,
+   "kut_hrane": -0.8018703378710157,
+   "porodica": null,
+   "pritisak": 0.4915771484375,
+   "roditelj": null,
+   "udio_hrane": 0.2552432559818808,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 3,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 147,
+   "kut_hrane": 0.015581657825934419,
+   "porodica": 128,
+   "pritisak": 0.008935784947872172,
+   "roditelj": 137,
+   "udio_hrane": 0.004959795729127956,
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "generacija": 4,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 148,
+   "kut_hrane": -0.01362805897175538,
+   "porodica": 128,
+   "pritisak": 0.00835452073942558,
+   "roditelj": 147,
+   "udio_hrane": 0.0043379459002054425,
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "generacija": 5,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 149,
+   "kut_hrane": 0.01567081298029422,
+   "porodica": 128,
+   "pritisak": 0.008986913736301061,
+   "roditelj": 148,
+   "udio_hrane": 0.004988174696164923,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 6,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 150,
+   "kut_hrane": -0.01678977054726311,
+   "porodica": 128,
+   "pritisak": 0.010292770712103744,
+   "roditelj": 149,
+   "udio_hrane": 0.005344349951951282,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 7,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 151,
+   "kut_hrane": 0.017866540417730965,
+   "porodica": 128,
+   "pritisak": 0.010246121736134067,
+   "roditelj": 150,
+   "udio_hrane": 0.005687096446866039,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 8,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 152,
+   "kut_hrane": -0.011989134126541736,
+   "porodica": 128,
+   "pritisak": 0.007349797202634664,
+   "roditelj": 151,
+   "udio_hrane": 0.003816259919261701,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 9,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 153,
+   "kut_hrane": 0.04292069294603922,
+   "porodica": 128,
+   "pritisak": 0.02461420256200887,
+   "roditelj": 152,
+   "udio_hrane": 0.013662080886583172,
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "generacija": 10,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 154,
+   "kut_hrane": -0.008372878768330276,
+   "porodica": 128,
+   "pritisak": 0.0051328945276570975,
+   "roditelj": 153,
+   "udio_hrane": 0.002665170087777888,
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "generacija": 11,
+   "grlo": false,
+   "korijen": false,
+   "kubit": 155,
+   "kut_hrane": 0.02963661460633636,
+   "porodica": 128,
+   "pritisak": 0.01699603583030855,
+   "roditelj": 154,
+   "udio_hrane": 0.009433627422215795,
+   "vratio_se": true
+  }
+ ],
+ "izbaceni47": [],
+ "korijeni": [
+  128,
+  28
+ ],
+ "kubita": 156,
+ "listovi": [
+  0,
+  6,
+  11,
+  12,
+  18,
+  20,
+  40,
+  42,
+  46,
+  52,
+  60,
+  64,
+  69,
+  70,
+  74,
+  75,
+  76,
+  78,
+  79,
+  80,
+  84,
+  85,
+  86,
+  90,
+  100,
+  106,
+  112,
+  113,
+  116,
+  119,
+  120,
+  130,
+  131,
+  138,
+  140,
+  145,
+  146
+ ],
+ "master": 47,
+ "plod": 14,
+ "plodovi": [
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 0,
+   "porodica": 28,
+   "pritisak": 0.015018717295600476,
+   "readout": 0.012939453125,
+   "roditelj": 1,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 1,
+   "porodica": 28,
+   "pritisak": 0.009812248627308603,
+   "readout": 0.0072021484375,
+   "roditelj": 2,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 2,
+   "porodica": 28,
+   "pritisak": 0.015780878478466556,
+   "readout": 0.0146484375,
+   "roditelj": 3,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 3,
+   "porodica": 28,
+   "pritisak": 0.017181607632344012,
+   "readout": 0.013916015625,
+   "roditelj": 16,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 4,
+   "porodica": 28,
+   "pritisak": 0.010979375382671921,
+   "readout": 0.006591796875,
+   "roditelj": 3,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 5,
+   "porodica": 28,
+   "pritisak": 0.011526407260691277,
+   "readout": 0.00634765625,
+   "roditelj": 4,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 6,
+   "porodica": 28,
+   "pritisak": 0.009593688994501054,
+   "readout": 0.0068359375,
+   "roditelj": 5,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 3,
+   "kubit": 7,
+   "porodica": 28,
+   "pritisak": 0.017202713818344192,
+   "readout": 0.0091552734375,
+   "roditelj": 17,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 8,
+   "porodica": 28,
+   "pritisak": 0.030266444216629787,
+   "readout": 0.0257568359375,
+   "roditelj": 7,
+   "stanje": "bolestan",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 5,
+   "kubit": 9,
+   "porodica": 28,
+   "pritisak": 0.011418651385449036,
+   "readout": 0.0081787109375,
+   "roditelj": 8,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 10,
+   "porodica": 28,
+   "pritisak": 0.007614105554541839,
+   "readout": 0.0045166015625,
+   "roditelj": 9,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 7,
+   "kubit": 11,
+   "porodica": 28,
+   "pritisak": 0.019178843842846877,
+   "readout": 0.0185546875,
+   "roditelj": 10,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 12,
+   "kubit": 12,
+   "porodica": 28,
+   "pritisak": 0.031449971957763306,
+   "readout": 0.0306396484375,
+   "roditelj": 13,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 11,
+   "kubit": 13,
+   "porodica": 28,
+   "pritisak": 0.006364080896590074,
+   "readout": 0.0050048828125,
+   "roditelj": 14,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 10,
+   "kubit": 14,
+   "porodica": 28,
+   "pritisak": 0.0239672443494776,
+   "readout": 0.0223388671875,
+   "roditelj": 15,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 15,
+   "porodica": 28,
+   "pritisak": 0.0076710226048802704,
+   "readout": 0.005126953125,
+   "roditelj": 19,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 16,
+   "porodica": 28,
+   "pritisak": 0.01740722005126502,
+   "readout": 0.0157470703125,
+   "roditelj": 23,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 2,
+   "kubit": 17,
+   "porodica": 28,
+   "pritisak": 0.011088428120200083,
+   "readout": 0.0052490234375,
+   "roditelj": 27,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 4,
+   "kubit": 18,
+   "porodica": 28,
+   "pritisak": 0.020874311651920052,
+   "readout": 0.0196533203125,
+   "roditelj": 31,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 19,
+   "porodica": 28,
+   "pritisak": 0.014452224418776943,
+   "readout": 0.011474609375,
+   "roditelj": 35,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 8,
+   "kubit": 20,
+   "porodica": 28,
+   "pritisak": 0.01044417097006095,
+   "readout": 0.009521484375,
+   "roditelj": 21,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 21,
+   "porodica": 28,
+   "pritisak": 0.00871181391316965,
+   "readout": 0.0040283203125,
+   "roditelj": 22,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 22,
+   "porodica": 28,
+   "pritisak": 0.014071420268283452,
+   "readout": 0.0123291015625,
+   "roditelj": 23,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 5,
+   "kubit": 23,
+   "porodica": 28,
+   "pritisak": 0.010309671010452895,
+   "readout": 0.00634765625,
+   "roditelj": 24,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 24,
+   "porodica": 28,
+   "pritisak": 0.01715088012311128,
+   "readout": 0.012939453125,
+   "roditelj": 25,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 3,
+   "kubit": 25,
+   "porodica": 28,
+   "pritisak": 0.009718765897190715,
+   "readout": 0.0035400390625,
+   "roditelj": 26,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 2,
+   "kubit": 26,
+   "porodica": 28,
+   "pritisak": 0.015326872442289058,
+   "readout": 0.0118408203125,
+   "roditelj": 27,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 1,
+   "kubit": 27,
+   "porodica": 28,
+   "pritisak": 0.024247853581062545,
+   "readout": 0.02001953125,
+   "roditelj": 28,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": null,
+   "djece": 2,
+   "generacija": 0,
+   "kubit": 28,
+   "porodica": 28,
+   "pritisak": 0.010112388433182837,
+   "readout": 0.0078125,
+   "roditelj": null,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 1,
+   "kubit": 29,
+   "porodica": 28,
+   "pritisak": 0.010944960674659263,
+   "readout": 0.0045166015625,
+   "roditelj": 28,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 2,
+   "kubit": 30,
+   "porodica": 28,
+   "pritisak": 0.007687252516434678,
+   "readout": 0.0062255859375,
+   "roditelj": 29,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 3,
+   "kubit": 31,
+   "porodica": 28,
+   "pritisak": 0.0212407327236315,
+   "readout": 0.0181884765625,
+   "roditelj": 30,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 32,
+   "porodica": 28,
+   "pritisak": 0.024114549908851063,
+   "readout": 0.021484375,
+   "roditelj": 31,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 5,
+   "kubit": 33,
+   "porodica": 28,
+   "pritisak": 0.010426089200894051,
+   "readout": 0.006103515625,
+   "roditelj": 32,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 34,
+   "porodica": 28,
+   "pritisak": 0.01635919792926742,
+   "readout": 0.0133056640625,
+   "roditelj": 33,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 7,
+   "kubit": 35,
+   "porodica": 28,
+   "pritisak": 0.02094749436005411,
+   "readout": 0.01806640625,
+   "roditelj": 34,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 36,
+   "porodica": 28,
+   "pritisak": 0.013163232138550238,
+   "readout": 0.008544921875,
+   "roditelj": 21,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 37,
+   "porodica": 28,
+   "pritisak": 0.013369837476625554,
+   "readout": 0.007080078125,
+   "roditelj": 25,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 2,
+   "kubit": 38,
+   "porodica": 28,
+   "pritisak": 0.013683995405996033,
+   "readout": 0.0069580078125,
+   "roditelj": 29,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 39,
+   "porodica": 28,
+   "pritisak": 0.01712659130015126,
+   "readout": 0.015380859375,
+   "roditelj": 33,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 40,
+   "porodica": 28,
+   "pritisak": 0.005757020031414289,
+   "readout": 0.0032958984375,
+   "roditelj": 41,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 41,
+   "porodica": 28,
+   "pritisak": 0.011940713719092277,
+   "readout": 0.0054931640625,
+   "roditelj": 36,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 8,
+   "kubit": 42,
+   "porodica": 28,
+   "pritisak": 0.008298453875860895,
+   "readout": 0.0030517578125,
+   "roditelj": 43,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 43,
+   "porodica": 28,
+   "pritisak": 0.030260504899561294,
+   "readout": 0.0235595703125,
+   "roditelj": 44,
+   "stanje": "bolestan",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 44,
+   "porodica": 28,
+   "pritisak": 0.007606185120704878,
+   "readout": 0.0048828125,
+   "roditelj": 45,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 5,
+   "kubit": 45,
+   "porodica": 28,
+   "pritisak": 0.011010110576952031,
+   "readout": 0.0047607421875,
+   "roditelj": 37,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 6,
+   "kubit": 46,
+   "porodica": 28,
+   "pritisak": 0.006360004068127409,
+   "readout": 0.0047607421875,
+   "roditelj": 45,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 5,
+   "kubit": 47,
+   "porodica": 28,
+   "pritisak": 0.0167411152675329,
+   "readout": 0.013671875,
+   "roditelj": 48,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 48,
+   "porodica": 28,
+   "pritisak": 0.006266243072786878,
+   "readout": 0.00390625,
+   "roditelj": 49,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 3,
+   "kubit": 49,
+   "porodica": 28,
+   "pritisak": 0.01072806708248357,
+   "readout": 0.0068359375,
+   "roditelj": 38,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 50,
+   "porodica": 28,
+   "pritisak": 0.00663368182332906,
+   "readout": 0.005126953125,
+   "roditelj": 49,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 5,
+   "kubit": 51,
+   "porodica": 28,
+   "pritisak": 0.014042627507269811,
+   "readout": 0.0113525390625,
+   "roditelj": 50,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 6,
+   "kubit": 52,
+   "porodica": 28,
+   "pritisak": 0.015156995359139433,
+   "readout": 0.013671875,
+   "roditelj": 51,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 7,
+   "kubit": 53,
+   "porodica": 28,
+   "pritisak": 0.009226892841998596,
+   "readout": 0.0068359375,
+   "roditelj": 39,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 54,
+   "porodica": 28,
+   "pritisak": 0.017817455019922906,
+   "readout": 0.0157470703125,
+   "roditelj": 53,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 55,
+   "porodica": 28,
+   "pritisak": 0.012644581501380703,
+   "readout": 0.0101318359375,
+   "roditelj": 54,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 56,
+   "porodica": 28,
+   "pritisak": 0.012280693948453103,
+   "readout": 0.0079345703125,
+   "roditelj": 43,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 57,
+   "porodica": 28,
+   "pritisak": 0.008601609820716047,
+   "readout": 0.0068359375,
+   "roditelj": 47,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 58,
+   "porodica": 28,
+   "pritisak": 0.014411861275152898,
+   "readout": 0.0120849609375,
+   "roditelj": 51,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 10,
+   "kubit": 59,
+   "porodica": 28,
+   "pritisak": 0.0057303992287415645,
+   "readout": 0.0035400390625,
+   "roditelj": 55,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 12,
+   "kubit": 60,
+   "porodica": 28,
+   "pritisak": 0.010030322866603728,
+   "readout": 0.007568359375,
+   "roditelj": 61,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 11,
+   "kubit": 61,
+   "porodica": 28,
+   "pritisak": 0.013366215161229988,
+   "readout": 0.0068359375,
+   "roditelj": 62,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 10,
+   "kubit": 62,
+   "porodica": 28,
+   "pritisak": 0.010647014144104378,
+   "readout": 0.0069580078125,
+   "roditelj": 63,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 9,
+   "kubit": 63,
+   "porodica": 28,
+   "pritisak": 0.022684749503363563,
+   "readout": 0.01708984375,
+   "roditelj": 56,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 64,
+   "porodica": 28,
+   "pritisak": 0.008611347438638853,
+   "readout": 0.0059814453125,
+   "roditelj": 63,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 65,
+   "porodica": 28,
+   "pritisak": 0.015030432199525115,
+   "readout": 0.0125732421875,
+   "roditelj": 66,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 66,
+   "porodica": 28,
+   "pritisak": 0.007976268655920757,
+   "readout": 0.0059814453125,
+   "roditelj": 67,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 67,
+   "porodica": 28,
+   "pritisak": 0.01068532328586054,
+   "readout": 0.0074462890625,
+   "roditelj": 57,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 68,
+   "porodica": 28,
+   "pritisak": 0.007594856519223217,
+   "readout": 0.0050048828125,
+   "roditelj": 67,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 9,
+   "kubit": 69,
+   "porodica": 28,
+   "pritisak": 0.009656628946058704,
+   "readout": 0.0067138671875,
+   "roditelj": 68,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 8,
+   "kubit": 70,
+   "porodica": 28,
+   "pritisak": 0.014162117269338123,
+   "readout": 0.011962890625,
+   "roditelj": 71,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 71,
+   "porodica": 28,
+   "pritisak": 0.00967579040783799,
+   "readout": 0.005859375,
+   "roditelj": 58,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 72,
+   "porodica": 28,
+   "pritisak": 0.03772372963492092,
+   "readout": 0.035888671875,
+   "roditelj": 71,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 73,
+   "porodica": 28,
+   "pritisak": 0.01351211861343686,
+   "readout": 0.0115966796875,
+   "roditelj": 72,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 74,
+   "porodica": 28,
+   "pritisak": 0.0074902526042559675,
+   "readout": 0.0057373046875,
+   "roditelj": 73,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 11,
+   "kubit": 75,
+   "porodica": 28,
+   "pritisak": 0.014194481348934154,
+   "readout": 0.0123291015625,
+   "roditelj": 59,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 12,
+   "kubit": 76,
+   "porodica": 128,
+   "pritisak": 0.01956143016904527,
+   "readout": 0.01611328125,
+   "roditelj": 81,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 10,
+   "kubit": 77,
+   "porodica": 28,
+   "pritisak": 0.007049768480639748,
+   "readout": 0.003662109375,
+   "roditelj": 65,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 78,
+   "porodica": 128,
+   "pritisak": 0.012684976420738917,
+   "readout": 0.010986328125,
+   "roditelj": 89,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 79,
+   "porodica": 128,
+   "pritisak": 0.008613423641091897,
+   "readout": 0.007080078125,
+   "roditelj": 93,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 12,
+   "kubit": 80,
+   "porodica": 128,
+   "pritisak": 0.012172573095773354,
+   "readout": 0.011474609375,
+   "roditelj": 81,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 11,
+   "kubit": 81,
+   "porodica": 128,
+   "pritisak": 0.016316856402297672,
+   "readout": 0.013671875,
+   "roditelj": 82,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 10,
+   "kubit": 82,
+   "porodica": 128,
+   "pritisak": 0.014531082182108121,
+   "readout": 0.013427734375,
+   "roditelj": 83,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 9,
+   "kubit": 83,
+   "porodica": 128,
+   "pritisak": 0.03698865803640895,
+   "readout": 0.03466796875,
+   "roditelj": 96,
+   "stanje": "otrov",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 84,
+   "porodica": 128,
+   "pritisak": 0.009917979146899306,
+   "readout": 0.0087890625,
+   "roditelj": 83,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 11,
+   "kubit": 85,
+   "porodica": 28,
+   "pritisak": 0.017508712323711803,
+   "readout": 0.014892578125,
+   "roditelj": 77,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 8,
+   "kubit": 86,
+   "porodica": 128,
+   "pritisak": 0.02582271504162348,
+   "readout": 0.008056640625,
+   "roditelj": 87,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 87,
+   "porodica": 128,
+   "pritisak": 0.04137723114801725,
+   "readout": 0.0218505859375,
+   "roditelj": 97,
+   "stanje": "bolestan",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 88,
+   "porodica": 128,
+   "pritisak": 0.0053518051806407535,
+   "readout": 0.0032958984375,
+   "roditelj": 87,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 89,
+   "porodica": 128,
+   "pritisak": 0.007877379825904654,
+   "readout": 0.00537109375,
+   "roditelj": 88,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 8,
+   "kubit": 90,
+   "porodica": 128,
+   "pritisak": 0.018054257919591046,
+   "readout": 0.0164794921875,
+   "roditelj": 91,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 91,
+   "porodica": 128,
+   "pritisak": 0.007338332726216687,
+   "readout": 0.004638671875,
+   "roditelj": 98,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 92,
+   "porodica": 128,
+   "pritisak": 0.033149266587687784,
+   "readout": 0.030517578125,
+   "roditelj": 91,
+   "stanje": "otrov",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 9,
+   "kubit": 93,
+   "porodica": 128,
+   "pritisak": 0.012382193326985619,
+   "readout": 0.0084228515625,
+   "roditelj": 92,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 10,
+   "kubit": 94,
+   "porodica": 128,
+   "pritisak": 0.01420280941346555,
+   "readout": 0.0113525390625,
+   "roditelj": 93,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 11,
+   "kubit": 95,
+   "porodica": 128,
+   "pritisak": 0.0076277960017896995,
+   "readout": 0.0052490234375,
+   "roditelj": 94,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 96,
+   "porodica": 128,
+   "pritisak": 0.02021506052253884,
+   "readout": 0.018798828125,
+   "roditelj": 103,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 97,
+   "porodica": 128,
+   "pritisak": 0.00934357201211318,
+   "readout": 0.0079345703125,
+   "roditelj": 107,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 98,
+   "porodica": 128,
+   "pritisak": 0.007605132746873397,
+   "readout": 0.005859375,
+   "roditelj": 111,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 12,
+   "kubit": 99,
+   "porodica": 128,
+   "pritisak": 0.04009548690641554,
+   "readout": 0.036865234375,
+   "roditelj": 95,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 100,
+   "porodica": 128,
+   "pritisak": 0.030513401652545152,
+   "readout": 0.029541015625,
+   "roditelj": 101,
+   "stanje": "bolestan",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 101,
+   "porodica": 128,
+   "pritisak": 0.01831133074087632,
+   "readout": 0.015869140625,
+   "roditelj": 102,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 102,
+   "porodica": 128,
+   "pritisak": 0.04556997620768634,
+   "readout": 0.04052734375,
+   "roditelj": 103,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 103,
+   "porodica": 128,
+   "pritisak": 0.02194756282864685,
+   "readout": 0.0157470703125,
+   "roditelj": 104,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 104,
+   "porodica": 128,
+   "pritisak": 0.02042771517041779,
+   "readout": 0.018310546875,
+   "roditelj": 105,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 5,
+   "kubit": 105,
+   "porodica": 128,
+   "pritisak": 0.01435521552023182,
+   "readout": 0.0054931640625,
+   "roditelj": 117,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 6,
+   "kubit": 106,
+   "porodica": 128,
+   "pritisak": 0.020232421644295312,
+   "readout": 0.0062255859375,
+   "roditelj": 105,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 5,
+   "kubit": 107,
+   "porodica": 128,
+   "pritisak": 0.0192978494498893,
+   "readout": 0.0113525390625,
+   "roditelj": 108,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 108,
+   "porodica": 128,
+   "pritisak": 0.007824962054512732,
+   "readout": 0.0064697265625,
+   "roditelj": 109,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 3,
+   "kubit": 109,
+   "porodica": 128,
+   "pritisak": 0.006961800832962939,
+   "readout": 0.004638671875,
+   "roditelj": 118,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 110,
+   "porodica": 128,
+   "pritisak": 0.012757567869552344,
+   "readout": 0.01123046875,
+   "roditelj": 109,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 5,
+   "kubit": 111,
+   "porodica": 128,
+   "pritisak": 0.08627606024580874,
+   "readout": 0.007568359375,
+   "roditelj": 110,
+   "stanje": "bolestan",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 6,
+   "kubit": 112,
+   "porodica": 128,
+   "pritisak": 0.1594798732798373,
+   "readout": 0.08251953125,
+   "roditelj": 111,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 15,
+   "kubit": 113,
+   "porodica": 128,
+   "pritisak": 0.16002826862443895,
+   "readout": 0.156982421875,
+   "roditelj": 114,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 14,
+   "kubit": 114,
+   "porodica": 128,
+   "pritisak": 0.02803987649504261,
+   "readout": 0.0242919921875,
+   "roditelj": 115,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 13,
+   "kubit": 115,
+   "porodica": 128,
+   "pritisak": 0.02216213429715523,
+   "readout": 0.01708984375,
+   "roditelj": 99,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 8,
+   "kubit": 116,
+   "porodica": 128,
+   "pritisak": 0.07661539578650416,
+   "readout": 0.0592041015625,
+   "roditelj": 121,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 117,
+   "porodica": 128,
+   "pritisak": 0.006275946343916899,
+   "readout": 0.0037841796875,
+   "roditelj": 125,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 2,
+   "kubit": 118,
+   "porodica": 128,
+   "pritisak": 0.008350749927342194,
+   "readout": 0.0064697265625,
+   "roditelj": 129,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 16,
+   "kubit": 119,
+   "porodica": 128,
+   "pritisak": 0.03319907142275025,
+   "readout": 0.017578125,
+   "roditelj": 133,
+   "stanje": "bolestan",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 0,
+   "generacija": 8,
+   "kubit": 120,
+   "porodica": 128,
+   "pritisak": 0.06371721256838853,
+   "readout": 0.01953125,
+   "roditelj": 121,
+   "stanje": "bolestan",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 121,
+   "porodica": 128,
+   "pritisak": 0.2587575449078496,
+   "readout": 0.1873779296875,
+   "roditelj": 122,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 122,
+   "porodica": 128,
+   "pritisak": 0.019172226000814863,
+   "readout": 0.008056640625,
+   "roditelj": 123,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 5,
+   "kubit": 123,
+   "porodica": 128,
+   "pritisak": 0.009540192823537075,
+   "readout": 0.0068359375,
+   "roditelj": 124,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 124,
+   "porodica": 128,
+   "pritisak": 0.021458338369884727,
+   "readout": 0.01806640625,
+   "roditelj": 125,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 3,
+   "kubit": 125,
+   "porodica": 128,
+   "pritisak": 0.06898069386885232,
+   "readout": 0.061767578125,
+   "roditelj": 126,
+   "stanje": "otrov",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 2,
+   "kubit": 126,
+   "porodica": 128,
+   "pritisak": 0.011096733909913697,
+   "readout": 0.007568359375,
+   "roditelj": 127,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 1,
+   "kubit": 127,
+   "porodica": 128,
+   "pritisak": 0.04743628830032501,
+   "readout": 0.0450439453125,
+   "roditelj": 128,
+   "stanje": "otrov",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": null,
+   "djece": 2,
+   "generacija": 0,
+   "kubit": 128,
+   "porodica": 128,
+   "pritisak": 0.006573655291621017,
+   "readout": 0.004638671875,
+   "roditelj": null,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 1,
+   "kubit": 129,
+   "porodica": 128,
+   "pritisak": 0.015627438282895784,
+   "readout": 0.0113525390625,
+   "roditelj": 128,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 2,
+   "kubit": 130,
+   "porodica": 128,
+   "pritisak": 0.03858094315240783,
+   "readout": 0.035888671875,
+   "roditelj": 129,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 17,
+   "kubit": 131,
+   "porodica": 128,
+   "pritisak": 0.10693518829580477,
+   "readout": 0.100341796875,
+   "roditelj": 132,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 16,
+   "kubit": 132,
+   "porodica": 128,
+   "pritisak": 0.01846745265279684,
+   "readout": 0.010986328125,
+   "roditelj": 133,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 15,
+   "kubit": 133,
+   "porodica": 128,
+   "pritisak": 0.03324695055048231,
+   "readout": 0.0179443359375,
+   "roditelj": 134,
+   "stanje": "bolestan",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 14,
+   "kubit": 134,
+   "porodica": 128,
+   "pritisak": 0.005684899734499066,
+   "readout": 0.0037841796875,
+   "roditelj": 135,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 13,
+   "kubit": 135,
+   "porodica": 128,
+   "pritisak": 0.014953234119656794,
+   "readout": 0.012939453125,
+   "roditelj": 139,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 136,
+   "porodica": 128,
+   "pritisak": 0.009428443274570875,
+   "readout": 0.0078125,
+   "roditelj": 123,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 2,
+   "kubit": 137,
+   "porodica": 128,
+   "pritisak": 0.00940900743409373,
+   "readout": 0.00732421875,
+   "roditelj": 127,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 8,
+   "kubit": 138,
+   "porodica": 128,
+   "pritisak": 0.03635339702421736,
+   "readout": 0.03564453125,
+   "roditelj": 151,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 12,
+   "kubit": 139,
+   "porodica": 128,
+   "pritisak": 0.018559544887230203,
+   "readout": 0.014404296875,
+   "roditelj": 155,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 10,
+   "kubit": 140,
+   "porodica": 128,
+   "pritisak": 0.010475634642311174,
+   "readout": 0.0098876953125,
+   "roditelj": 141,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 141,
+   "porodica": 128,
+   "pritisak": 0.007288415170048218,
+   "readout": 0.0059814453125,
+   "roditelj": 142,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 142,
+   "porodica": 128,
+   "pritisak": 0.019246442608046088,
+   "readout": 0.017822265625,
+   "roditelj": 143,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 143,
+   "porodica": 128,
+   "pritisak": 0.013241900211831747,
+   "readout": 0.01123046875,
+   "roditelj": 136,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 144,
+   "porodica": 128,
+   "pritisak": 0.008114746695519481,
+   "readout": 0.005126953125,
+   "roditelj": 143,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 0,
+   "generacija": 9,
+   "kubit": 145,
+   "porodica": 128,
+   "pritisak": 0.01574883288192161,
+   "readout": 0.0133056640625,
+   "roditelj": 144,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": null,
+   "djece": 0,
+   "generacija": null,
+   "kubit": 146,
+   "porodica": null,
+   "pritisak": 0.4915771484375,
+   "readout": 0.4915771484375,
+   "roditelj": null,
+   "stanje": "otrov",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 3,
+   "kubit": 147,
+   "porodica": 128,
+   "pritisak": 0.008935784947872172,
+   "readout": 0.006103515625,
+   "roditelj": 137,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 4,
+   "kubit": 148,
+   "porodica": 128,
+   "pritisak": 0.00835452073942558,
+   "readout": 0.0059814453125,
+   "roditelj": 147,
+   "stanje": "zdrav",
+   "vratio_se": false
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 5,
+   "kubit": 149,
+   "porodica": 128,
+   "pritisak": 0.008986913736301061,
+   "readout": 0.0072021484375,
+   "roditelj": 148,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 6,
+   "kubit": 150,
+   "porodica": 128,
+   "pritisak": 0.010292770712103744,
+   "readout": 0.0074462890625,
+   "roditelj": 149,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": true,
+   "djece": 2,
+   "generacija": 7,
+   "kubit": 151,
+   "porodica": 128,
+   "pritisak": 0.010246121736134067,
+   "readout": 0.0069580078125,
+   "roditelj": 150,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 8,
+   "kubit": 152,
+   "porodica": 128,
+   "pritisak": 0.007349797202634664,
+   "readout": 0.0062255859375,
+   "roditelj": 151,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 9,
+   "kubit": 153,
+   "porodica": 128,
+   "pritisak": 0.02461420256200887,
+   "readout": 0.02197265625,
+   "roditelj": 152,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 1,
+   "bolje_od_roditelja": true,
+   "djece": 1,
+   "generacija": 10,
+   "kubit": 154,
+   "porodica": 128,
+   "pritisak": 0.0051328945276570975,
+   "readout": 0.0023193359375,
+   "roditelj": 153,
+   "stanje": "zdrav",
+   "vratio_se": true
+  },
+  {
+   "bit": 0,
+   "bolje_od_roditelja": false,
+   "djece": 1,
+   "generacija": 11,
+   "kubit": 155,
+   "porodica": 128,
+   "pritisak": 0.01699603583030855,
+   "readout": 0.0130615234375,
+   "roditelj": 154,
+   "stanje": "zdrav",
+   "vratio_se": true
+  }
+ ],
+ "povratak": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  39,
+  58,
+  60,
+  70,
+  71,
+  72,
+  80,
+  85,
+  86,
+  87,
+  94,
+  95,
+  97,
+  99,
+  100,
+  101,
+  102,
+  106,
+  107,
+  112,
+  113,
+  114,
+  115,
+  116,
+  119,
+  120,
+  121,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155
+ ],
+ "prezivljavanje": 0.024051448652854024,
+ "qp": 1,
+ "roditelj": {
+  "0": 1,
+  "1": 2,
+  "10": 9,
+  "100": 101,
+  "101": 102,
+  "102": 103,
+  "103": 104,
+  "104": 105,
+  "105": 117,
+  "106": 105,
+  "107": 108,
+  "108": 109,
+  "109": 118,
+  "11": 10,
+  "110": 109,
+  "111": 110,
+  "112": 111,
+  "113": 114,
+  "114": 115,
+  "115": 99,
+  "116": 121,
+  "117": 125,
+  "118": 129,
+  "119": 133,
+  "12": 13,
+  "120": 121,
+  "121": 122,
+  "122": 123,
+  "123": 124,
+  "124": 125,
+  "125": 126,
+  "126": 127,
+  "127": 128,
+  "128": null,
+  "129": 128,
+  "13": 14,
+  "130": 129,
+  "131": 132,
+  "132": 133,
+  "133": 134,
+  "134": 135,
+  "135": 139,
+  "136": 123,
+  "137": 127,
+  "138": 151,
+  "139": 155,
+  "14": 15,
+  "140": 141,
+  "141": 142,
+  "142": 143,
+  "143": 136,
+  "144": 143,
+  "145": 144,
+  "147": 137,
+  "148": 147,
+  "149": 148,
+  "15": 19,
+  "150": 149,
+  "151": 150,
+  "152": 151,
+  "153": 152,
+  "154": 153,
+  "155": 154,
+  "16": 23,
+  "17": 27,
+  "18": 31,
+  "19": 35,
+  "2": 3,
+  "20": 21,
+  "21": 22,
+  "22": 23,
+  "23": 24,
+  "24": 25,
+  "25": 26,
+  "26": 27,
+  "27": 28,
+  "28": null,
+  "29": 28,
+  "3": 16,
+  "30": 29,
+  "31": 30,
+  "32": 31,
+  "33": 32,
+  "34": 33,
+  "35": 34,
+  "36": 21,
+  "37": 25,
+  "38": 29,
+  "39": 33,
+  "4": 3,
+  "40": 41,
+  "41": 36,
+  "42": 43,
+  "43": 44,
+  "44": 45,
+  "45": 37,
+  "46": 45,
+  "47": 48,
+  "48": 49,
+  "49": 38,
+  "5": 4,
+  "50": 49,
+  "51": 50,
+  "52": 51,
+  "53": 39,
+  "54": 53,
+  "55": 54,
+  "56": 43,
+  "57": 47,
+  "58": 51,
+  "59": 55,
+  "6": 5,
+  "60": 61,
+  "61": 62,
+  "62": 63,
+  "63": 56,
+  "64": 63,
+  "65": 66,
+  "66": 67,
+  "67": 57,
+  "68": 67,
+  "69": 68,
+  "7": 17,
+  "70": 71,
+  "71": 58,
+  "72": 71,
+  "73": 72,
+  "74": 73,
+  "75": 59,
+  "76": 81,
+  "77": 65,
+  "78": 89,
+  "79": 93,
+  "8": 7,
+  "80": 81,
+  "81": 82,
+  "82": 83,
+  "83": 96,
+  "84": 83,
+  "85": 77,
+  "86": 87,
+  "87": 97,
+  "88": 87,
+  "89": 88,
+  "9": 8,
+  "90": 91,
+  "91": 98,
+  "92": 91,
+  "93": 92,
+  "94": 93,
+  "95": 94,
+  "96": 103,
+  "97": 107,
+  "98": 111,
+  "99": 95
+ },
+ "seed": 418,
+ "sha256": "3b47d2d6e13689d22e4fe03fadcdf1d185ec7235cf2a77570bab7975fb3a03cb",
+ "sha256_lanac": {
+  "master46_sirenje_json": "e2e699d43360112e71611e8bb70fb4817975bdb56ff33660a96b26e0f9804065",
+  "sirenje3_traga_json": "f4b1cfea8d15f981986a51e9bdb3e77e77602d1f5de257970da822789a8c3dff"
+ },
+ "suma": 3.727560049198519,
+ "suma_cz": 0.8205776273235191,
+ "suma_readout": 2.906982421875,
+ "vaga_aktivna": [
+  78,
+  0,
+  78
+ ],
+ "vrata": {
+  "barrier": 4,
+  "cz": 166,
+  "h": 312,
+  "measure": 156,
+  "rz": 312,
+  "x": 78
+ },
+ "zakljucano": false
+}
