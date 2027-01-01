@@ -1,0 +1,68 @@
+{
+ "delta": {
+  "disanje": 0,
+  "grana_A": 0,
+  "grana_B": -2,
+  "koza_postotak": -0.13893391378509534,
+  "kubita": -2,
+  "prezivljavanje": 0.007881405489607807,
+  "suma_ukupno": -0.024975838850302523
+ },
+ "flesh": {
+  "cip": "ibm_kingston",
+  "cip_uklonjeno": 70,
+  "cip_ukupno": 156,
+  "cip_zivo_aktivno": 86,
+  "disanje_dubina": 78,
+  "grana_A": 47,
+  "grana_B": 39,
+  "grlo_iste_veze": [
+   [
+    56,
+    63
+   ],
+   [
+    65,
+    66
+   ],
+   [
+    78,
+    89
+   ],
+   [
+    79,
+    93
+   ]
+  ],
+  "koza_postotak_bola": 79.55332094819337,
+  "koza_readout_suma": 0.905029296875,
+  "lokalni_dobri": 20000,
+  "mozak_korijeni": [
+   128,
+   28
+  ],
+  "prezivljavanje": 0.3177422034037694,
+  "stablo_veze_A": 46,
+  "stablo_veze_B": 38,
+  "suma_ukupno_sum": 1.137638612804577,
+  "zivci_cz_suma": 0.23260931592957704,
+  "zivci_postotak_bola": 20.446679051806633
+ },
+ "novi_par": [
+  39,
+  33
+ ],
+ "qp": 1,
+ "seed": 418,
+ "sha256": "02249dea80770782427faa7410ce2edb62c3c8af401caf181269feb38955142d",
+ "sha256_lanac": {
+  "master35_json": "471c906a3507c6b6498182c5a1f64f84d1143b25f8f7bcabdfab368a1335b2b1",
+  "par32_json": "f6dd25a9bd922d2324175db87d5e75dc63ba8439b3625ba26aad10107e3addae"
+ },
+ "sljedeci": "master36",
+ "vaga": [
+  43,
+  0,
+  43
+ ]
+}
