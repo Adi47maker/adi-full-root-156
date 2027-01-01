@@ -1,0 +1,700 @@
+{
+ "bfs": {
+  "ibm_fez": {
+   "centar": 78,
+   "ekscentricitet": 16,
+   "veza": 176,
+   "zbir_udaljenosti": 1438
+  },
+  "ibm_kingston": {
+   "centar": 78,
+   "ekscentricitet": 16,
+   "veza": 176,
+   "zbir_udaljenosti": 1438
+  }
+ },
+ "delta_master38": {
+  "disanje": 0,
+  "grana_A": -2,
+  "grana_B": 0,
+  "koza_postotak": -0.01398664547775752,
+  "kubita": -2,
+  "prezivljavanje": 0.006080716646026829,
+  "suma_ukupno": -0.018217968097602233
+ },
+ "fali_jos": [
+  "USB ili drugi disk",
+  "RU dolazak",
+  "A B dokaz",
+  "P Pi prije F",
+  "svjeza kalibracija na dan slanja",
+  "slanje samo na komandu"
+ ],
+ "flesh": {
+  "cip": "ibm_kingston",
+  "cip_uklonjeno": 76,
+  "cip_ukupno": 156,
+  "cip_zivo_aktivno": 80,
+  "disanje_dubina": 78,
+  "grana_A": 41,
+  "grana_B": 39,
+  "grlo_iste_veze": [
+   [
+    56,
+    63
+   ],
+   [
+    65,
+    66
+   ],
+   [
+    78,
+    89
+   ],
+   [
+    79,
+    93
+   ]
+  ],
+  "koza_postotak_bola": 79.56140085867003,
+  "koza_readout_suma": 0.861328125,
+  "mozak_korijeni": [
+   128,
+   28
+  ],
+  "prezivljavanje": 0.3357819954543834,
+  "stablo_veze_A": 40,
+  "stablo_veze_B": 38,
+  "suma_ukupno_sum": 1.082595474318045,
+  "zivci_cz_suma": 0.22126734931804506,
+  "zivci_postotak_bola": 20.43859914132997
+ },
+ "grane": [
+  41,
+  39
+ ],
+ "greske": [],
+ "hamming": {
+  "A": {
+   "dozvoljenih": 2,
+   "najmanja": 41,
+   "najveca": 41
+  },
+  "B": {
+   "dozvoljenih": 2,
+   "najmanja": 39,
+   "najveca": 39
+  },
+  "PUNO": {
+   "dozvoljenih": 4,
+   "najmanja": 39,
+   "najveca": 80
+  }
+ },
+ "iste_grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "kazna": 10,
+ "kola": [
+  {
+   "cz": 40,
+   "dubina": 78,
+   "kolo": "A",
+   "kubita": 41,
+   "lokalni_dobri": 20000,
+   "najgore_cz_veze": [
+    [
+     125,
+     126,
+     1,
+     0.005906583971754226
+    ],
+    [
+     124,
+     125,
+     1,
+     0.004597469315384128
+    ],
+    [
+     61,
+     76,
+     1,
+     0.004169833656668065
+    ],
+    [
+     61,
+     62,
+     1,
+     0.003966794682584457
+    ],
+    [
+     117,
+     125,
+     1,
+     0.003922178200566284
+    ]
+   ],
+   "nivo": 1,
+   "ocekivani_cz": 40,
+   "posteno": true,
+   "prezivljavanje": 0.5396721469906179,
+   "seed": 418,
+   "shots": 20000,
+   "suma_cz": 0.08809009142952776,
+   "suma_readout": 0.5223388671875,
+   "suma_ukupno": 0.6104289586170277
+  },
+  {
+   "cz": 38,
+   "dubina": 61,
+   "kolo": "B",
+   "kubita": 39,
+   "lokalni_dobri": 20000,
+   "najgore_cz_veze": [
+    [
+     29,
+     38,
+     1,
+     0.009213906951714201
+    ],
+    [
+     7,
+     17,
+     1,
+     0.008608849800936957
+    ],
+    [
+     37,
+     45,
+     1,
+     0.008539723302070007
+    ],
+    [
+     7,
+     8,
+     1,
+     0.0074860309607514275
+    ],
+    [
+     42,
+     43,
+     1,
+     0.0056933122042415185
+    ]
+   ],
+   "nivo": 1,
+   "ocekivani_cz": 38,
+   "posteno": true,
+   "prezivljavanje": 0.6280002872340468,
+   "seed": 418,
+   "shots": 20000,
+   "suma_cz": 0.12390489682053907,
+   "suma_readout": 0.3389892578125,
+   "suma_ukupno": 0.46289415463303907
+  },
+  {
+   "cz": 82,
+   "dubina": 78,
+   "kolo": "PUNO",
+   "kubita": 80,
+   "lokalni_dobri": 20000,
+   "najgore_cz_veze": [
+    [
+     29,
+     38,
+     1,
+     0.009213906951714201
+    ],
+    [
+     7,
+     17,
+     1,
+     0.008608849800936957
+    ],
+    [
+     37,
+     45,
+     1,
+     0.008539723302070007
+    ],
+    [
+     7,
+     8,
+     1,
+     0.0074860309607514275
+    ],
+    [
+     125,
+     126,
+     1,
+     0.005906583971754226
+    ]
+   ],
+   "nivo": 1,
+   "ocekivani_cz": 82,
+   "posteno": true,
+   "prezivljavanje": 0.3357819954543834,
+   "seed": 418,
+   "shots": 20000,
+   "suma_cz": 0.22126734931804506,
+   "suma_readout": 0.861328125,
+   "suma_ukupno": 1.082595474318045
+  }
+ ],
+ "korijeni": [
+  128,
+  28
+ ],
+ "kubita": 80,
+ "master39_izbaceni": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  39,
+  48,
+  58,
+  60,
+  70,
+  71,
+  72,
+  80,
+  84,
+  85,
+  86,
+  87,
+  94,
+  95,
+  97,
+  99,
+  100,
+  101,
+  102,
+  106,
+  107,
+  108,
+  112,
+  113,
+  114,
+  115,
+  116,
+  119,
+  120,
+  121,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  138,
+  139,
+  140,
+  141,
+  145,
+  146,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155
+ ],
+ "natpis": [
+  "FULL ROOT QVANTUM 0101/1010",
+  "156 qubits ibm_kingston + ibm_fez BFS",
+  "seed 418 | vaga 78|0|78",
+  "Heron r2 | Python | Qiskit | SHA-256",
+  "qp = 1"
+ ],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "90d58334643307be941f6ee8aeeb20ce4465d00e1a7d99e69f0bb0b029847518",
+ "sha256_izbaceni": "f5247dbbdc2f231a8704c1704933c39aceb257f229a6535d292caf2a7d28c4c5",
+ "sha256_lanac": {
+  "kalibracija_json": "f4b96fe1ef7aa03cb8ae877022f9451b0a295c355d54d225313dce83f4432a81",
+  "master38_json": "a13a6771421278477345b9f9ba8e0ba29dda84e1c8fba1ff18e11f1159a44a69",
+  "par35_json": "3374df7b124cbff98ad483545e4f6482c10990d36f25fcbb00153db2fa55ff6e"
+ },
+ "sigurni_bit0": [
+  125,
+  127,
+  83,
+  8,
+  103,
+  54,
+  81,
+  52,
+  26,
+  129,
+  143,
+  111,
+  37,
+  38,
+  61,
+  123,
+  57,
+  147,
+  74,
+  105,
+  17,
+  50,
+  68,
+  44,
+  46,
+  91,
+  109,
+  10,
+  59,
+  40,
+  42
+ ],
+ "sigurni_bit1": [
+  92,
+  43,
+  27,
+  96,
+  104,
+  124,
+  142,
+  90,
+  76,
+  47,
+  82,
+  75,
+  73,
+  51,
+  110,
+  55,
+  7,
+  9,
+  122,
+  136,
+  126,
+  67,
+  137,
+  62,
+  49,
+  53,
+  69,
+  118,
+  64,
+  148,
+  98,
+  41,
+  144,
+  45,
+  29,
+  117,
+  77,
+  25,
+  88
+ ],
+ "slabe_tacke": [
+  {
+   "bit": 0,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 125,
+   "readout": 0.061767578125,
+   "siguran": true
+  },
+  {
+   "bit": 0,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 127,
+   "readout": 0.0450439453125,
+   "siguran": true
+  },
+  {
+   "bit": 0,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 83,
+   "readout": 0.03466796875,
+   "siguran": true
+  },
+  {
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 92,
+   "readout": 0.030517578125,
+   "siguran": true
+  },
+  {
+   "bit": 0,
+   "grana": "B",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 8,
+   "readout": 0.0257568359375,
+   "siguran": true
+  },
+  {
+   "bit": 1,
+   "grana": "B",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 43,
+   "readout": 0.0235595703125,
+   "siguran": true
+  },
+  {
+   "bit": 1,
+   "grana": "B",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 27,
+   "readout": 0.02001953125,
+   "siguran": true
+  },
+  {
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 96,
+   "readout": 0.018798828125,
+   "siguran": true
+  },
+  {
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 104,
+   "readout": 0.018310546875,
+   "siguran": true
+  },
+  {
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 124,
+   "readout": 0.01806640625,
+   "siguran": true
+  },
+  {
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 142,
+   "readout": 0.017822265625,
+   "siguran": true
+  },
+  {
+   "bit": 0,
+   "grana": "A",
+   "grlo": true,
+   "korijen": false,
+   "kubit": 63,
+   "readout": 0.01708984375,
+   "siguran": false
+  },
+  {
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 90,
+   "readout": 0.0164794921875,
+   "siguran": true
+  },
+  {
+   "bit": 1,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 76,
+   "readout": 0.01611328125,
+   "siguran": true
+  },
+  {
+   "bit": 0,
+   "grana": "A",
+   "grlo": false,
+   "korijen": false,
+   "kubit": 103,
+   "readout": 0.0157470703125,
+   "siguran": true
+  }
+ ],
+ "smjer_ld_dl": {
+  "dl_hamming_ogledalo": 80,
+  "dl_nula": 40,
+  "dl_sha256_maska": "161f98687384bcaa01649d63cf5ce1fbac22133093bfcbec870701ea0e81d707",
+  "dl_sha256_ogledalo": "32fe6de7777a6741f20a2c80766a2e2a6c6e9d0cf56f62bc970c42267930263a",
+  "dl_tezina": 40,
+  "hamming_isti_u_oba_smjera": true,
+  "ld_hamming_ogledalo": 80,
+  "ld_nula": 40,
+  "ld_sha256_maska": "d7c1d9c18c0636d8674bc765bc01a75bddf8886f94d9caac2748169e92ba81a7",
+  "ld_sha256_ogledalo": "f14f0dfc36537eca46392da9fad07e78a8ebd95b6ac8331a7ff21038e11380c0",
+  "ld_tezina": 40,
+  "vaga_ista_u_oba_smjera": true
+ },
+ "spirala": {
+  "A_velicina": 41,
+  "B_velicina": 39,
+  "iste_grlo": [
+   [
+    56,
+    63
+   ],
+   [
+    65,
+    66
+   ],
+   [
+    78,
+    89
+   ],
+   [
+    79,
+    93
+   ]
+  ],
+  "korijeni": [
+   128,
+   28
+  ],
+  "najveci_skok_A": 18,
+  "najveci_skok_B": 14,
+  "razlika_A_B": 2,
+  "zabranjene": [
+   [
+    84,
+    85
+   ],
+   [
+    85,
+    86
+   ],
+   [
+    131,
+    138
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    11,
+    18
+   ]
+  ]
+ },
+ "sve_posteno": true,
+ "vaga_aktivna": [
+  40,
+  0,
+  40
+ ],
+ "vaga_cijela": [
+  78,
+  0,
+  78
+ ],
+ "veza_par35": {
+  "par35_greske": [],
+  "par35_grupa": "AA",
+  "par35_izbaceni_jednaki": true,
+  "par35_novi_par": [
+   149,
+   150
+  ],
+  "par35_sha256": "ee288a60633e39a39bcfa59db1ccbec024f5bbc1ee71d23e98faf18b20454708",
+  "par35_smjer": {
+   "dl_hamming_ogledalo": 80,
+   "dl_nula": 40,
+   "dl_sha256_maska": "161f98687384bcaa01649d63cf5ce1fbac22133093bfcbec870701ea0e81d707",
+   "dl_sha256_ogledalo": "32fe6de7777a6741f20a2c80766a2e2a6c6e9d0cf56f62bc970c42267930263a",
+   "dl_tezina": 40,
+   "hamming_isti_u_oba_smjera": true,
+   "ld_hamming_ogledalo": 80,
+   "ld_nula": 40,
+   "ld_sha256_maska": "d7c1d9c18c0636d8674bc765bc01a75bddf8886f94d9caac2748169e92ba81a7",
+   "ld_sha256_ogledalo": "f14f0dfc36537eca46392da9fad07e78a8ebd95b6ac8331a7ff21038e11380c0",
+   "ld_tezina": 40,
+   "vaga_ista_u_oba_smjera": true
+  }
+ },
+ "zabranjene": [
+  [
+   84,
+   85
+  ],
+  [
+   85,
+   86
+  ],
+  [
+   131,
+   138
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   18
+  ]
+ ]
+}
