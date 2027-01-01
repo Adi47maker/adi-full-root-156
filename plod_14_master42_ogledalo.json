@@ -1,0 +1,58 @@
+{
+ "cz_broj": 74,
+ "greske": [],
+ "grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "hamming": [
+  36,
+  36,
+  36
+ ],
+ "korijeni": [
+  128,
+  28
+ ],
+ "kubita": 72,
+ "kut": [
+  3.8510861166685117e-16,
+  3.8510861166685117e-16,
+  -3.8510861166685117e-16
+ ],
+ "master": 42,
+ "nahranjeno": 72,
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "d8770f8e7b99d185d1d576c64afc74f60b817817872781464eb7842abf714c99",
+ "sha256_lanac": {
+  "flesh_hrana2_json": "87f4e4d787c0dca8f5f02fdc9a1876bb29cfbf980f97d8eee074aa1de8d766ad",
+  "master42_json": "32936ac6840fa8fe09d1f2bad805a85fc983b6eeafca868f886f29a2e5a8e84f"
+ },
+ "vaga_desno_lijevo": [
+  36,
+  0,
+  36
+ ],
+ "vaga_lijevo_desno": [
+  36,
+  0,
+  36
+ ],
+ "zakljucano": true
+}

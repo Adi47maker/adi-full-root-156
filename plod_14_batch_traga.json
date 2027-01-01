@@ -1,0 +1,16 @@
+{
+ "batch_cijelih": 0,
+ "batch_top10": [],
+ "greske": [
+  "nema batcha ni bez sigurni filtera"
+ ],
+ "par38_cijelih": 0,
+ "par38_top10": [],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "36b54f7ed617f4f5bb77deca76eba562c0b17cd8345d8fd6200ae7a16f9694ad",
+ "sha256_lanac": {
+  "master41_json": "6b578d30d0fdb7f8e998e465aaf8e2b7880e5350983dbe85e0d8adedc7692c6a"
+ }
+}

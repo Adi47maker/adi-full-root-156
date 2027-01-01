@@ -1,0 +1,137 @@
+{
+ "greske": [
+  "nema most kubita"
+ ],
+ "grlo_sada": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "most_kubiti": [],
+ "parovi_povratka_top10": [],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "55c4dfbf85234a0a4ef988476cd6dc1a81f7223d3eb33c3be8db17fe2e7e7fee",
+ "sha256_lanac": {
+  "grlo_max_traga_json": "1a5eaec7ef2356aa30bf6625aed21b70e7f4a4de5a751b729247bbb8f9ca4825",
+  "master41_json": "6b578d30d0fdb7f8e998e465aaf8e2b7880e5350983dbe85e0d8adedc7692c6a"
+ },
+ "zabranjene_zive": [
+  {
+   "bitovi": [
+    1,
+    0
+   ],
+   "cz_greska": 0.05446599302796404,
+   "grane": null,
+   "oba_aktivna": false,
+   "readout": [
+    0.0087890625,
+    0.014892578125
+   ],
+   "veza": [
+    84,
+    85
+   ]
+  },
+  {
+   "bitovi": [
+    0,
+    1
+   ],
+   "cz_greska": 0.03968964551180584,
+   "grane": null,
+   "oba_aktivna": false,
+   "readout": [
+    0.014892578125,
+    0.008056640625
+   ],
+   "veza": [
+    85,
+    86
+   ]
+  },
+  {
+   "bitovi": [
+    0,
+    1
+   ],
+   "cz_greska": 0.01755930380258658,
+   "grane": null,
+   "oba_aktivna": false,
+   "readout": [
+    0.100341796875,
+    0.03564453125
+   ],
+   "veza": [
+    131,
+    138
+   ]
+  },
+  {
+   "bitovi": [
+    0,
+    1
+   ],
+   "cz_greska": 0.01071198705818946,
+   "grane": null,
+   "oba_aktivna": false,
+   "readout": [
+    0.0068359375,
+    0.0091552734375
+   ],
+   "veza": [
+    6,
+    7
+   ]
+  },
+  {
+   "bitovi": [
+    1,
+    0
+   ],
+   "cz_greska": 0.0013636570160275863,
+   "grane": null,
+   "oba_aktivna": false,
+   "readout": [
+    0.0185546875,
+    0.0306396484375
+   ],
+   "veza": [
+    11,
+    12
+   ]
+  },
+  {
+   "bitovi": [
+    1,
+    0
+   ],
+   "cz_greska": 0.002189639971363039,
+   "grane": null,
+   "oba_aktivna": false,
+   "readout": [
+    0.0185546875,
+    0.0196533203125
+   ],
+   "veza": [
+    11,
+    18
+   ]
+  }
+ ]
+}

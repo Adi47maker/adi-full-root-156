@@ -1,0 +1,349 @@
+{
+ "greske": [],
+ "najtezi_otkucaj": {
+  "kubita": 8,
+  "najveci": [
+   92,
+   96,
+   90
+  ],
+  "otkucaj": 8,
+  "pritisak": 0.124088
+ },
+ "otkucaji": [
+  {
+   "kubita": 2,
+   "najveci": [
+    28,
+    128
+   ],
+   "otkucaj": 0,
+   "pritisak": 0.016686
+  },
+  {
+   "kubita": 4,
+   "najveci": [
+    127,
+    27,
+    129
+   ],
+   "otkucaj": 1,
+   "pritisak": 0.094902
+  },
+  {
+   "kubita": 6,
+   "najveci": [
+    26,
+    38,
+    126
+   ],
+   "otkucaj": 2,
+   "pritisak": 0.068956
+  },
+  {
+   "kubita": 6,
+   "najveci": [
+    125,
+    7,
+    49
+   ],
+   "otkucaj": 3,
+   "pritisak": 0.118743
+  },
+  {
+   "kubita": 7,
+   "najveci": [
+    8,
+    124,
+    37
+   ],
+   "otkucaj": 4,
+   "pritisak": 0.098158
+  },
+  {
+   "kubita": 6,
+   "najveci": [
+    51,
+    45,
+    111
+   ],
+   "otkucaj": 5,
+   "pritisak": 0.057777
+  },
+  {
+   "kubita": 6,
+   "najveci": [
+    104,
+    52,
+    136
+   ],
+   "otkucaj": 6,
+   "pritisak": 0.066584
+  },
+  {
+   "kubita": 6,
+   "najveci": [
+    43,
+    103,
+    47
+   ],
+   "otkucaj": 7,
+   "pritisak": 0.091835
+  },
+  {
+   "kubita": 8,
+   "najveci": [
+    92,
+    96,
+    90
+   ],
+   "otkucaj": 8,
+   "pritisak": 0.124088
+  },
+  {
+   "kubita": 7,
+   "najveci": [
+    83,
+    63,
+    55
+   ],
+   "otkucaj": 9,
+   "pritisak": 0.108645
+  },
+  {
+   "kubita": 9,
+   "najveci": [
+    82,
+    78,
+    62
+   ],
+   "otkucaj": 10,
+   "pritisak": 0.080726
+  },
+  {
+   "kubita": 6,
+   "najveci": [
+    81,
+    65,
+    75
+   ],
+   "otkucaj": 11,
+   "pritisak": 0.077526
+  },
+  {
+   "kubita": 3,
+   "najveci": [
+    76,
+    74,
+    77
+   ],
+   "otkucaj": 12,
+   "pritisak": 0.031485
+  }
+ ],
+ "plod": 14,
+ "pritisak_prije": 1.0361112869868117,
+ "pritisak_rang_top15": [
+  {
+   "bit": 0,
+   "kubit": 125,
+   "pritisak": 0.06898069386885232,
+   "readout": 0.061767578125
+  },
+  {
+   "bit": 0,
+   "kubit": 127,
+   "pritisak": 0.04743628830032501,
+   "readout": 0.0450439453125
+  },
+  {
+   "bit": 0,
+   "kubit": 83,
+   "pritisak": 0.03585974138950965,
+   "readout": 0.03466796875
+  },
+  {
+   "bit": 1,
+   "kubit": 92,
+   "pritisak": 0.033149266587687784,
+   "readout": 0.030517578125
+  },
+  {
+   "bit": 0,
+   "kubit": 8,
+   "pritisak": 0.030266444216629787,
+   "readout": 0.0257568359375
+  },
+  {
+   "bit": 1,
+   "kubit": 43,
+   "pritisak": 0.030260504899561294,
+   "readout": 0.0235595703125
+  },
+  {
+   "bit": 1,
+   "kubit": 27,
+   "pritisak": 0.024247853581062545,
+   "readout": 0.02001953125
+  },
+  {
+   "bit": 0,
+   "kubit": 63,
+   "pritisak": 0.022684749503363563,
+   "readout": 0.01708984375
+  },
+  {
+   "bit": 1,
+   "kubit": 124,
+   "pritisak": 0.021458338369884727,
+   "readout": 0.01806640625
+  },
+  {
+   "bit": 1,
+   "kubit": 104,
+   "pritisak": 0.02042771517041779,
+   "readout": 0.018310546875
+  },
+  {
+   "bit": 1,
+   "kubit": 96,
+   "pritisak": 0.02021506052253884,
+   "readout": 0.018798828125
+  },
+  {
+   "bit": 1,
+   "kubit": 76,
+   "pritisak": 0.01956143016904527,
+   "readout": 0.01611328125
+  },
+  {
+   "bit": 1,
+   "kubit": 90,
+   "pritisak": 0.018054257919591046,
+   "readout": 0.0164794921875
+  },
+  {
+   "bit": 0,
+   "kubit": 54,
+   "pritisak": 0.017817455019922906,
+   "readout": 0.0157470703125
+  },
+  {
+   "bit": 0,
+   "kubit": 103,
+   "pritisak": 0.017798282353632067,
+   "readout": 0.0157470703125
+  }
+ ],
+ "qp": 1,
+ "seed": 418,
+ "sha256": "40bd78a0f94e163f79e47c51d45a7e5618215af79af911f9533e31f5ccf37ba3",
+ "sha256_lanac": {
+  "grlo_max_traga3_json": "9e9db6df83fb1bdc69a174629c9926d25e547a79aebed69076fe47845671838e",
+  "master41_json": "6b578d30d0fdb7f8e998e465aaf8e2b7880e5350983dbe85e0d8adedc7692c6a"
+ },
+ "simulacija_batch": {
+  "batch": [
+   [
+    8,
+    9
+   ],
+   [
+    143,
+    144
+   ]
+  ],
+  "najtezi_otkucaj": {
+   "kubita": 7,
+   "najveci": [
+    92,
+    96,
+    90
+   ],
+   "otkucaj": 8,
+   "pritisak": 0.118417
+  },
+  "pritisak_poslije": 0.974187,
+  "pritisak_skinut": 0.061925,
+  "zivost_poslije": 0.377499
+ },
+ "simulacije_parovi": [
+  {
+   "najtezi_otkucaj": {
+    "kubita": 8,
+    "najveci": [
+     92,
+     96,
+     90
+    ],
+    "otkucaj": 8,
+    "pritisak": 0.124088
+   },
+   "par": [
+    8,
+    9
+   ],
+   "pritisak_poslije": 0.993157,
+   "pritisak_skinut": 0.042955,
+   "zivost_poslije": 0.370406
+  },
+  {
+   "najtezi_otkucaj": {
+    "kubita": 6,
+    "najveci": [
+     125,
+     7,
+     49
+    ],
+    "otkucaj": 3,
+    "pritisak": 0.118743
+   },
+   "par": [
+    143,
+    144
+   ],
+   "pritisak_poslije": 1.017141,
+   "pritisak_skinut": 0.01897,
+   "zivost_poslije": 0.361627
+  },
+  {
+   "najtezi_otkucaj": {
+    "kubita": 8,
+    "najveci": [
+     92,
+     96,
+     90
+    ],
+    "otkucaj": 8,
+    "pritisak": 0.124088
+   },
+   "par": [
+    147,
+    148
+   ],
+   "pritisak_poslije": 1.018362,
+   "pritisak_skinut": 0.017749,
+   "zivost_poslije": 0.361186
+  },
+  {
+   "najtezi_otkucaj": {
+    "kubita": 6,
+    "najveci": [
+     125,
+     7,
+     49
+    ],
+    "otkucaj": 3,
+    "pritisak": 0.118743
+   },
+   "par": [
+    42,
+    41
+   ],
+   "pritisak_poslije": 1.017073,
+   "pritisak_skinut": 0.019038,
+   "zivost_poslije": 0.361652
+  }
+ ],
+ "zivost_prije": 0.35483184173419496
+}

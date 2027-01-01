@@ -1,0 +1,170 @@
+{
+ "greske": [
+  "nema neiskoristenih veza"
+ ],
+ "grlo_sada": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "neiskoristene_veze": [],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "710944d1919672852bfb3f5224d4d17ef271ff99b20a05cd14777224a904ca29",
+ "sha256_lanac": {
+  "grlo_max_traga2_json": "2083bfcb3b0f197c9973e75dbd7d52382ec0a7adafa5da2fa016b9a79cc0bf63",
+  "master41_json": "6b578d30d0fdb7f8e998e465aaf8e2b7880e5350983dbe85e0d8adedc7692c6a"
+ },
+ "simulacije": [
+  {
+   "cijelih_parova": 4,
+   "cz_zbir_dodatnih": 0,
+   "dodatnih_veza": 0,
+   "najbolji_par": {
+    "grane": [
+     39,
+     35
+    ],
+    "par": [
+     8,
+     9
+    ],
+    "readout_zbir": 0.033935546875
+   },
+   "veze": []
+  },
+  {
+   "cijelih_parova": 4,
+   "cz_zbir_dodatnih": 0,
+   "dodatnih_veza": 2,
+   "najbolji_par": {
+    "grane": [
+     39,
+     35
+    ],
+    "par": [
+     8,
+     9
+    ],
+    "readout_zbir": 0.033935546875
+   },
+   "veze": []
+  },
+  {
+   "cijelih_parova": 4,
+   "cz_zbir_dodatnih": 0,
+   "dodatnih_veza": 4,
+   "najbolji_par": {
+    "grane": [
+     39,
+     35
+    ],
+    "par": [
+     8,
+     9
+    ],
+    "readout_zbir": 0.033935546875
+   },
+   "veze": []
+  },
+  {
+   "cijelih_parova": 4,
+   "cz_zbir_dodatnih": 0,
+   "dodatnih_veza": 6,
+   "najbolji_par": {
+    "grane": [
+     39,
+     35
+    ],
+    "par": [
+     8,
+     9
+    ],
+    "readout_zbir": 0.033935546875
+   },
+   "veze": []
+  },
+  {
+   "cijelih_parova": 4,
+   "cz_zbir_dodatnih": 0,
+   "dodatnih_veza": 8,
+   "najbolji_par": {
+    "grane": [
+     39,
+     35
+    ],
+    "par": [
+     8,
+     9
+    ],
+    "readout_zbir": 0.033935546875
+   },
+   "veze": []
+  },
+  {
+   "cijelih_parova": 4,
+   "cz_zbir_dodatnih": 0,
+   "dodatnih_veza": 12,
+   "najbolji_par": {
+    "grane": [
+     39,
+     35
+    ],
+    "par": [
+     8,
+     9
+    ],
+    "readout_zbir": 0.033935546875
+   },
+   "veze": []
+  },
+  {
+   "cijelih_parova": 4,
+   "cz_zbir_dodatnih": 0,
+   "dodatnih_veza": 16,
+   "najbolji_par": {
+    "grane": [
+     39,
+     35
+    ],
+    "par": [
+     8,
+     9
+    ],
+    "readout_zbir": 0.033935546875
+   },
+   "veze": []
+  },
+  {
+   "cijelih_parova": 4,
+   "cz_zbir_dodatnih": 0,
+   "dodatnih_veza": 24,
+   "najbolji_par": {
+    "grane": [
+     39,
+     35
+    ],
+    "par": [
+     8,
+     9
+    ],
+    "readout_zbir": 0.033935546875
+   },
+   "veze": []
+  }
+ ]
+}

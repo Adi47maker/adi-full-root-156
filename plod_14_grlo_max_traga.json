@@ -1,0 +1,132 @@
+{
+ "greske": [
+  "nema novih veza preko grla"
+ ],
+ "grlo_sada": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "nove_kandidata": 0,
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "c21f5b523ecc8cbb4ec80b6eaacfe8fc625a75add841b54dcdf80a717178e90b",
+ "sha256_lanac": {
+  "batch_traga2_json": "48ffeb5cdaf67ca671d82247cb699711b25e7fd686822c1e9da9eb0a4f2f86b4",
+  "master41_json": "6b578d30d0fdb7f8e998e465aaf8e2b7880e5350983dbe85e0d8adedc7692c6a"
+ },
+ "veze_preko_AB": [
+  {
+   "bitovi": [
+    0,
+    0
+   ],
+   "cz_greska": 0.0016859446588467775,
+   "grane": "BA",
+   "iste_sada": true,
+   "readout": [
+    0.007080078125,
+    0.0084228515625
+   ],
+   "veza": [
+    79,
+    93
+   ],
+   "zabranjena": false
+  },
+  {
+   "bitovi": [
+    0,
+    0
+   ],
+   "cz_greska": 0.0016962969251120008,
+   "grane": "BA",
+   "iste_sada": true,
+   "readout": [
+    0.010986328125,
+    0.00537109375
+   ],
+   "veza": [
+    78,
+    89
+   ],
+   "zabranjena": false
+  },
+  {
+   "bitovi": [
+    0,
+    0
+   ],
+   "cz_greska": 0.0018880646431724268,
+   "grane": "AB",
+   "iste_sada": true,
+   "readout": [
+    0.0125732421875,
+    0.0059814453125
+   ],
+   "veza": [
+    65,
+    66
+   ],
+   "zabranjena": false
+  },
+  {
+   "bitovi": [
+    0,
+    0
+   ],
+   "cz_greska": 0.004002054840847036,
+   "grane": "BA",
+   "iste_sada": true,
+   "readout": [
+    0.0079345703125,
+    0.01708984375
+   ],
+   "veza": [
+    56,
+    63
+   ],
+   "zabranjena": false
+  }
+ ],
+ "zabranjene": [
+  [
+   84,
+   85
+  ],
+  [
+   85,
+   86
+  ],
+  [
+   131,
+   138
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   18
+  ]
+ ]
+}
