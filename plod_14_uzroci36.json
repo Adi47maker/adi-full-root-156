@@ -1,0 +1,57 @@
+{
+ "najbolji_po_grupi": {
+  "AA": {
+   "dubina": 78,
+   "par": [
+    141,
+    140
+   ],
+   "prezivljavanje": 0.32369196831742597,
+   "suma_ukupno": 1.1191555324644806,
+   "velicine": [
+    45,
+    39
+   ]
+  },
+  "BA": {
+   "dubina": 78,
+   "par": [
+    10,
+    140
+   ],
+   "prezivljavanje": 0.32435534205469674,
+   "suma_ukupno": 1.1171117419715648,
+   "velicine": [
+    46,
+    38
+   ]
+  },
+  "BB": {
+   "dubina": 78,
+   "par": [
+    10,
+    9
+   ],
+   "prezivljavanje": 0.32391232522284524,
+   "suma_ukupno": 1.1184634194086789,
+   "velicine": [
+    47,
+    37
+   ]
+  }
+ },
+ "qp": 1,
+ "seed": 418,
+ "sha256": "9fd75142143e0eedc2f31ad302ddb01c7de6975e91627a15b5d4ac826de3c150",
+ "sha256_lanac": {
+  "master36_json": "31a150809bb134c97d1479410f43dfdc84d4ddfe70e39de1b16c5b388bbbc3d8"
+ },
+ "uzroci": [
+  "koza readout je glavni bol",
+  "A grana veca i dublja od B",
+  "najmanja suma bira B rez jer je jeftiniji",
+  "grlo i korijeni se ne smiju rezati",
+  "dubina pada tek kad A padne",
+  "kalibracija stari, svjeza na dan slanja"
+ ]
+}
