@@ -1,0 +1,57 @@
+{
+ "greske": [],
+ "plan": {
+  "backend_glavni": "ibm_kingston",
+  "backend_poredjenje": "ibm_fez",
+  "dubina": 99,
+  "kolo_qasm": "izvjestaj_418/plod_14_master51.qasm",
+  "kolo_sha256": "ceb921d29aeac573be9848fee07dc5e93284f191e348fd14042e3e9ca9f05af2",
+  "master51_sha256": "ab06d2cc32be4f3a14a2b162739e517a955e1c1894274f27938e74d033849a35",
+  "pravila": [
+   "ne salji bez komande POSALJI",
+   "svjeza kalibracija na dan slanja",
+   "provjeri RU prije slanja",
+   "korijeni 128 i 28 se ne sijeku",
+   "grlo se ne sijece",
+   "svi 156 plodova ostaju",
+   "slabi dobija lijek, niko se ne progoni",
+   "qp uvijek malo, qp = 1"
+  ],
+  "qp": 1,
+  "sampler_opcije": {
+   "default_shots": 20000,
+   "dynamical_decoupling": {
+    "enable": true,
+    "sequence_type": "XY4"
+   },
+   "seed_simulator": 418,
+   "twirling": {
+    "enable_gates": true,
+    "enable_measure": true,
+    "num_randomizations": "auto",
+    "shots_per_randomization": "auto"
+   }
+  },
+  "seed": 418,
+  "shots": 20000,
+  "status": "PRIPREMLJENO_NIJE_POSLANO",
+  "vrata": {
+   "barrier": 22,
+   "cz": 153,
+   "h": 309,
+   "measure": 156,
+   "rz": 312,
+   "x": 186,
+   "y": 108
+  }
+ },
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "40fbb1b4c8ea6c8442cd72036fd056c314c37e862385dd4a200236aa09387458",
+ "sha256_lanac": {
+  "master51_json": "84f55dd67d659b99c4dc3ed77c1c886d9d8121a8f8c4114bda1ebc6c5817f0a0",
+  "master51_qasm": "ceb921d29aeac573be9848fee07dc5e93284f191e348fd14042e3e9ca9f05af2"
+ },
+ "spremno": true
+}
