@@ -1,0 +1,35 @@
+{
+ "hamming_tezina": 44,
+ "hamming_udaljenost_ogledalo": 88,
+ "nadogradnja": [
+  "A grana slabija: pratiti dubinu 78 i skok 18",
+  "koza readout bol prvo, zivci cz drugo",
+  "slab kubit se mijenja samo sigurnim parom 0 1",
+  "grlo i korijeni se ne diraju",
+  "Hamming ogledalo cuva vagu 44 44",
+  "jedan okrenut bit mora biti vidljiva greska"
+ ],
+ "qp": 1,
+ "rang0_par": [
+  34,
+  35
+ ],
+ "sha256": "a0038680dd404cdf7d9e501116a41a7a05179b5a35c84f0bce64edd3639f8152",
+ "slabi_aktivni": [
+  125,
+  127,
+  83,
+  92,
+  8,
+  43,
+  27,
+  96,
+  104,
+  124,
+  142,
+  63,
+  90,
+  76,
+  54
+ ]
+}
