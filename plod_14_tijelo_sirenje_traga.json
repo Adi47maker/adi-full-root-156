@@ -1,0 +1,481 @@
+{
+ "greske": [],
+ "kandidati_top15": [
+  {
+   "bit": 0,
+   "cz_zbir": 0.004719986145573757,
+   "kubit": 48,
+   "otkucaj_ulaz": 4,
+   "preko_grla": false,
+   "pritisak": 0.006266243072786878,
+   "readout": 0.00390625,
+   "susjedi_A": [],
+   "susjedi_B": [
+    47,
+    49
+   ],
+   "veza": 2
+  },
+  {
+   "bit": 0,
+   "cz_zbir": 0.004922243187828579,
+   "kubit": 40,
+   "otkucaj_ulaz": 10,
+   "preko_grla": false,
+   "pritisak": 0.005757020031414289,
+   "readout": 0.0032958984375,
+   "susjedi_A": [],
+   "susjedi_B": [
+    41
+   ],
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "cz_zbir": 0.0013240979483094273,
+   "kubit": 30,
+   "otkucaj_ulaz": 2,
+   "preko_grla": false,
+   "pritisak": 0.006887634911654714,
+   "readout": 0.0062255859375,
+   "susjedi_A": [],
+   "susjedi_B": [
+    29
+   ],
+   "veza": 1
+  },
+  {
+   "bit": 1,
+   "cz_zbir": 0.0011182827362227477,
+   "kubit": 108,
+   "otkucaj_ulaz": 4,
+   "preko_grla": false,
+   "pritisak": 0.007028867930611374,
+   "readout": 0.0064697265625,
+   "susjedi_A": [
+    109
+   ],
+   "susjedi_B": [],
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "cz_zbir": 0.0019171821525506283,
+   "kubit": 149,
+   "otkucaj_ulaz": 5,
+   "preko_grla": false,
+   "pritisak": 0.008160739513775314,
+   "readout": 0.0072021484375,
+   "susjedi_A": [
+    148
+   ],
+   "susjedi_B": [],
+   "veza": 1
+  },
+  {
+   "bit": 1,
+   "cz_zbir": 0.0015135496843967366,
+   "kubit": 122,
+   "otkucaj_ulaz": 6,
+   "preko_grla": false,
+   "pritisak": 0.008813415467198368,
+   "readout": 0.008056640625,
+   "susjedi_A": [
+    123
+   ],
+   "susjedi_B": [],
+   "veza": 1
+  },
+  {
+   "bit": 1,
+   "cz_zbir": 0.002257833293798611,
+   "kubit": 84,
+   "otkucaj_ulaz": 10,
+   "preko_grla": false,
+   "pritisak": 0.009917979146899306,
+   "readout": 0.0087890625,
+   "susjedi_A": [
+    83
+   ],
+   "susjedi_B": [],
+   "veza": 1
+  },
+  {
+   "bit": 1,
+   "cz_zbir": 0.004923926983207455,
+   "kubit": 60,
+   "otkucaj_ulaz": 12,
+   "preko_grla": false,
+   "pritisak": 0.010030322866603728,
+   "readout": 0.007568359375,
+   "susjedi_A": [
+    61
+   ],
+   "susjedi_B": [],
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "cz_zbir": 0.0031727762028757045,
+   "kubit": 36,
+   "otkucaj_ulaz": 10,
+   "preko_grla": false,
+   "pritisak": 0.010131309976437852,
+   "readout": 0.008544921875,
+   "susjedi_A": [],
+   "susjedi_B": [
+    41
+   ],
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "cz_zbir": 0.0015233205108496628,
+   "kubit": 143,
+   "otkucaj_ulaz": 7,
+   "preko_grla": false,
+   "pritisak": 0.011992129005424831,
+   "readout": 0.01123046875,
+   "susjedi_A": [
+    136
+   ],
+   "susjedi_B": [],
+   "veza": 1
+  },
+  {
+   "bit": 1,
+   "cz_zbir": 0.0013959274415467071,
+   "kubit": 80,
+   "otkucaj_ulaz": 12,
+   "preko_grla": false,
+   "pritisak": 0.012172573095773354,
+   "readout": 0.011474609375,
+   "susjedi_A": [
+    81
+   ],
+   "susjedi_B": [],
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "cz_zbir": 0.01071198705818946,
+   "kubit": 6,
+   "otkucaj_ulaz": 4,
+   "preko_grla": false,
+   "pritisak": 0.01219193102909473,
+   "readout": 0.0068359375,
+   "susjedi_A": [],
+   "susjedi_B": [
+    7
+   ],
+   "veza": 1
+  },
+  {
+   "bit": 1,
+   "cz_zbir": 0.002765039477015868,
+   "kubit": 94,
+   "otkucaj_ulaz": 10,
+   "preko_grla": false,
+   "pritisak": 0.012735058801007934,
+   "readout": 0.0113525390625,
+   "susjedi_A": [
+    93
+   ],
+   "susjedi_B": [],
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "cz_zbir": 0.0015999787171181168,
+   "kubit": 70,
+   "otkucaj_ulaz": 12,
+   "preko_grla": false,
+   "pritisak": 0.012762879983559058,
+   "readout": 0.011962890625,
+   "susjedi_A": [],
+   "susjedi_B": [
+    69
+   ],
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "cz_zbir": 0.0023075882300986894,
+   "kubit": 58,
+   "otkucaj_ulaz": 6,
+   "preko_grla": false,
+   "pritisak": 0.013238755052549345,
+   "readout": 0.0120849609375,
+   "susjedi_A": [],
+   "susjedi_B": [
+    51
+   ],
+   "veza": 1
+  }
+ ],
+ "parovi_sirenja_top10": [
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    4
+   ],
+   "par_povratka": [
+    48,
+    108
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.013295111003398252,
+   "readout_zbir": 0.0103759765625,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    6
+   ],
+   "par_povratka": [
+    48,
+    122
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.015079658539985247,
+   "readout_zbir": 0.011962890625,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    10
+   ],
+   "par_povratka": [
+    48,
+    84
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.016184222219686184,
+   "readout_zbir": 0.0126953125,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    12
+   ],
+   "par_povratka": [
+    48,
+    60
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.016296565939390606,
+   "readout_zbir": 0.011474609375,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    12
+   ],
+   "par_povratka": [
+    48,
+    80
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.018438816168560232,
+   "readout_zbir": 0.015380859375,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    10
+   ],
+   "par_povratka": [
+    48,
+    94
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.019001301873794813,
+   "readout_zbir": 0.0152587890625,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    6
+   ],
+   "par_povratka": [
+    48,
+    106
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.02001322468327499,
+   "readout_zbir": 0.0101318359375,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    2
+   ],
+   "par_povratka": [
+    48,
+    130
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.04484718622519471,
+   "readout_zbir": 0.039794921875,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    8
+   ],
+   "par_povratka": [
+    48,
+    102
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.05094286729780166,
+   "readout_zbir": 0.04443359375,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "grane_poslije": [
+    38,
+    36
+   ],
+   "kubita_poslije": 74,
+   "otkucaji_ulaz": [
+    4,
+    6
+   ],
+   "par_povratka": [
+    48,
+    112
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.16574611635262415,
+   "readout_zbir": 0.08642578125,
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  }
+ ],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "segmenti": {
+  "dubina_max": 12,
+  "grane": [
+   37,
+   35
+  ],
+  "grlo_veza": 4,
+  "kandidata_povratka": 26,
+  "korijeni": [
+   128,
+   28
+  ],
+  "otkucaja": 13,
+  "parova_sirenja": 165,
+  "tijelo_kubita": 72
+ },
+ "sha256": "c2ffd8caddd88d684753e5229d5fa8a950b69780531d064f6bee3bb8282e6fd9",
+ "sha256_lanac": {
+  "master42_json": "32936ac6840fa8fe09d1f2bad805a85fc983b6eeafca868f886f29a2e5a8e84f"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "greske": [],
+ "par40_cijelih": 4,
+ "parovi": [
+  {
+   "grane": [
+    37,
+    33
+   ],
+   "grupa": "BB",
+   "par": [
+    17,
+    7
+   ],
+   "par41_cijelih": 3,
+   "par41_najbolji": {
+    "grupa": "AA",
+    "par": [
+     123,
+     136
+    ],
+    "pritisak_zbir": 0.01745020100048475
+   },
+   "pritisak_zbir": 0.024548126458168562,
+   "rang": 0,
+   "readout_zbir": 0.014404296875
+  },
+  {
+   "grane": [
+    35,
+    35
+   ],
+   "grupa": "AA",
+   "par": [
+    123,
+    136
+   ],
+   "par41_cijelih": 3,
+   "par41_najbolji": {
+    "grupa": "BB",
+    "par": [
+     17,
+     7
+    ],
+    "pritisak_zbir": 0.024548126458168562
+   },
+   "pritisak_zbir": 0.01745020100048475,
+   "rang": 1,
+   "readout_zbir": 0.0146484375
+  },
+  {
+   "grane": [
+    35,
+    35
+   ],
+   "grupa": "AA",
+   "par": [
+    147,
+    148
+   ],
+   "par41_cijelih": 3,
+   "par41_najbolji": {
+    "grupa": "BB",
+    "par": [
+     17,
+     7
+    ],
+    "pritisak_zbir": 0.024548126458168562
+   },
+   "pritisak_zbir": 0.016331714611022438,
+   "rang": 2,
+   "readout_zbir": 0.0120849609375
+  },
+  {
+   "grane": [
+    37,
+    33
+   ],
+   "grupa": "BB",
+   "par": [
+    42,
+    41
+   ],
+   "par41_cijelih": 3,
+   "par41_najbolji": {
+    "grupa": "BB",
+    "par": [
+     17,
+     7
+    ],
+    "pritisak_zbir": 0.024548126458168562
+   },
+   "pritisak_zbir": 0.01619165789960103,
+   "rang": 3,
+   "readout_zbir": 0.008544921875
+  }
+ ],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "b0c9f67f0bf0cfb45e7772c7dc26ffe49a65003b1382ef6b98ba1f5800d10c63",
+ "sha256_lanac": {
+  "master42_json": "32936ac6840fa8fe09d1f2bad805a85fc983b6eeafca868f886f29a2e5a8e84f",
+  "master42_ogledalo_json": "72a1811197132282df3425a77770b9d3b6bb8c328a8cea497ae55bb30e48f9b9"
+ }
+}

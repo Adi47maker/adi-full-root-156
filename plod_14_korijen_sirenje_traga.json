@@ -1,0 +1,381 @@
+{
+ "greske": [],
+ "grlo": [
+  [
+   56,
+   63
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   78,
+   89
+  ],
+  [
+   79,
+   93
+  ]
+ ],
+ "grlo_pritisak": 0.09814759778347569,
+ "korijeni": [
+  128,
+  28
+ ],
+ "parovi_korijen_sirenje_top10": [
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    30,
+    130
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.04546857806406254,
+   "udaljenosti": [
+    2,
+    2
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 2
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    48,
+    130
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.04484718622519471,
+   "udaljenosti": [
+    4,
+    2
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    30,
+    108
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.013916502842266087,
+   "udaljenosti": [
+    2,
+    4
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 2
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    6,
+    130
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.05077287418150256,
+   "udaljenosti": [
+    4,
+    2
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 2
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    24,
+    130
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.05374598405951449,
+   "udaljenosti": [
+    4,
+    2
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 2
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    8,
+    130
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.06808079457028354,
+   "udaljenosti": [
+    4,
+    2
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 2
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    30,
+    146
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.9984647833491547,
+   "udaljenosti": [
+    2,
+    4
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 2
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    48,
+    108
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.013295111003398252,
+   "udaljenosti": [
+    4,
+    4
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    48,
+    146
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.9978433915102869,
+   "udaljenosti": [
+    4,
+    4
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 3
+  },
+  {
+   "korijeni": [
+    28,
+    128
+   ],
+   "kubita_poslije": 74,
+   "par_povratka": [
+    6,
+    108
+   ],
+   "preko_grla": 0,
+   "pritisak_zbir": 0.019220798959706104,
+   "udaljenosti": [
+    4,
+    4
+   ],
+   "vaga_poslije": [
+    37,
+    0,
+    37
+   ],
+   "veza_ukupno": 2
+  }
+ ],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "65b3c21c766e84648e027affe0f7e71b20d3f6cc71a6b687196ffa05aab39763",
+ "sha256_lanac": {
+  "flesh_hrana2_json": "87f4e4d787c0dca8f5f02fdc9a1876bb29cfbf980f97d8eee074aa1de8d766ad",
+  "master42_json": "32936ac6840fa8fe09d1f2bad805a85fc983b6eeafca868f886f29a2e5a8e84f"
+ },
+ "zile_oko_korijena": [
+  {
+   "bit": 0,
+   "kubit": 30,
+   "najblizi_korijen": 28,
+   "preko_grla": false,
+   "pritisak": 0.006887634911654714,
+   "readout": 0.0062255859375,
+   "susjedi_A": [],
+   "susjedi_B": [
+    29
+   ],
+   "udaljenost_od_korijena": 2,
+   "veza": 1
+  },
+  {
+   "bit": 1,
+   "kubit": 130,
+   "najblizi_korijen": 128,
+   "preko_grla": false,
+   "pritisak": 0.03858094315240783,
+   "readout": 0.035888671875,
+   "susjedi_A": [
+    129
+   ],
+   "susjedi_B": [],
+   "udaljenost_od_korijena": 2,
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "kubit": 48,
+   "najblizi_korijen": 28,
+   "preko_grla": false,
+   "pritisak": 0.006266243072786878,
+   "readout": 0.00390625,
+   "susjedi_A": [],
+   "susjedi_B": [
+    47,
+    49
+   ],
+   "udaljenost_od_korijena": 4,
+   "veza": 2
+  },
+  {
+   "bit": 1,
+   "kubit": 108,
+   "najblizi_korijen": 128,
+   "preko_grla": false,
+   "pritisak": 0.007028867930611374,
+   "readout": 0.0064697265625,
+   "susjedi_A": [
+    109
+   ],
+   "susjedi_B": [],
+   "udaljenost_od_korijena": 4,
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "kubit": 6,
+   "najblizi_korijen": 28,
+   "preko_grla": false,
+   "pritisak": 0.01219193102909473,
+   "readout": 0.0068359375,
+   "susjedi_A": [],
+   "susjedi_B": [
+    7
+   ],
+   "udaljenost_od_korijena": 4,
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "kubit": 24,
+   "najblizi_korijen": 28,
+   "preko_grla": false,
+   "pritisak": 0.015165040907106658,
+   "readout": 0.012939453125,
+   "susjedi_A": [],
+   "susjedi_B": [
+    25
+   ],
+   "udaljenost_od_korijena": 4,
+   "veza": 1
+  },
+  {
+   "bit": 0,
+   "kubit": 8,
+   "najblizi_korijen": 28,
+   "preko_grla": false,
+   "pritisak": 0.029499851417875714,
+   "readout": 0.0257568359375,
+   "susjedi_A": [],
+   "susjedi_B": [
+    7
+   ],
+   "udaljenost_od_korijena": 4,
+   "veza": 1
+  },
+  {
+   "bit": 1,
+   "kubit": 146,
+   "najblizi_korijen": 128,
+   "preko_grla": false,
+   "pritisak": 0.9915771484375,
+   "readout": 0.4915771484375,
+   "susjedi_A": [
+    147
+   ],
+   "susjedi_B": [],
+   "udaljenost_od_korijena": 4,
+   "veza": 1
+  }
+ ]
+}
