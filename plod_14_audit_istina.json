@@ -1,0 +1,97 @@
+{
+ "backend": null,
+ "cisto": true,
+ "greske": [],
+ "ibm_job_id": null,
+ "izvjestaj": [
+  {
+   "broj": {
+    "komanda_tocna": 1,
+    "parnost_mod": 0,
+    "pogresna_komanda": 0,
+    "qp_malo": 8,
+    "tudji_modul": 0,
+    "veliko_kljuc": 0
+   },
+   "fajl": "plod_14_master50_jedno_kolo.py",
+   "sha256": "e7e2baea3f71dee72a94e6ee1a3e4ad11606032fd701f526073295a29e06eee3"
+  },
+  {
+   "broj": {
+    "komanda_tocna": 1,
+    "parnost_mod": 0,
+    "pogresna_komanda": 0,
+    "qp_malo": 8,
+    "tudji_modul": 0,
+    "veliko_kljuc": 0
+   },
+   "fajl": "plod_14_master51_plitko.py",
+   "sha256": "f67b0a7d547c741be7ba1121c5c2c46d4536f35bf7967b856db77def19c6810f"
+  },
+  {
+   "broj": {
+    "komanda_tocna": 0,
+    "parnost_mod": 0,
+    "pogresna_komanda": 0,
+    "qp_malo": 8,
+    "tudji_modul": 0,
+    "veliko_kljuc": 0
+   },
+   "fajl": "plod_14_trampolina_priprema.py",
+   "sha256": "411f6d4f9249dac27eb1f6c5cb30335b4d251f2916c9ae3a733dbb09d55fbdc3"
+  },
+  {
+   "broj": {
+    "komanda_tocna": 0,
+    "parnost_mod": 0,
+    "pogresna_komanda": 0,
+    "qp_malo": 5,
+    "tudji_modul": 0,
+    "veliko_kljuc": 0
+   },
+   "fajl": "plod_14_counts_provjera.py",
+   "sha256": "a5df4199094d40e25b49988fefd57d6fc75ec1963b0faef34ef1b0c36194c971"
+  },
+  {
+   "broj": {
+    "komanda_tocna": 0,
+    "parnost_mod": 0,
+    "pogresna_komanda": 0,
+    "qp_malo": 7,
+    "tudji_modul": 0,
+    "veliko_kljuc": 0
+   },
+   "fajl": "plod_14_indeks_priprema.py",
+   "sha256": "96401c9a2ab9b5be793c3a72ef3c80b311fcc782e08b7c737b49ed39f42d2793"
+  },
+  {
+   "broj": {
+    "komanda_tocna": 0,
+    "parnost_mod": 0,
+    "pogresna_komanda": 0,
+    "qp_malo": 12,
+    "tudji_modul": 0,
+    "veliko_kljuc": 0
+   },
+   "fajl": "README.md",
+   "sha256": "f0681fc3f51a4586da35948d2fe0d466c4bedbf935a89b445f2a10feb5cea03f"
+  },
+  {
+   "broj": {
+    "komanda_tocna": 0,
+    "parnost_mod": 0,
+    "pogresna_komanda": 0,
+    "qp_malo": 2,
+    "tudji_modul": 0,
+    "veliko_kljuc": 0
+   },
+   "fajl": "INDEKS_PLOD14.md",
+   "sha256": "48078e8e15f7dfd21e78ea6946a1d40330ea235d6b5cffedee397c99f3a1d0c8"
+  }
+ ],
+ "plod": 14,
+ "qp": 1,
+ "seed": 418,
+ "sha256": "a12b6e8afb4cef8e691733809f93996bd1f70376e54e7d72667fb93e31ef86b4",
+ "vrsta": "AUDIT_ISTINA_BEZ_MIJENJANJA"
+}
