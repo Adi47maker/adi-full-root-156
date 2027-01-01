@@ -1,0 +1,239 @@
+{
+ "backend": null,
+ "greske": [],
+ "ibm_job_id": null,
+ "ideal": {
+  "broj_slabih": 156,
+  "odstupanje_vage": 0.0,
+  "pogodak_maska": 20000,
+  "pogodak_ogledalo": 0,
+  "prosjek_jedinica": 78.0,
+  "prosjek_nula": 78.0,
+  "slabi_top10": [
+   {
+    "kubit": 0,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 1,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 2,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 3,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 4,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 5,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 6,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 7,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 8,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "bolestan"
+   },
+   {
+    "kubit": 9,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   }
+  ],
+  "ukupno_shotova": 20000
+ },
+ "ogledalo": {
+  "broj_slabih": 156,
+  "odstupanje_vage": 0.0,
+  "pogodak_maska": 0,
+  "pogodak_ogledalo": 20000,
+  "prosjek_jedinica": 78.0,
+  "prosjek_nula": 78.0,
+  "slabi_top10": [
+   {
+    "kubit": 0,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 1,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 2,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 3,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 4,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 5,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 6,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 7,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 8,
+    "odstupanje": 0.5,
+    "p1": 1.0,
+    "stanje": "bolestan"
+   },
+   {
+    "kubit": 9,
+    "odstupanje": 0.5,
+    "p1": 0.0,
+    "stanje": "zdrav"
+   }
+  ],
+  "ukupno_shotova": 20000
+ },
+ "plod": 14,
+ "pola_pola": {
+  "broj_slabih": 0,
+  "odstupanje_vage": 0.0,
+  "pogodak_maska": 10000,
+  "pogodak_ogledalo": 10000,
+  "prosjek_jedinica": 78.0,
+  "prosjek_nula": 78.0,
+  "slabi_top10": [],
+  "ukupno_shotova": 20000
+ },
+ "qp": 1,
+ "seed": 418,
+ "sha256": "5d66265f9eba2f573f56593462810cc50a70cb39f5150324fa103e88a14b54fa",
+ "sha256_lanac": {
+  "master51_json": "84f55dd67d659b99c4dc3ed77c1c886d9d8121a8f8c4114bda1ebc6c5817f0a0",
+  "trampolina_json": "dae08eb1086dfb36b329f4e6ff99f5b40b26d7dcb287e0999e4e5ec23173db4e"
+ },
+ "shots": 20000,
+ "sum_2posto": {
+  "broj_slabih": 156,
+  "odstupanje_vage": 0.0001,
+  "pogodak_maska": 870,
+  "pogodak_ogledalo": 0,
+  "prosjek_jedinica": 77.9999,
+  "prosjek_nula": 78.0001,
+  "slabi_top10": [
+   {
+    "kubit": 83,
+    "odstupanje": 0.4822,
+    "p1": 0.0179,
+    "stanje": "otrov"
+   },
+   {
+    "kubit": 92,
+    "odstupanje": 0.4819,
+    "p1": 0.9819,
+    "stanje": "otrov"
+   },
+   {
+    "kubit": 69,
+    "odstupanje": 0.4816,
+    "p1": 0.9816,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 1,
+    "odstupanje": 0.4815,
+    "p1": 0.9815,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 118,
+    "odstupanje": 0.4815,
+    "p1": 0.9815,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 18,
+    "odstupanje": 0.4814,
+    "p1": 0.0186,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 45,
+    "odstupanje": 0.4814,
+    "p1": 0.9814,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 66,
+    "odstupanje": 0.4814,
+    "p1": 0.0186,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 93,
+    "odstupanje": 0.4814,
+    "p1": 0.0186,
+    "stanje": "zdrav"
+   },
+   {
+    "kubit": 3,
+    "odstupanje": 0.4813,
+    "p1": 0.9813,
+    "stanje": "zdrav"
+   }
+  ],
+  "ukupno_shotova": 20000
+ },
+ "tacno": true,
+ "vrsta": "SINTETICKI_TEST_NIJE_MJERENJE"
+}
