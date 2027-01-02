@@ -19,6 +19,7 @@ Adi Karić 418, seed 418, vaga 78|0|78, qp = 1
 - [Vaga adi_v177_kingston_balans.py](adi_v177_kingston_balans.py)
 - [Mapa stabla plod_14_master51_plitko.py](plod_14_master51_plitko.py)
 - [Globalna objava objava_globalna.txt](objava_globalna.txt)
+- [Rezultati simulatora 156, populacija 99.5800 posto](rezultati_simulator_156.txt)
 - [Diskusija, pitanja i prijedlozi](https://github.com/Adi47maker/adi-full-root-156/discussions)
 
 ## Istina stanja
