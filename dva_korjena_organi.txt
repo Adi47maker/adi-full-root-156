@@ -1,0 +1,11 @@
+DVA KORJENA I ORGANI STABLA, qp = 1
+prvi korijen: qp = 1, kljuc, centar
+ drugi korijen: FULL ROOT, 156 grana, vaga 78/78, centar qubit 59
+organi po rijeci u skriptama:
+korijen 153
+deblo 14
+djeca 14
+roditelj 120
+siroce 5
+plod 178
+fajlova u stablu: 1159
