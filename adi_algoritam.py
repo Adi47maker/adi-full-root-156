@@ -54,6 +54,8 @@ redovi.append("organi: " + ", ".join(f"{k} {v}" for k, v in organi.items()))
 redovi.append(f"audit oznake: {len(oznake)} {oznake}")
 redovi.append(f"audit veliki kljuc: {len(veliki)} {veliki}")
 redovi.append(f"audit prazni fajlovi: {len(prazni)} {prazni}")
+redovi.append("lokalno mjerenje:")
+redovi.append(run("python full_root_156.py"))
 redovi.append("simulator:")
 redovi.append(run("python simulator_156_check.py"))
 if audit_cist:
