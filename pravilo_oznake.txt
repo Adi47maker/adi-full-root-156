@@ -1,0 +1,6 @@
+PRAVILO OZNAKE, qp = 1
+algoritam chata sam oznacava poznata imena
+pri kopiranju oznaka ulazi u fajl kao entity- i canonical_name=
+u komandama za CMD ne pisati poznata imena
+poslije kopiranja audit entity- prije commita
+commit tek kad je audit cist
