@@ -1,11 +1,12 @@
-# adi_algoritam.py v3, qp = 1
-# Mjeri sam: git, odziv, registar, organi, audit, simulator. Pise izvjestaj.
+# adi_algoritam.py v4, qp = 1
+# Mjeri sam i zatvara izvjestaj u git kad je audit cist.
 # SUBMIT = False zakljucano. Slanje na cip samo na komandu salji.
-import subprocess, datetime, glob, re, os
+import subprocess, datetime, glob, re, os, sys
 
 SUBMIT = False
 REPO = "Adi47maker/adi-full-root-156"
 JA = "adi_algoritam.py"
+ZATVORI = "zatvori" in sys.argv
 
 def run(cmd):
     r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
@@ -28,9 +29,10 @@ prazni = [f for f in py + txt + md if os.path.getsize(f) == 0]
 organi = {}
 for rijec in ["korijen", "deblo", "djeca", "roditelj", "siroce", "plod"]:
     organi[rijec] = sum(1 for f in ostali if rijec in citaj(f).lower())
+audit_cist = not oznake and not veliki and not prazni
 
 redovi = []
-redovi.append("ADI ALGORITAM IZVJESTAJ v3, qp = 1")
+redovi.append("ADI ALGORITAM IZVJESTAJ v4, qp = 1")
 redovi.append("vrijeme: " + datetime.datetime.now().strftime("%Y-%m-%d %H:%M"))
 redovi.append("dva korjena: qp = 1 i FULL ROOT")
 redovi.append("SUBMIT = False, nista se ne salje na cip")
@@ -54,13 +56,23 @@ redovi.append(f"audit veliki kljuc: {len(veliki)} {veliki}")
 redovi.append(f"audit prazni fajlovi: {len(prazni)} {prazni}")
 redovi.append("simulator:")
 redovi.append(run("python simulator_156_check.py"))
-if oznake or veliki or prazni:
-    redovi.append("sljedeci korak: popravi audit fajlove iznad")
+if audit_cist:
+    redovi.append("sljedeci korak: audit cist, salji tek kad ti kazes")
 else:
-    redovi.append("sljedeci korak: audit cist, procitaj izvjestaj, salji tek kad ti kazes")
+    redovi.append("sljedeci korak: popravi audit fajlove iznad")
 redovi.append("qp = 1")
 
 tekst = "\n".join(redovi) + "\n"
 open("izvjestaj_algoritam.txt", "w", encoding="utf-8").write(tekst)
 print(tekst)
 print("izvjestaj zapisan")
+
+if ZATVORI and audit_cist:
+    print(run("git add adi_algoritam.py izvjestaj_algoritam.txt"))
+    print(run("git status --short"))
+    print(run('git commit -m "Adi algoritam v4 sam zatvara izvjestaj, qp = 1"'))
+    print(run("git push"))
+    print("jednakost: " + run("git rev-list --left-right --count HEAD...origin/main"))
+    print("zatvoreno sam, qp = 1")
+elif ZATVORI:
+    print("ne zatvaram, audit nije cist")

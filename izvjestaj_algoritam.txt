@@ -1,10 +1,10 @@
-ADI ALGORITAM IZVJESTAJ v3, qp = 1
-vrijeme: 2027-01-02 20:19
+ADI ALGORITAM IZVJESTAJ v4, qp = 1
+vrijeme: 2027-01-02 20:23
 dva korjena: qp = 1 i FULL ROOT
 SUBMIT = False, nista se ne salje na cip
-git status: cisto
+git status: M adi_algoritam.py
 jednakost: 0	0
-zadnji commit: 554b7fe Readout par38 batch2 sjeme, vise nije 0, qp = 1
+zadnji commit: d806ae0 Izvjestaj algoritma audit praznih 0, qp = 1
 fajlova u stablu: 1162
 obavijesti: 0
 odziv: {"forkCount":0,"issues":{"totalCount":0},"stargazerCount":0}
@@ -25,5 +25,5 @@ pen0.010: simulator population 99.5800%
 pen0.015: simulator population 99.0750%
 pen0.020: simulator population 98.3800%
 qp = 1
-sljedeci korak: audit cist, procitaj izvjestaj, salji tek kad ti kazes
+sljedeci korak: audit cist, salji tek kad ti kazes
 qp = 1
