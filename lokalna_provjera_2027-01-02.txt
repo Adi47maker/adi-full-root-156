@@ -1,0 +1,7 @@
+LOKALNA PROVJERA 2027-01-02 19:29, qp = 1
+backend: ibm_kingston, qubits: 156
+center by measurement: qubit 59, score 0.003997
+BFS covered: 156/156, tree edges: 155
+branch A ones: 78, branch B ones: 78
+transpiled depth: 82, SWAP count: 0
+SUBMIT = False, nothing sent to chip
