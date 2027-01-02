@@ -1,0 +1,5 @@
+SIMULATOR PONOVLJIVOST 2027-01-02 VECER, qp = 1
+pen0.010: simulator population 99.5800 posto
+pen0.015: simulator population 99.0750 posto
+pen0.020: simulator population 98.3800 posto
+iste tri populacije kao ujutro, ponovljivost tacna
