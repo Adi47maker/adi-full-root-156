@@ -1,11 +1,10 @@
 ADI ALGORITAM IZVJESTAJ v3, qp = 1
-vrijeme: 2027-01-02 20:12
+vrijeme: 2027-01-02 20:19
 dva korjena: qp = 1 i FULL ROOT
 SUBMIT = False, nista se ne salje na cip
-git status: M adi_algoritam.py
- M izvjestaj_algoritam.txt
+git status: cisto
 jednakost: 0	0
-zadnji commit: b1d1746 Adi algoritam v1 mjeri sam i pise izvjestaj, qp = 1
+zadnji commit: 554b7fe Readout par38 batch2 sjeme, vise nije 0, qp = 1
 fajlova u stablu: 1162
 obavijesti: 0
 odziv: {"forkCount":0,"issues":{"totalCount":0},"stargazerCount":0}
@@ -13,18 +12,18 @@ posjete ukupno: 184
 kloniranja ukupno: 1533
 registar: py 627, json 396, txt 49, md 25, csv 36
 job zapisa: 200
-brava SUBMIT u skripti: 13
+brava SUBMIT u skripti: 14
 kingston trag: 216
 fez trag: 126
 BFS trag: 97
-organi: korijen 153, deblo 14, djeca 14, roditelj 120, siroce 5, plod 178
+organi: korijen 153, deblo 14, djeca 14, roditelj 120, siroce 5, plod 179
 audit oznake: 0 []
 audit veliki kljuc: 0 []
-audit prazni fajlovi: 1 ['plod_14_readout_par38_batch2.py']
+audit prazni fajlovi: 0 []
 simulator:
 pen0.010: simulator population 99.5800%
 pen0.015: simulator population 99.0750%
 pen0.020: simulator population 98.3800%
 qp = 1
-sljedeci korak: popravi audit fajlove iznad
+sljedeci korak: audit cist, procitaj izvjestaj, salji tek kad ti kazes
 qp = 1
