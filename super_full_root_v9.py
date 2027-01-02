@@ -1,0 +1,165 @@
+import hashlib, heapq, json, sys
+from collections import Counter
+from datetime import datetime, timezone
+# SUPER FULL ROOT V9 - slabi samo list, kazna dubine, greska po grani
+# Autor: Adi Karić 418 | qp = 1 | 110100010 = 418 | 78 = 78 | shots 20000
+qp = 1; SEED = 418; BITOVI = "110100010"; ROOT = 10**12
+BACKEND_NAME = "ibm_fez"; NODES = 156; SHOTS = 20000; MAX_CHILDREN = 3
+VEKTORI = [("base",0.0,0,0),("rx02",0.2,0,0),("rx04",0.4,0,0),
+           ("rx08",0.8,0,0),("delay2000",0.0,2000,0),
+           ("xtalk20",0.0,0,20),("multi",0.4,500,10),("base2",0.0,0,0)]
+KOMANDE = ["STVORI","PROMATRAJ","ISTRAŽI","PROUČI","IZMJERI","IZRAČUNAJ",
+           "PRIMIJETI","RAZRADI","ELABORIRAJ","NADOGRADI","IZVJESTI"]
+PANINI_UKUPNO = 3998
+PANINI_NIT = [(i+1, KOMANDE[i], round((i+1)*PANINI_UKUPNO/11)) for i in range(11)]
+OGLEDALO_TACKA = "base"
+SIGIL = {"znak":"qp","qp":1,"bitovi":"110100010","broj":418,"kubiti":156,
+         "vaga":"78=78","centar":0,"panini":3998,"autor":"Adi Karić 418"}
+SIGIL_HASH = hashlib.sha256(json.dumps(SIGIL,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+def citaj_sigil():
+    assert SIGIL["qp"]==qp and int(SIGIL["bitovi"],2)==SIGIL["broj"]
+    assert SIGIL["kubiti"]==NODES and SIGIL["panini"]==PANINI_UKUPNO
+    print(f"SIGIL qp=1 418 156 78=78 hash {SIGIL_HASH[:16]}")
+    return SIGIL
+def local_check():
+    print("LOCAL CHECK SUPER FULL ROOT V9")
+    assert qp==1 and int(BITOVI,2)==418 and NODES//2==78 and SHOTS==20000
+    print("VAGA 78=78 centar 0 | slabi samo list | kazna dubine preko 18")
+    citaj_sigil()
+    for red,komanda,mjesto in PANINI_NIT:
+        print(f"PANINI NIT {red} | {komanda} | mjesto {mjesto} od 3998")
+    print("qp = 1")
+def main():
+    if "--local" in sys.argv: local_check(); return
+    local_check()
+    from qiskit import QuantumCircuit, generate_preset_pass_manager
+    from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
+    backend = QiskitRuntimeService().backend(BACKEND_NAME)
+    props = backend.properties(); readout = {}
+    for q in range(backend.num_qubits):
+        try: readout[q]=float(props.readout_error(q) or 0.0)
+        except Exception: readout[q]=0.01
+    edge_err = {}
+    for u,v in backend.coupling_map.get_edges():
+        err=None
+        for gate in ("cz","cx","ecr"):
+            try:
+                val=props.gate_error(gate,[u,v])
+                if val is not None: err=float(val); break
+            except Exception: pass
+        if err is None: err=0.01
+        edge_err[(u,v)]=err; edge_err[(v,u)]=err
+    nb={q:set() for q in range(backend.num_qubits)}
+    for u,v in backend.coupling_map.get_edges():
+        nb[u].add(v); nb[v].add(u)
+    scores={}
+    for q in range(backend.num_qubits):
+        g=[e for (u,v),e in edge_err.items() if u==q]
+        scores[q]=readout[q]+(sum(g)/len(g) if g else 0.01)
+    top=sorted(scores,key=scores.get)[:5]
+    print(f"TOP CENTRI {[(q,round(scores[q]*100,2)) for q in top]}")
+    center=top[0]
+    weak=sorted(readout,key=readout.get,reverse=True)[:5]
+    print(f"SLABI READOUT {[(q,round(readout[q]*100,1)) for q in weak]}")
+    visited,seen,edges=[center],{center},[]
+    depth={center:0}; children={center:0}; heap=[]
+    def push(parent,child):
+        d=depth[parent]+1
+        fez=(edge_err[(parent,child)]+readout[child])*100.0
+        vaga=fez*max(1.0,8.0-d)*(1.0+children.get(parent,0)*0.5)-(20-d)*1.1+max(0,d-18)**2*0.5
+        heapq.heappush(heap,(vaga,parent,child))
+    for nxt in nb[center]: push(center,nxt)
+    while heap and len(visited)<NODES:
+        vaga,parent,child=heapq.heappop(heap)
+        if child in seen: continue
+        if parent!=center and children.get(parent,0)>=MAX_CHILDREN: continue
+        if parent!=center and readout[parent]>0.08: continue
+        seen.add(child); visited.append(child); edges.append((parent,child))
+        depth[child]=depth[parent]+1
+        children[parent]=children.get(parent,0)+1; children[child]=0
+        for nxt in nb[child]:
+            if nxt not in seen: push(child,nxt)
+    if len(visited)<NODES:
+        heap=[]
+        for parent in list(visited):
+            for nxt in nb[parent]:
+                if nxt not in seen: push(parent,nxt)
+        while heap and len(visited)<NODES:
+            vaga,parent,child=heapq.heappop(heap)
+            if child in seen: continue
+            seen.add(child); visited.append(child); edges.append((parent,child))
+            depth[child]=depth[parent]+1; children[child]=0
+            for nxt in nb[child]:
+                if nxt not in seen: push(child,nxt)
+    assert len(visited)==len(set(visited))==NODES
+    assert len(edges)==len(set(edges))==NODES-1
+    print(f"STABLO V9 centar {center} max dubina {max(depth.values())}")
+    print(f"START GRANE {[(p,c) for p,c in edges if depth[c]<=2]}")
+    def build(pen,delay_dt,xtalk):
+        qc=QuantumCircuit(backend.num_qubits,len(visited))
+        qc.h(center)
+        for p,c in edges: qc.cx(p,c)
+        qc.barrier(); ones=0
+        for i,q in enumerate(visited):
+            if i%2==1: qc.x(q); ones+=1
+        assert len(visited)-ones==ones==78
+        if pen>0:
+            for q in visited:
+                if q!=center: qc.rx(pen,q)
+        if xtalk>0:
+            tree=set(edges)|{(v,u) for u,v in edges}
+            pairs=[(u,v) for u in visited for v in nb[u] if u<v and (u,v) not in tree][:xtalk]
+            for u,v in pairs: qc.cz(u,v)
+        if delay_dt>0:
+            for q in visited: qc.delay(delay_dt,q,unit="dt")
+        qc.barrier()
+        for i,q in enumerate(visited): qc.measure(q,i)
+        return qc
+    circuits=[build(p,d,x) for _,p,d,x in VEKTORI]
+    pm=generate_preset_pass_manager(optimization_level=3,backend=backend,seed_transpiler=SEED)
+    isa=[pm.run(c) for c in circuits]
+    print(f"TRANSPILE DUBINA {[c.depth() for c in isa]}")
+    options={"dynamical_decoupling":{"enable":True,"sequence_type":"XY4"},
+             "twirling":{"enable_gates":False,"enable_measure":True}}
+    job=SamplerV2(mode=backend,options=options).run(isa,shots=SHOTS)
+    print(f"JOB {job.job_id()}")
+    result=job.result(); rows=[]
+    a="".join("1" if i%2==1 else "0" for i in range(NODES))[::-1]
+    for (ime,p,d,x),pub in zip(VEKTORI,result):
+        counts=pub.data.c.get_counts(); total=sum(counts.values())
+        ham=Counter()
+        for s,c in counts.items():
+            da=sum(1 for xx,yy in zip(s,a) if xx!=yy)
+            ham[min(da,NODES-da)]+=c
+        mean=sum(k*v for k,v in ham.items())/total
+        print(f"{ime}: hamming {mean:.2f} ({100*mean/NODES:.1f}%)")
+        rows.append({"ime":ime,"hamming":mean,"counts":counts})
+    base_counts=rows[0]["counts"]; total=sum(base_counts.values())
+    q_err=[0.0]*NODES
+    for s,c in base_counts.items():
+        da=sum(1 for xx,yy in zip(s,a) if xx!=yy)
+        flip=da<=NODES-da
+        for i,ch in enumerate(s):
+            target=a[i] if flip else ("1" if a[i]=="0" else "0")
+            if ch!=target: q_err[NODES-1-i]+=c
+    q_err=[e/total*100 for e in q_err]
+    qubit_greske=sorted([(visited[i],round(q_err[i],2)) for i in range(NODES)],key=lambda x:-x[1])
+    print(f"SLABI KUBITI MJERENI {qubit_greske[:10]}")
+    pos={q:i for i,q in enumerate(visited)}
+    grana_greske=[]
+    for p,c in edges:
+        score=q_err[pos[p]]+q_err[pos[c]]+edge_err[(p,c)]*100+readout[c]*100
+        grana_greske.append((p,c,round(score,2),depth[c]))
+    grana_greske.sort(key=lambda x:-x[2])
+    print(f"SLABE GRANE {grana_greske[:10]}")
+    print(f"DUBINA LISTOVA max {max(depth.values())} listovi {sum(1 for q in visited if children.get(q,0)==0)}")
+    stamp=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    report={"job_id":job.job_id(),"author":"Adi Karić 418","center":center,
+            "top_centri":top,"nodes":visited,"edges":edges,"rows":rows,"qp":qp,
+            "slabi_kubiti_mjereni":qubit_greske[:20],"slabe_grane":grana_greske[:20],
+            "sigil":SIGIL,"sigil_hash":SIGIL_HASH,"panini_nit":PANINI_NIT,"shots":SHOTS}
+    report["sha256"]=hashlib.sha256(json.dumps(report,ensure_ascii=False).encode()).hexdigest()
+    name=f"super_full_root_v9_{stamp}.json"
+    with open(name,"w",encoding="utf-8") as f: json.dump(report,f,ensure_ascii=False)
+    print(f"SACUVANO {name}"); print("qp = 1")
+if __name__=="__main__": main()

@@ -1,0 +1,9 @@
+PLAN DO 2027-01-23, qp = 1
+1. Svaki dan: obavijesti, zvjezdice, posjete, referreri
+2. Simulator 156: finiji pen koraci i ponovljivost
+3. Glavna skripta: lokalna provjera Kingston, centar mjerenjem
+4. README: linkovi i istina stanja azurni
+5. Objave: samo novo mjerenje, ne ponavljati isto
+6. Backup: svaki vazan dan ZIP i SHA-256 otisak
+7. 2027-01-23: novo IBM vrijeme, odluka o slanju tek na komandu salji
+SUBMIT = False do komande salji

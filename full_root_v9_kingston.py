@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+# FULL ROOT 0101/1010 V9 | Adi Karic 418 | qp = 1 | seed 418
+# ibm_kingston: fine penalty scan around pen0.002, N=32,48,64,
+# repeats 2, shots 2048, one job. Branches half/half. XY4+twirling.
+import csv, hashlib, json, shutil, statistics, time
+from collections import deque
+from datetime import datetime, timezone
+from pathlib import Path
+from qiskit import QuantumCircuit, transpile
+from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
+
+SEED=418; BITS="110100010"; qp="qp"; BACKEND_NAME="ibm_kingston"
+N_LIST=[32,48,64]; PENALTIES=[0.0005,0.001,0.002,0.003,0.004,0.006]
+REPEATS=2; SHOTS=2048; SUBMIT=True; T0=time.time()
+def log(m): print(f"[{time.time()-T0:7.1f}s] {m}",flush=True)
+
+def calibration(backend):
+    t=backend.target; readout={}
+    for q in range(backend.num_qubits):
+        e=t["measure"][(q,)].error; readout[q]=1.0 if e is None else e
+    edge={}
+    for g in ("cz","cx","ecr"):
+        if g in t:
+            for (a,b),p in t[g].items():
+                if p.error is not None:
+                    k=(min(a,b),max(a,b))
+                    if k not in edge or p.error<edge[k]: edge[k]=p.error
+    scores={q:readout[q]+min((e for (a,b),e in edge.items() if q in (a,b)),default=1.0) for q in range(backend.num_qubits)}
+    return readout,edge,scores
+
+def graph_of(backend):
+    g={i:set() for i in range(backend.num_qubits)}
+    for a,b in backend.coupling_map.get_edges(): g[a].add(b); g[b].add(a)
+    return g
+
+def greedy(graph,center,readout,edge,size,pen):
+    nodes,parent,depth,vis=[center],{center:None},{center:0},{center}
+    while len(nodes)<size:
+        best=None
+        for a in vis:
+            for b in graph[a]:
+                if b not in vis:
+                    c=edge.get((min(a,b),max(a,b)),0.01)+readout[b]+pen*(depth[a]+1)
+                    if best is None or c<best[0]: best=(c,a,b)
+        _,a,b=best; vis.add(b); parent[b]=a; depth[b]=depth[a]+1; nodes.append(b)
+    return nodes,parent
+
+def build(nodes,parent,center):
+    idx={q:i for i,q in enumerate(nodes)}; n=len(nodes)
+    qc=QuantumCircuit(n,n); qc.h(idx[center])
+    for q in nodes:
+        if parent[q] is not None: qc.cx(idx[parent[q]],idx[q])
+    flip=nodes[::2][:n//2]
+    for q in flip: qc.x(idx[q])
+    qc.measure(range(n),range(n))
+    bits=["0"]*n
+    for q in flip: bits[n-1-idx[q]]="1"
+    A="".join(bits); B="".join("1" if c=="0" else "0" for c in A)
+    assert A.count("1")==n//2 and B.count("1")==n//2
+    return qc,A,B
+
+def main():
+    assert int(BITS,2)==418 and qp=="qp"
+    me=Path(__file__); stamp=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    backup=me.with_name(f"{me.stem}_backup_{stamp}.py"); shutil.copy2(me,backup)
+    digest=hashlib.sha256(me.read_bytes()).hexdigest()
+    log(f"Script backup: {backup.name} | SHA-256 {digest[:16]}...")
+    service=QiskitRuntimeService(); backend=service.backend(BACKEND_NAME)
+    log(f"Backend: {backend.name} | qubits: {backend.num_qubits} | pending: {backend.status().pending_jobs}")
+    readout,edge,scores=calibration(backend)
+    center=min(scores,key=scores.get)
+    log(f"Center by measurement: qubit {center} | score {scores[center]:.6f}")
+    graph=graph_of(backend); circuits=[]; meta=[]
+    for n in N_LIST:
+        for pen in PENALTIES:
+            nodes,parent=greedy(graph,center,readout,edge,n,pen)
+            qc,A,B=build(nodes,parent,center)
+            qt=transpile(qc,backend,optimization_level=3,seed_transpiler=SEED,initial_layout=nodes,routing_method="none")
+            assert qt.count_ops().get("swap",0)==0
+            for r in range(REPEATS):
+                circuits.append(qt)
+                meta.append({"name":f"N{n}_pen{pen}_r{r+1}","config":f"N{n}_pen{pen}","n":n,"penalty":pen,"repeat":r+1,"nodes":nodes,"branch_a":A,"branch_b":B,"depth":qt.depth()})
+            log(f"N={n} pen{pen}: depth {qt.depth()} | SWAP 0")
+    sampler=SamplerV2(mode=backend)
+    sampler.options.default_shots=SHOTS
+    sampler.options.dynamical_decoupling.enable=True
+    sampler.options.dynamical_decoupling.sequence_type="XY4"
+    sampler.options.twirling.enable_gates=True
+    sampler.options.twirling.num_randomizations="auto"
+    log(f"Submitting ONE job, {len(circuits)} circuits, shots {SHOTS} each...")
+    job=sampler.run(circuits); log(f"Job ID: {job.job_id()}"); log("Waiting for result...")
+    result=job.result(); rows=[]
+    for i,m in enumerate(meta):
+        counts=result[i].data.c.get_counts(); total=sum(counts.values())
+        a,b=counts.get(m["branch_a"],0),counts.get(m["branch_b"],0)
+        pct=round(100.0*(a+b)/total,4)
+        rows.append({**m,"branch_percent":pct,"branch_a_count":a,"branch_b_count":b,"counts":counts})
+        log(f"RESULT {m['name']} | depth {m['depth']} | measured {pct:.4f}% | A {a} B {b}")
+    log("SUMMARY mean +- spread:")
+    summary={}
+    for cfg in sorted({r["config"] for r in rows}):
+        vals=[r["branch_percent"] for r in rows if r["config"]==cfg]
+        mean=statistics.mean(vals); spread=statistics.pstdev(vals)
+        summary[cfg]={"values":vals,"mean":round(mean,4),"spread":round(spread,4)}
+        log(f"  {cfg}: {vals} | mean {mean:.4f}% | spread {spread:.4f}")
+    stamp=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    out=Path(f"full_root_v9_kingston_{stamp}"); out.mkdir(parents=True,exist_ok=True)
+    record={"project":"FULL ROOT 0101/1010 V9","author":"Adi Karic 418","qp":qp,"seed":SEED,"bits":BITS,"backend":backend.name,"job_id":job.job_id(),"center":center,"center_score":scores[center],"shots":SHOTS,"script_sha256":digest,"summary":summary,"rows":rows}
+    jp=out/"result.json"; cp=out/"curve.csv"
+    jp.write_text(json.dumps(record,indent=2,ensure_ascii=False),encoding="utf-8")
+    with cp.open("w",newline="",encoding="utf-8") as f:
+        w=csv.writer(f); w.writerow(["name","n","penalty","repeat","depth","branch_percent"])
+        for r in rows: w.writerow([r["name"],r["n"],r["penalty"],r["repeat"],r["depth"],r["branch_percent"]])
+    (out/"checksums.sha256").write_text("\n".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}" for p in (jp,cp))+"\n",encoding="utf-8")
+    bdir=Path(f"backup_full_root_v9_kingston_{stamp}"); shutil.copytree(out,bdir)
+    log(f"Saved: {out} | Backup: {bdir}"); log("Krug zatvoren zapisom. qp = 1.")
+
+if __name__=="__main__": main()

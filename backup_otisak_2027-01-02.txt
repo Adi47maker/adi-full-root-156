@@ -1,0 +1,6 @@
+BACKUP 2027-01-02, qp = 1
+fajl: C:\ADI_418\backup_2027-01-02_qp.zip
+fajlova: 8
+velicina bajta: 17282
+sha256: 9c8e5643a20c76b1796e56bdf063587c5d2cf805fe3b1157d4b653f2cd742629
+sadrzaj: full_root_156.py, simulator_156_check.py, rezultati_simulator_156.txt, objava_globalna.txt, objava_sve_mreze.py, zapis_dana_2027-01-02.txt, stanje_ibm_vrijeme.txt, README.md

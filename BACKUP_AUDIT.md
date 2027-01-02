@@ -1,0 +1,112 @@
+# BACKUP AUDIT
+
+qp = 1
+
+Provjereno 2026-12-30 po SHA-256, samo .py fajlovi.
+
+- BACKUP_ pocetak: 25 fajlova, 0.29 MB
+- _BACKUP kraj: 6 fajlova, 1.05 MB
+- _backup malo: 56 fajlova, 0.4 MB
+- original: 332 fajla, 3.59 MB
+- backup ukupno: 87
+- grupa tacnih duplikata: 94
+- fajlova viska u duplikatima: 97
+
+Nista nije obrisano. Isti sadrzaj pod vise imena je trag rada.
+
+## Isti sadrzaj
+
+- adi_promatraj.py = N.py
+- adi_v152_graditelj.py = G.py
+- adi_v153_graditelj.py = J.py
+- adi_v154_graditelj.py = K.py
+- adi_v155_graditelj.py = O.py
+- adi_v156_graditelj.py = P.py
+- adi_v157_graditelj.py = Q.py
+- adi_v159_graditelj.py = U.py
+- adi_v160_graditelj.py = Z.py
+- adi_v161_graditelj.py = Gg.py
+- adi_v188.py = adi_v188_BACKUP.py
+- adi_v189.py = adi_v189_BACKUP.py
+- adi_v190.py = adi_v190_BACKUP.py
+- adi_v192.py = adi_v192_BACKUP.py
+- Adi_V84.py = adi_v84_backup.py = Adi_V84_crtica.py
+- Adi_V85.py = adi_v85_backup.py = Adi_V85_crtica.py
+- Adi_V86.py = adi_v86_backup.py
+- Adi_V87.py = adi_v87_backup.py
+- adi_v92_sve.py = adi_v92_sve_backup.py
+- BACKUP_15_12_2026_V431.py = BACKUP_V431.py = V431.py
+- BACKUP_V409_JA_JESAM_FILOZOFIJA_SVI.py = V409_JA_JESAM_FILOZOFIJA_SVI.py
+- BACKUP_V431-FINAL.py = V431-FINAL.py
+- BACKUP_V432_OKO.py = V432_OKO.py
+- BACKUP_V433.py = V433.py
+- BACKUP_V433_FULL_FIX.py = V433_FULL_FIX.py
+- BACKUP_V433_FULL_FIX10.py = V433_FULL_FIX10.py
+- BACKUP_V433_FULL_FIX11.py = V433_FULL_FIX11.py
+- BACKUP_V433_FULL_FIX12.py = V433_FULL_FIX12.py
+- BACKUP_V433_FULL_FIX13.py = V433_FULL_FIX13.py
+- BACKUP_V433_FULL_FIX14.py = V433_FULL_FIX14.py
+- BACKUP_V433_FULL_FIX15.py = V433_FULL_FIX15.py
+- BACKUP_V433_FULL_FIX2.py = V433_FULL_FIX2.py
+- BACKUP_V433_FULL_FIX3.py = V433_FULL_FIX3.py
+- BACKUP_V433_FULL_FIX4.py = V433_FULL_FIX4.py
+- BACKUP_V433_FULL_FIX5.py = V433_FULL_FIX5.py
+- BACKUP_V433_FULL_FIX6.py = V433_FULL_FIX6.py
+- BACKUP_V433_FULL_FIX7.py = V433_FULL_FIX7.py
+- BACKUP_V433_FULL_FIX8.py = V433_FULL_FIX8.py
+- BACKUP_V433_FULL_FIX9.py = V433_FULL_FIX9.py
+- BACKUP_V433_FULL_ROOT_10_10.py = V433_FULL_ROOT_10_10.py
+- BACKUP_V433_NADOGRADENO.py = V433_NADOGRADENO.py
+- BACKUP_V433_NADOGRADENO2.py = V433_NADOGRADENO2.py
+- BACKUP_V433_NADOGRADENO2_FULL.py = V433_NADOGRADENO2_FULL.py
+- full_root_156_v2.py = full_root_156_v2_backup_20261225_103108.py
+- full_root_156_v3.py = full_root_156_v3_backup_20261225_103804.py
+- full_root_v10_kingston.py = full_root_v10_kingston_backup_20261225_111106.py
+- full_root_v11_kingston.py = full_root_v11_kingston_backup_20261225_111636.py
+- full_root_v12_start.py = full_root_v12_start_backup_20261225_112638.py
+- full_root_v13_kingston.py = full_root_v13_kingston_backup_20261225_113133.py
+- full_root_v14_kingston.py = full_root_v14_kingston_backup_20261225_114050.py
+- full_root_v15_kingston.py = full_root_v15_kingston_backup_20261225_114710.py
+- full_root_v16_kingston.py = full_root_v16_kingston_backup_20261225_115305.py
+- full_root_v17_kingston.py = full_root_v17_kingston_backup_20261225_115551.py
+- full_root_v18_kingston.py = full_root_v18_kingston_backup_20261225_115900.py
+- full_root_v19_fez.py = full_root_v19_fez_backup_20261226_090850.py
+- full_root_v46_complete.py = full_root_v46_complete_backup.py
+- full_root_v48_pulse.py = full_root_v48_pulse_backup.py
+- full_root_v4_svi_cipovi.py = full_root_v4_svi_cipovi_backup_20261225_104251.py
+- full_root_v50_pulse.py = full_root_v50_pulse_backup.py
+- full_root_v52_deep100.py = full_root_v52_deep100_backup.py
+- full_root_v53_xbasis.py = full_root_v53_xbasis_backup.py
+- full_root_v55_clean.py = full_root_v55_clean_backup.py
+- full_root_v56_depth156.py = full_root_v56_depth156_backup.py
+- full_root_v57_max.py = full_root_v57_max_backup.py
+- full_root_v58_max.py = full_root_v58_max_backup.py
+- full_root_v59_clean.py = full_root_v59_clean_backup.py
+- full_root_v5_kingston.py = full_root_v5_kingston_backup_20261225_104731.py
+- full_root_v61_circle.py = full_root_v61_circle_backup.py
+- full_root_v62_kingston.py = full_root_v62_kingston_backup.py
+- full_root_v63_a18.py = full_root_v63_a18_backup.py
+- full_root_v64_a18_kingston.py = full_root_v64_a18_kingston_backup.py
+- full_root_v65_inverse.py = full_root_v65_inverse_backup.py
+- full_root_v66_fission.py = full_root_v66_fission_backup.py
+- full_root_v67_isolate.py = full_root_v67_isolate_backup.py
+- full_root_v69_a24.py = full_root_v69_a24_backup.py
+- full_root_v6_kingston.py = full_root_v6_kingston_backup_20261225_105111.py
+- full_root_v70_a27.py = full_root_v70_a27_backup.py
+- full_root_v71_a30.py = full_root_v71_a30_backup.py
+- full_root_v72_a33.py = full_root_v72_a33_backup.py
+- full_root_v73_a37.py = full_root_v73_a37_backup.py
+- full_root_v74_a42.py = full_root_v74_a42_backup.py
+- full_root_v75_a40.py = full_root_v75_a40_backup.py
+- full_root_v76_single.py = full_root_v76_single_backup.py
+- full_root_v77_a40_single.py = full_root_v77_a40_single_backup.py
+- full_root_v78_noh.py = full_root_v78_noh_backup.py
+- full_root_v79_noh8.py = full_root_v79_noh8_backup.py
+- full_root_v7_kingston.py = full_root_v7_kingston_backup_20261225_105418.py
+- full_root_v80_noh16.py = full_root_v80_noh16_backup.py
+- full_root_v82_zakopcana.py = full_root_v82_zakopcana_backup.py
+- full_root_v8_kingston.py = full_root_v8_kingston_backup_20261225_105711.py
+- full_root_v9_kingston.py = full_root_v9_kingston_backup_20261225_110356.py
+- make_tunnel_video.py = Y.py
+- MASTER.py = MASTER_V2.py
+- NAOPAKO.py = NAOPAKO_V2.py

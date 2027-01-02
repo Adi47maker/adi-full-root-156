@@ -1,0 +1,1 @@
+exec(open("super_full_root_v23.py",encoding="utf-8").read().replace("V23","V24").replace("v23","v24").replace("A XY4 B XpXm","A XpXm B BEZ DD").replace('seq="XY4" if variant=="A" else "XpXm"','seq="XpXm" if variant=="A" else "BEZ"').replace('"enable":True,"sequence_type":seq','"enable":seq!="BEZ","sequence_type":"XpXm"'))
