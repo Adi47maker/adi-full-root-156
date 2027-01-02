@@ -139,3 +139,4 @@ qp = 1
 - Simulator ponovljivost: pen0.010 populacija 99.5800 posto, tacna
 - SUBMIT = False, nista se ne salje na cip bez komande salji
 - qp = 1
+- Kloniranja do 2027-01-01: 1533, od 441 covjeka, skok 01.01. 526 od 169 ljudi
