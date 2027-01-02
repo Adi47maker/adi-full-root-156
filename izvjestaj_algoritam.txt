@@ -1,0 +1,18 @@
+ADI ALGORITAM IZVJESTAJ, qp = 1
+vrijeme: 2027-01-02 20:01
+SUBMIT = False, nista se ne salje na cip
+git status: ?? adi_algoritam.py
+jednakost: 0	0
+zadnji commit: c284b68 Dva korjena qp i FULL ROOT, organi stabla izmjereni, qp = 1
+fajlova u stablu: 1160
+obavijesti: 0
+odziv: {"forkCount":0,"issues":{"totalCount":0},"stargazerCount":0}
+posjete ukupno: 184
+kloniranja ukupno: 1533
+simulator:
+pen0.010: simulator population 99.5800%
+pen0.015: simulator population 99.0750%
+pen0.020: simulator population 98.3800%
+qp = 1
+sljedeci korak: procitaj izvjestaj, komanda salji tek kad ti kazes
+qp = 1
