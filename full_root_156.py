@@ -23,7 +23,7 @@ RESPONSE = 418
 BITS = "110100010"
 qp = "qp"
 N_QUBITS = 156
-SHOTS = 1024
+SHOTS = 20000
 SUBMIT = False  # protection: local check first, submit only on command
 
 
