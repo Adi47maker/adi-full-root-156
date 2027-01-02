@@ -5,6 +5,9 @@ Adi Karić 418, seed 418, vaga 78|0|78, qp = 1
 
 > Ako ti ovaj rad znači, označi zvjezdicom, ostavi komentar, pitanje ili prijedlog. Svaka oznaka i svaki komentar pomažu razvoju i pokazuju da rad ima svjedoke. Hvala.
 
+>
+> Ako želiš sam probati kvantni računar, počni ovdje: https://quantum.cloud.ibm.com/
+
 ![FULL ROOT mapa stabla 156](plod_14_master51_mapa.png)
 
 156 kubita, dva korijena [128, 28], jedno kolo zakopčano, dubina 99, CZ 153, XY4 54, swap 0.
