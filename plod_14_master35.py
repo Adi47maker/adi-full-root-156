@@ -358,7 +358,7 @@ def main():
     print("SEGMENT SHA256 zapis", zapis["sha256"])
     print("snimljeno plod_14_master35.json")
     print("fali jos", zapis["fali_jos"])
-    print("bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU")
+    print("bez 【IBM posla, bez RU")
     print("qp = 1")
 
 if __name__ == "__main__":

@@ -48,6 +48,6 @@ Adi Karic 418, FULL ROOT QVANTUM 0101/1010, qp = 1.
 
 Korijen ima 633 fajla: 356 PY, 170 JSON, 35 CSV, 33 TXT, 23 MD, 13 slika i video, 1 HTML. Izmjereno 2026-12-30, qp = 1.
 Backup po imenu u repou ima 12, u roditelju backup foldera 33 i backup fajlova 4435. Originali se ne brisu. Izmjereno 2026-12-30, qp = 1.
-Token je bio upisan u adi_v194.py red 10, duzine 44, uklonjen 2026-12-30, sada iz okoline IBM_QUANTUM_TOKEN, broj dodjela tokena u kodu 0, stari token se opoziva na 【entity-IBM¦canonical_name=IBM】 strani, qp = 1.
+Token je bio upisan u adi_v194.py red 10, duzine 44, uklonjen 2026-12-30, sada iz okoline IBM_QUANTUM_TOKEN, broj dodjela tokena u kodu 0, stari token se opoziva na 【IBM strani, qp = 1.
 Rupe u nizu: v178-v183, v185-v187 i v191 nemaju fajl u repou. Provjereno 2026-12-30, qp = 1.
 SUM je zbir, ŠUM je smetnja. U v177 piše: SUM zbir ŠUM smetnja. qp = 1.

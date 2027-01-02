@@ -1,6 +1,6 @@
 # kola_balans_78.py qp=1
 # vaga 78 nula 78 jedinica, dodaje 14 najzdravijih parnih
-# kola P A, P B XX, Pi A, Pi B XX, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# kola P A, P B XX, Pi A, Pi B XX, bez 【IBM posla, bez RU
 import json
 import hashlib
 from collections import defaultdict, Counter

@@ -1,5 +1,5 @@
 # FULL ROOT QVANTUM 0101/1010
-# 156 qubits 【entity-ibm_kingston¦canonical_name=IBM】 + ibm_fez BFS
+# 156 qubits 【ibm_kingston + ibm_fez BFS
 # seed 418 | vaga 78|0|78
 # Heron r2 | Python | Qiskit | SHA-256
 # qp = 1
@@ -136,7 +136,7 @@ def detalj_ab_puno(izbaceni, edges, iste_skup, iste,
     puno = zapisi[2]
     koza = 100.0 * puno["suma_readout"] / puno["suma_ukupno"]
     zivci = 100.0 * puno["suma_cz"] / puno["suma_ukupno"]
-    flesh = {"cip": "【entity-ibm_kingston¦canonical_name=IBM】", "cip_ukupno": 156,
+    flesh = {"cip": "【ibm_kingston "cip_ukupno": 156,
              "cip_zivo_aktivno": len(aktivni),
              "cip_uklonjeno": len(izbaceni),
              "mozak_korijeni": KORIJENI,
@@ -165,7 +165,7 @@ def detalj_ab_puno(izbaceni, edges, iste_skup, iste,
 
 def main():
     print("FULL ROOT QVANTUM 0101/1010")
-    print("156 qubits 【entity-ibm_kingston¦canonical_name=IBM】 + ibm_fez BFS")
+    print("156 qubits 【ibm_kingston + ibm_fez BFS")
     print("seed 418 | vaga 78|0|78")
     print("Heron r2 | Python | Qiskit | SHA-256")
     print("qp = 1")

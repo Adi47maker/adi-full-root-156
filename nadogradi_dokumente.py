@@ -30,7 +30,7 @@ ubaci("README.md",
       "edges, members, puls 0101/1010 razlika 0.4180, vaga 78|0|78. "
       "Local provjera prosla, JOB nije poslan, qp = 1."
       "\nVeze svih segmenata: VEZE_SVI_SEGMENTI.md, mozak, srce, "
-      "puls, teret, jezik, 【entity-Panini¦canonical_name=Panini】, Da Vinci, atom, molekula.")
+      "puls, teret, jezik, 【Panini Da Vinci, atom, molekula.")
 
 ubaci("CHANGELOG.md",
       "## 2026-12-30",

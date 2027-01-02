@@ -1,7 +1,7 @@
 # molekula_lijek.py qp=1
 # aditivi prihrana medicina jak lijek molekula
 # molekula je stablo: atomi kubiti, veze grane
-# racun formule, nije medicinski savjet, bez 【entity-IBM¦canonical_name=IBM】 posla
+# racun formule, nije medicinski savjet, bez 【IBM posla
 import json
 import hashlib
 import re

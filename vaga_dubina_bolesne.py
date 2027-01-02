@@ -1,6 +1,6 @@
 # vaga_dubina_bolesne.py qp=1
 # vaga: dubina naspram bolesnih grana, balans 0101 i 1010
-# korjen 78 svjetlo u sredini, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# korjen 78 svjetlo u sredini, bez 【IBM posla, bez RU
 import json
 import heapq
 from collections import defaultdict

@@ -1,6 +1,6 @@
 # aditiv_dodaj.py qp=1
 # limunska kiselina C6H8O7: struktura grupe pKa krug
-# racun, nije medicinski savjet, bez 【entity-IBM¦canonical_name=IBM】 posla
+# racun, nije medicinski savjet, bez 【IBM posla
 import json
 import hashlib
 

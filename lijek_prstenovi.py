@@ -1,7 +1,7 @@
 # lijek_prstenovi.py qp=1
 # lijek za sloj 1 i sloj 11, najslabiji prstenovi oko svjetla
 # roditelj se bira po jacini, bolesna grana najskuplja
-# mapa od backend servisa, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# mapa od backend servisa, bez 【IBM posla, bez RU
 import json
 import heapq
 from collections import defaultdict, deque

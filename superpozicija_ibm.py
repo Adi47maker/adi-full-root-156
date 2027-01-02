@@ -1,4 +1,4 @@
-# superpozicija_ibm.py - 【entity-IBM¦canonical_name=IBM】 - SIGURNA - TOKEN SAMO IZ ENV - NE POKRETATI PRIJE 24.12.
+# superpozicija_ibm.py - 【IBM - SIGURNA - TOKEN SAMO IZ ENV - NE POKRETATI PRIJE 24.12.
 # JA JESAM 110100010 - qp
 # NE KUCATI TOKEN U FAJL - SAMO ENV
 import os

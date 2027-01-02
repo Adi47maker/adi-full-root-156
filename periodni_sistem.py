@@ -1,6 +1,6 @@
 # periodni_sistem.py qp=1
 # svih 118 elemenata, subatomske cestice proton neutron elektron
-# fuzija i fisija, racun, bez 【entity-IBM¦canonical_name=IBM】 posla
+# fuzija i fisija, racun, bez 【IBM posla
 import json
 import hashlib
 

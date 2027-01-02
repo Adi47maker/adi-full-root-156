@@ -1,6 +1,6 @@
 # kola_svjeza.py qp=1
 # kola P A, P B XX, Pi A, Pi B XX iz stabla svjezeg korjen 90
-# dubina cz swap lokalno, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# dubina cz swap lokalno, bez 【IBM posla, bez RU
 import json
 import hashlib
 from collections import defaultdict, Counter

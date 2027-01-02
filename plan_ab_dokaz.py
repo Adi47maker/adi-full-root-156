@@ -1,7 +1,7 @@
 # plan_ab_dokaz.py qp=1
 # A/B plan dokazivanja, spremno za dan kad RU dodju
 # kolo A bez zastite, kolo B XX zastita, isti korjen 78 isto stablo
-# P i Pi odvojeno, F tek od oboje, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# P i Pi odvojeno, F tek od oboje, bez 【IBM posla, bez RU
 import json
 import hashlib
 

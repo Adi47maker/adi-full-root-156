@@ -1,7 +1,7 @@
 # stablo_full_root.py qp=1
 # korjen noge 78 po mjerenju, deblo trup, grane ruke, plodovi mjerenja
 # hologram: svjetlo u sredini, slojevi oko svjetla po dubini
-# mapa od backend servisa, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# mapa od backend servisa, bez 【IBM posla, bez RU
 import json
 from collections import defaultdict, deque
 

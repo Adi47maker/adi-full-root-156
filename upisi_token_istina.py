@@ -12,7 +12,7 @@ staro = "Token nije upisan u kod, provjereno 2026-12-30."
 novo = ("Token je bio upisan u adi_v194.py red 10, "
         "duzine 44, uklonjen 2026-12-30, sada iz okoline "
         "IBM_QUANTUM_TOKEN, broj dodjela tokena u kodu 0, "
-        "stari token se opoziva na 【entity-IBM¦canonical_name=IBM】 strani, qp = 1.")
+        "stari token se opoziva na 【IBM strani, qp = 1.")
 if novo in s:
     print("INDEX vec ima token istinu, ne upisujem dvaput")
 elif staro in s:

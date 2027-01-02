@@ -1,6 +1,6 @@
 # biologija_dnk.py qp=1
 # DNK slova A T G C, parovi A-T G-C, ogledalo kao kolo A i B
-# kodoni trojke prave protein, racun, bez 【entity-IBM¦canonical_name=IBM】 posla
+# kodoni trojke prave protein, racun, bez 【IBM posla
 import json
 import hashlib
 from collections import Counter

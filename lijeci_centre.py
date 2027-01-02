@@ -1,7 +1,7 @@
 # lijeci_centre.py qp=1
 # ojacat sve centre, izlijecit bolesne grane, korjen zalit nahranit
 # slabe kubite izlijecit od SUMA oslobodit, svi zdravi cvrsti jaki
-# pravi brojevi trampolina + v177, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# pravi brojevi trampolina + v177, bez 【IBM posla, bez RU
 import json
 from collections import defaultdict
 

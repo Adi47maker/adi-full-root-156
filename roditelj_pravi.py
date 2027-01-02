@@ -1,5 +1,5 @@
 # roditelj_pravi.py qp=1
-# pravi brojevi iz trampoline i v177, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# pravi brojevi iz trampoline i v177, bez 【IBM posla, bez RU
 import json
 
 SEED = 418

@@ -1,7 +1,7 @@
 # korjen_mjerenje.py qp=1
 # svaki kubit proba biti korjen svjetlo, bira se po mjerenju
 # najplice stablo, najmanje bolesnih grana, jak u sredini
-# mapa od backend servisa, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# mapa od backend servisa, bez 【IBM posla, bez RU
 import json
 from collections import defaultdict, deque
 

@@ -1,6 +1,6 @@
 # lijek_131.py qp=1
 # kubit 131 i stari sloj 11, readout korekcija racunom
-# bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# bez 【IBM posla, bez RU
 import json
 import hashlib
 from collections import defaultdict

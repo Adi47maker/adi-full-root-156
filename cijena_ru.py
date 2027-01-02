@@ -1,7 +1,7 @@
 # cijena_ru.py qp=1
-# 【entity-IBM¦canonical_name=IBM】 formula 2 + 0.00035 * executions, executions = kola * shots
+# 【IBM formula 2 + 0.00035 * executions, executions = kola * shots
 # posezanje na granicu 10000000 executions
-# bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# bez 【IBM posla, bez RU
 import json
 import hashlib
 import math

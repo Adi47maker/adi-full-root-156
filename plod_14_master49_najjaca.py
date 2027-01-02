@@ -1,6 +1,6 @@
 # FULL ROOT QVANTUM 0101/1010
 # seed 418 vaga 78|0|78 qp = 1
-# plod_14_master49_najjaca.py 【entity-NASA¦canonical_name=NASA】 NAJJACA
+# plod_14_master49_najjaca.py 【NASA NAJJACA
 import json
 import hashlib
 import time

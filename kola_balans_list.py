@@ -1,7 +1,7 @@
 # kola_balans_list.py qp=1
 # vaga 78 78, dodaje 14 parnih listova najzdravijih
 # cilj grana istog bita sa 25 prema 14
-# bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# bez 【IBM posla, bez RU
 import json
 import hashlib
 from collections import defaultdict, Counter

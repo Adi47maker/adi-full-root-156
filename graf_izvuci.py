@@ -1,6 +1,5 @@
 # graf_izvuci.py qp=1
-# linije coupling susjedi iz kingston fez skripti, bez 【entity-IBM¦canonical_name=IBM】
-import json
+# linije coupling susjedi iz kingston fez skripti, bez 【IBMimport json
 import hashlib
 import os
 import re

@@ -1,7 +1,7 @@
 # stablo_svjeze.py qp=1
 # mrtve grane se rezu iznad praga 0.05
 # odsjecene grupe se vracaju najmanje losom prisilnom granom
-# korjen po danasnjem zdravlju, bez 【entity-IBM¦canonical_name=IBM】 posla, bez RU
+# korjen po danasnjem zdravlju, bez 【IBM posla, bez RU
 import json
 import heapq
 import hashlib

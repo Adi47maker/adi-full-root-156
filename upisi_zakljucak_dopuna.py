@@ -21,7 +21,7 @@ else:
         "- Token je bio upisan u adi_v194.py red 10, "
         "duzine 44, uklonjen, sada iz okoline "
         "IBM_QUANTUM_TOKEN, broj dodjela tokena u kodu 0, "
-        "stari token se opoziva na 【entity-IBM¦canonical_name=IBM】 strani.\n"
+        "stari token se opoziva na 【IBM strani.\n"
         "- Rupe u nizu izmjerene: 178-183, 185-187, 191 "
         "nemaju fajl u repou, imaju 159-177, 184, "
         "188-190, 192-196.\n"

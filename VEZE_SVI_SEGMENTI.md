@@ -54,7 +54,7 @@ vaga 78|0|78, measured to v177, qp = 1
 
 ## 5 Paninijeva nit i Da Vincijev kod
 
-- 【entity-Panini¦canonical_name=Panini】: pravilo je kapija, dhatu korijen je korijen stabla,
+- 【Panini pravilo je kapija, dhatu korijen je korijen stabla,
   sanskrit je nit koja veže zvuk, slovo i značenje.
 - Da Vinci: ogledalo, desno na lijevo, NAOPAKO, flip flip isto.
 - qp i db su ogledalo, 0101 i 1010 su ogledalo, lijevo je desno
