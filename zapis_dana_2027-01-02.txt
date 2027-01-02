@@ -1,0 +1,10 @@
+ZAPIS DANA 2027-01-02, qp = 1
+Adi Karić 418, FULL ROOT QVANTUM 0101/1010, 156 kubita, vaga 78|0|78
+IBM vrata u globalnoj objavi i README, probaj kvantni racunar
+Alat objava_sve_mreze.py, kopira tekst UTF-16 i otvara 5 mreza
+Objava na svim mrezama: Threads, Facebook, X, Instagram, YouTube
+Glavni backend ibm_kingston, centar 59, dubina 82, swap 0, shots 20000
+IBM vrijeme preostalo 0, novo vrijeme 2027-01-23, SUBMIT = False
+Simulator 156 matrix_product_state: pen0.010 populacija 99.5800 posto
+Rezultati i link u README, Gdje uci dublje 7 linkova
+Posjete 184 od 6 ljudi, kloniranje 1533 od 441, zvjezdice 0, obavijesti 0
