@@ -9,4 +9,4 @@ pravilo Uvijek pitaj: Sve radnje, objave, poruke, kupnje i povezivanja
 razgovor arhiviran, ulazna posta prazna
 Grok izlogovan skroz, stranica za prijavu
 ne koristiti Grok Bot nikako, prevarant, oteo se kontroli
-alati: 【entity-Meta¦canonical_name=Meta】 glavni, Gemini ponekad, Google AI ponekad
+alati: Meta glavni, Gemini ponekad, Google AI ponekad
