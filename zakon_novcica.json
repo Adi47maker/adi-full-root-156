@@ -1,0 +1,318 @@
+{
+  "ime": "ZAKON NOVCICA",
+  "qp": 1,
+  "vrijednost": 156,
+  "vaga": "78|0|78",
+  "cilj": "istina",
+  "zakon": "novcic rotira u svim smjerovima, nikad ne nestaje, trazi idealan polozaj, daje vagi znak jednakosti",
+  "knjiga_jednakosti": [
+    {
+      "theta": 0,
+      "polozaj": "lice",
+      "vrijednost": 156,
+      "jednakost": "156 na 0 stepeni = 156",
+      "projekcija_vidljivo": 1.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "faza_w": 1.0,
+      "moment_prema_idealu": -0.0,
+      "ogledalo_theta": 0,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 45,
+      "polozaj": "izmedju",
+      "vrijednost": 156,
+      "jednakost": "156 na 45 stepeni = 156",
+      "projekcija_vidljivo": 0.707107,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 0.92388,
+        "x": 0.0,
+        "y": 0.382683,
+        "z": 0.0
+      },
+      "faza_w": 0.92388,
+      "moment_prema_idealu": -0.707107,
+      "ogledalo_theta": 315,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 90,
+      "polozaj": "ivica",
+      "vrijednost": 156,
+      "jednakost": "156 na 90 stepeni = 156",
+      "projekcija_vidljivo": 0.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 0.707107,
+        "x": 0.0,
+        "y": 0.707107,
+        "z": 0.0
+      },
+      "faza_w": 0.707107,
+      "moment_prema_idealu": -1.0,
+      "ogledalo_theta": 270,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 135,
+      "polozaj": "izmedju",
+      "vrijednost": 156,
+      "jednakost": "156 na 135 stepeni = 156",
+      "projekcija_vidljivo": 0.707107,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 0.382683,
+        "x": 0.0,
+        "y": 0.92388,
+        "z": 0.0
+      },
+      "faza_w": 0.382683,
+      "moment_prema_idealu": -0.707107,
+      "ogledalo_theta": 225,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 180,
+      "polozaj": "nalicje",
+      "vrijednost": 156,
+      "jednakost": "156 na 180 stepeni = 156",
+      "projekcija_vidljivo": 1.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 0.0,
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "faza_w": 0.0,
+      "moment_prema_idealu": -0.0,
+      "ogledalo_theta": 180,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 225,
+      "polozaj": "izmedju",
+      "vrijednost": 156,
+      "jednakost": "156 na 225 stepeni = 156",
+      "projekcija_vidljivo": 0.707107,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": -0.382683,
+        "x": 0.0,
+        "y": 0.92388,
+        "z": 0.0
+      },
+      "faza_w": -0.382683,
+      "moment_prema_idealu": 0.707107,
+      "ogledalo_theta": 135,
+      "smjer": "lijeva na desno"
+    },
+    {
+      "theta": 270,
+      "polozaj": "ivica",
+      "vrijednost": 156,
+      "jednakost": "156 na 270 stepeni = 156",
+      "projekcija_vidljivo": 0.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": -0.707107,
+        "x": 0.0,
+        "y": 0.707107,
+        "z": 0.0
+      },
+      "faza_w": -0.707107,
+      "moment_prema_idealu": 1.0,
+      "ogledalo_theta": 90,
+      "smjer": "lijeva na desno"
+    },
+    {
+      "theta": 315,
+      "polozaj": "izmedju",
+      "vrijednost": 156,
+      "jednakost": "156 na 315 stepeni = 156",
+      "projekcija_vidljivo": 0.707107,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": -0.92388,
+        "x": 0.0,
+        "y": 0.382683,
+        "z": 0.0
+      },
+      "faza_w": -0.92388,
+      "moment_prema_idealu": 0.707107,
+      "ogledalo_theta": 45,
+      "smjer": "lijeva na desno"
+    },
+    {
+      "theta": 360,
+      "polozaj": "lice",
+      "vrijednost": 156,
+      "jednakost": "156 na 360 stepeni = 156",
+      "projekcija_vidljivo": 1.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": -1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "faza_w": -1.0,
+      "moment_prema_idealu": 0.0,
+      "ogledalo_theta": 0,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 405,
+      "polozaj": "izmedju",
+      "vrijednost": 156,
+      "jednakost": "156 na 405 stepeni = 156",
+      "projekcija_vidljivo": 0.707107,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": -0.92388,
+        "x": -0.0,
+        "y": -0.382683,
+        "z": -0.0
+      },
+      "faza_w": -0.92388,
+      "moment_prema_idealu": -0.707107,
+      "ogledalo_theta": 315,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 450,
+      "polozaj": "ivica",
+      "vrijednost": 156,
+      "jednakost": "156 na 450 stepeni = 156",
+      "projekcija_vidljivo": 0.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": -0.707107,
+        "x": -0.0,
+        "y": -0.707107,
+        "z": -0.0
+      },
+      "faza_w": -0.707107,
+      "moment_prema_idealu": -1.0,
+      "ogledalo_theta": 270,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 495,
+      "polozaj": "izmedju",
+      "vrijednost": 156,
+      "jednakost": "156 na 495 stepeni = 156",
+      "projekcija_vidljivo": 0.707107,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": -0.382683,
+        "x": -0.0,
+        "y": -0.92388,
+        "z": -0.0
+      },
+      "faza_w": -0.382683,
+      "moment_prema_idealu": -0.707107,
+      "ogledalo_theta": 225,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 540,
+      "polozaj": "nalicje",
+      "vrijednost": 156,
+      "jednakost": "156 na 540 stepeni = 156",
+      "projekcija_vidljivo": 1.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": -0.0,
+        "x": -0.0,
+        "y": -1.0,
+        "z": -0.0
+      },
+      "faza_w": -0.0,
+      "moment_prema_idealu": -0.0,
+      "ogledalo_theta": 180,
+      "smjer": "desna na lijevo"
+    },
+    {
+      "theta": 585,
+      "polozaj": "izmedju",
+      "vrijednost": 156,
+      "jednakost": "156 na 585 stepeni = 156",
+      "projekcija_vidljivo": 0.707107,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 0.382683,
+        "x": -0.0,
+        "y": -0.92388,
+        "z": -0.0
+      },
+      "faza_w": 0.382683,
+      "moment_prema_idealu": 0.707107,
+      "ogledalo_theta": 135,
+      "smjer": "lijeva na desno"
+    },
+    {
+      "theta": 630,
+      "polozaj": "ivica",
+      "vrijednost": 156,
+      "jednakost": "156 na 630 stepeni = 156",
+      "projekcija_vidljivo": 0.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 0.707107,
+        "x": -0.0,
+        "y": -0.707107,
+        "z": -0.0
+      },
+      "faza_w": 0.707107,
+      "moment_prema_idealu": 1.0,
+      "ogledalo_theta": 90,
+      "smjer": "lijeva na desno"
+    },
+    {
+      "theta": 675,
+      "polozaj": "izmedju",
+      "vrijednost": 156,
+      "jednakost": "156 na 675 stepeni = 156",
+      "projekcija_vidljivo": 0.707107,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 0.92388,
+        "x": -0.0,
+        "y": -0.382683,
+        "z": -0.0
+      },
+      "faza_w": 0.92388,
+      "moment_prema_idealu": 0.707107,
+      "ogledalo_theta": 45,
+      "smjer": "lijeva na desno"
+    },
+    {
+      "theta": 720,
+      "polozaj": "lice",
+      "vrijednost": 156,
+      "jednakost": "156 na 720 stepeni = 156",
+      "projekcija_vidljivo": 1.0,
+      "postojanje": 156,
+      "kvaternion": {
+        "w": 1.0,
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0
+      },
+      "faza_w": 1.0,
+      "moment_prema_idealu": 0.0,
+      "ogledalo_theta": 0,
+      "smjer": "desna na lijevo"
+    }
+  ],
+  "status": "racun, nije mjerenje na 【entity-IBM¦canonical_name=IBM】, nema Job ID",
+  "sha256": "99c33a098a0e185647c889c2f8d0a6398521971193f01d7e9283881d76cd7ccb"
+}
