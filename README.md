@@ -131,3 +131,11 @@ qp = 1
 | v177 | `ibm_kingston` | `dcprlniqamls73f` | 0,25 | 30,57 | 10,1582 (8,6236) | 0 | 78,5348 / 77,4652 | `NIJE_DOKAZANO` |
 
 - **Zakljucak:** Povratak na `ibm_kingston` (`v176`-`v177`) sveo je `sm_veza` na `0`, podigao `z-score` na `30,57` i priblizio balans ciljnoj vagi `78=78` (`78,5348 / 77,4652`). Kvota za `open-instance` ostaje na `0.00 RUs` do reseta `1/23/27, 6:13 PM`.
+
+## Lokalno mjerenje 2027-01-02
+
+- Lokalni centar po mjerenju: qubit 59, score 0.003997
+- Grane: 78/78, dubina 82, SWAP 0
+- Simulator ponovljivost: pen0.010 populacija 99.5800 posto, tacna
+- SUBMIT = False, nista se ne salje na cip bez komande salji
+- qp = 1
