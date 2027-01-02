@@ -124,7 +124,7 @@ def main():
     assert int(BITS, 2) == RESPONSE == 418
     assert qp == "qp" and qp.islower()
     service = QiskitRuntimeService()
-    backend = service.least_busy(operational=True, simulator=False, min_num_qubits=N_QUBITS)
+    backend = service.backend("ibm_kingston")  # glavni, fez samo za dizanje i poredjenje
     print(f"Backend: {backend.name} | qubits: {backend.num_qubits}")
     assert backend.num_qubits == N_QUBITS
     scores = calibration_scores(backend)
