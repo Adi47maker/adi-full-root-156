@@ -32,7 +32,7 @@ def population(counts):
     return 100.0 * (counts.get(a, 0) + counts.get(b, 0)) / total
 
 
-sim = AerSimulator()
+sim = AerSimulator(method="matrix_product_state")
 for pen in PENS:
     counts = sim.run(build(pen), shots=SHOTS, seed_simulator=418).result().get_counts()
     print(f"pen{pen:.3f}: simulator population {population(counts):.4f}%")
