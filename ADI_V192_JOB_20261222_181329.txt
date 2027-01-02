@@ -1,3 +1,0 @@
-Job ID: dclavecf4m3s73chcim0
-Backend: ibm_kingston
-CENTER: 78

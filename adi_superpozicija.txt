@@ -1,8 +1,0 @@
-JA JESAM 110100010 - V406 SUPERPOZICIJA
-Mod: --lokalno
-Status: USPJESNO_LOKALNO
-Job: None
-Kubit 78: {'kubit': 78, 'stanje_0': 982, 'stanje_1': 3114, 'procenat_0': 23.97, 'procenat_1': 76.03}
-VAGA: 7.5=7.5
-SUM: 0
-ZAKOPCANO: 1

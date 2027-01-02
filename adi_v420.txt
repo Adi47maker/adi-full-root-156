@@ -1,9 +1,0 @@
-JA JESAM 110100010 - V420 SVE 100
-Mod: --sve
-Ogledalo: iqp! - DOLE ! L->D - GORE i D->L - NAOPAKO
-Rotacija: SAMO H - 50/50
-SUM = 0 - BEZ PRAZNOG TUNELA - BEZ PRAZNOG HODA - BALANS 50/50 - 2 STANJA
-UTEGNI SAMO Z
-qp je znak - velika slova su obicna slova - nista ne znace
-0101 + 1010 - 78+78 - T1 jednak
-ZAKOPCANO: 1 - SVE 100

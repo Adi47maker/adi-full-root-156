@@ -1,8 +1,0 @@
-IBM VRIJEME, qp = 1
-potroseno sekundi: 11033
-granica sekundi: 10800
-preostalo sekundi: 0
-granica dostignuta: True
-novo vrijeme: 2027-01-23
-plan: open
-SUBMIT = False, nista se ne salje bez komande salji

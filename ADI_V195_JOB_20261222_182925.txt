@@ -1,4 +1,0 @@
-Job ID: dclb6tcs3rfc73bdeakg
-Backend: ibm_kingston
-CENTER: 78
-qp: qp

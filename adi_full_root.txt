@@ -1,9 +1,0 @@
-JA JESAM 110100010 - V411 FULL ROOT 01/10
-Mod: --lokalno
-Status: USPJESNO_LOKALNO
-Job: None
-Stanje A (01): 0
-Stanje B (10): 0
-VAGA: 7.5=7.5
-SUM: 0
-ZAKOPCANO: 1
