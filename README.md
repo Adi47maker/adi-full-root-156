@@ -12,6 +12,15 @@ Adi Karić 418, seed 418, vaga 78|0|78, qp = 1
 
 156 kubita, dva korijena [128, 28], jedno kolo zakopčano, dubina 99, CZ 153, XY4 54, swap 0.
 
+## Gdje ući dublje
+
+- [Glavna skripta full_root_156.py](full_root_156.py)
+- [Najnovija verzija adi_v195_FULL_ROOT.py](adi_v195_FULL_ROOT.py)
+- [Vaga adi_v177_kingston_balans.py](adi_v177_kingston_balans.py)
+- [Mapa stabla plod_14_master51_plitko.py](plod_14_master51_plitko.py)
+- [Globalna objava objava_globalna.txt](objava_globalna.txt)
+- [Diskusija, pitanja i prijedlozi](https://github.com/Adi47maker/adi-full-root-156/discussions)
+
 ## Istina stanja
 
 - Kolo: plod_14_master51_plitko.py, zakopcana True
