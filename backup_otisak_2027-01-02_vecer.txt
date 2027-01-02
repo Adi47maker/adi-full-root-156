@@ -1,0 +1,5 @@
+BACKUP VECER 2027-01-02, qp = 1
+fajl: C:\ADI_418\backup_2027-01-02_vecer_qp.zip
+fajlova: 12
+velicina bajta: 20384
+sha256: 0ed5061c2b02b699d132aec44e9547db94e67a21aaec53beb4ceb14a8a7833f1
