@@ -3,3 +3,7 @@ __pycache__/
 .env
 *.log
 gitqp.bat
+.qiskit/
+qiskit-ibm.json
+*.bak
+.venv/
