@@ -6,3 +6,5 @@ https://github.com/Adi47maker/adi-full-root-156
 Ako ti ovaj rad znači, označi zvjezdicom, ostavi komentar, pitanje ili prijedlog. Svaka oznaka i svaki komentar pomažu razvoju i pokazuju da rad ima svjedoke. Hvala.
 
 Adi Karić 418
+Ako želiš sam probati kvantni računar, počni ovdje:
+https://quantum.cloud.ibm.com/
